@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T12:31:06.453193Z",
+  "updated_at": "2026-11-28T20:38:49.857972Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,90 +79,152 @@
   ],
   "news": [
     {
-      "title": "Framåt för nationalistisk partiet: ”Det här är det riktiga Spanien”",
-      "link": "https://www.sverigesradio.se/artikel/9352104",
-      "description": "På söndagen är det val i EU:s fjärde största ekonomi, Spanien där det är helt öppen fråga om landets högerblock ska vinna över socialdemokraten Pedro Sanchez sittande regeringskoalition. Valresultatet kommer följas noga inte minst i Bryssel, detta för att nationlistiska Vox för första gången kan komma in i regeringen. På fredagskvällen kväll höll partierna sina avslutande valmöten.",
-      "pubDate": "2026-11-28T12:21:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "title": "Statsvetare: Hårt kalla kursändringen inom C för lögn",
+      "link": "https://www.dn.se/sverige/statsvetare-hart-kalla-kursandringen-inom-c-for-logn/",
+      "description": "Centerpartiet gick till val på att inte sitta i en regering som stöttas av SD. Nu närmar sig partiet en sådan situation med stormsteg. Har C ljugit för väljarna? – Det är mer komplicerat än så, säger statsvetaren Tommy Möller.",
+      "pubDate": "2026-11-28T18:39:58Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C"
+      ]
+    },
+    {
+      "title": "Vädjade till Dadgostar:  Backa från ministerkravet",
+      "link": "https://www.expressen.se/nyheter/politik/vadjade-till-dadgostar--backa-fran-ministerkravet/",
+      "description": "På måndag kan Ulf Kristersson (M) röstas fram som statsminister. När vänsteranhängare samlades i Stockholm på lördagen gick åsikterna isär om Vänsterpartiets ministerkrav. – Jag tror att de skulle kunna driva sina politiska krav vare sig de sitter i regering eller inte, säger vänsterväljaren Jan Bergsten.",
+      "pubDate": "2026-11-28T18:04:25Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M",
+        "V",
+        "Regeringsbildning"
+      ]
+    },
+    {
+      "title": "Upprört bland S i Europaparlamentet: Har danskan gått för långt?",
+      "link": "https://www.dn.se/varlden/upprort-bland-s-i-europaparlamentet-har-danskan-gatt-for-langt/",
+      "description": "BRYSSEL. Mette Frederiksens utspel om ”folkutbyte” och hennes kamp för en stramare migrationspolitik väcker ont blod bland hennes partikollegor i Europa. Socialdemokrater i Bryssel ska inom kort diskutera ”det danska problemet”. – Vi ska undvika att använda extremhögerns retorik, säger svenska S-toppen Heléne Fritzon.",
+      "pubDate": "2026-11-28T17:15:49Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
       "sourceType": "news",
       "topics": [
         "S"
       ]
     },
     {
-      "title": "Rasar efter S-påhoppet: Det du gjort är motbjudande",
-      "link": "https://www.expressen.se/nyheter/politik/rasar-efter-s-pahoppet-det-du-gjort-ar-motbjudande/",
-      "description": "Socialdemokraternas ordförande i Robertsfors, Petra Andersin, kritiserade C-toppen Helena Lindahl för att vilja rösta ja till Kristersson.&nbsp; För att Lindhals mormor satt i koncentrationsläger i Auschwitz.&nbsp; ”Det du gjort är faktiskt motbjudande”, svarar Lindahl på Facebook. Nu pudlar Andersin.&nbsp;",
-      "pubDate": "2026-11-28T12:06:31Z",
+      "title": "Åkessons hälsning till Thand Ringqvist: ”Tufft val”",
+      "link": "https://www.expressen.se/nyheter/politik/akessons-halsning-till-thand-ringqvist-tufft-val/",
+      "description": "Sverigedemokraterna stöttar inte en ny regering villkorslöst. En borgerlig minoritetsregering kommer att behöva förankra och förhandla om politiken i riksdagen, säger Jimmie Åkesson (SD). – Självklart står vår dörr öppen.",
+      "pubDate": "2026-11-28T17:04:45Z",
       "source": "Expressen",
       "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
       "sourceType": "news",
       "topics": [
-        "S",
-        "M",
-        "MP"
+        "SD",
+        "C"
       ]
     },
     {
-      "title": "155 centerpartister i upprop mot ledningens högersväng",
-      "link": "https://www.sverigesradio.se/artikel/9352155",
-      "description": "155 centerpartister protesterar i dag i en debattartikel i Expressen mot partiledningens avsikt att rösta ja till en regering med Ulf Kristersson som statsminister. ”Vi undrar, varär centerpolitiken? Var är i synnerhet klimatpolitiken, miljöpolitiken som ska kunna vända den utveckling vi haft de senaste fyra åren?”, säger Martin Ådahl som sitter i Centerpartiets ledning. Bland namnen finns, förutom Martin Ådahl, riksdagsledamöterna Muharrem Demirok, Kerstin Lundgren och Birgitta Ohlsson bland de 155 namnunderskrifterna.",
-      "pubDate": "2026-11-28T12:04:00Z",
+      "title": "Beskeden från C-distrikten – timmarna före ödesmötet",
+      "link": "https://www.dn.se/sverige/beskeden-fran-c-distrikten-timmarna-fore-odesmotet/",
+      "description": "Med timmar kvar till ödesmötet tar C-distrikt ute i landet ställning till en möjlig Kristerssonregering. På lördagen kommer flera nya besked. – Förslaget går emot allt vi står för, säger Effie Kourlos, distriktsordförande i Jämtland.",
+      "pubDate": "2026-11-28T17:04:33Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M"
+      ]
+    },
+    {
+      "title": "Striden tätnar i C – falangen som leder",
+      "link": "https://www.expressen.se/nyheter/politik/striden-tatnar-i-c-falangen-som-leder/",
+      "description": "Centerpartiets förtroenderåd väntas bli en rysare. Ja-sidan uppges nu vara något större än nej-sidan, enligt uppgifter till Expressen. Men fortfarande har ingen falang majoritet – så många röster fattas.",
+      "pubDate": "2026-11-28T16:53:56Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C"
+      ]
+    },
+    {
+      "title": "Elisabeth Thand Ringqvist: ”Kommer inte vika oss för SD”",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=373acf86-c5b7-4298-b1b8-950ee9129df2",
+      "description": "Elisabeth Thand Ringqvists löfte",
+      "pubDate": "2026-11-28T16:34:33Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C"
+      ]
+    },
+    {
+      "title": "Så stor blir SD:s makt med en borgerlig regering",
+      "link": "https://www.dn.se/sverige/sa-stor-blir-sds-makt-med-en-borgerlig-regering/",
+      "description": "Centerpartiet vill samarbeta brett, medan Sverigedemokraterna siktar på en vågmästarroll. Frågan är hur stort partiets inflytande blir med en borgerlig regering. – I samma ögonblick som SD slutar tolerera regeringen är den i en väldigt utsatt position, säger statsvetaren Tommy Möller.",
+      "pubDate": "2026-11-28T16:27:22Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "SD",
+        "C"
+      ]
+    },
+    {
+      "title": "Då kan Dadgostar ta hem hela spelet",
+      "link": "https://www.expressen.se/kronikorer/viktor-barth-kron/da-kan-dadgostar-ta-hem-hela-spelet/",
+      "description": "Centerpartiets förtroenderåd på söndagen kan innebära slutet på den långa regeringsbildningen.&nbsp; Det kan också vara början på ett helt fenomenalt tillspetsat drama.",
+      "pubDate": "2026-11-28T15:40:45Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "V",
+        "C",
+        "Regeringsbildning"
+      ]
+    },
+    {
+      "title": "Åkesson kan fälla Kristerssonregering: ”Måste vi kunna vara beredda att göra”",
+      "link": "https://www.dn.se/sverige/akesson-kan-falla-kristerssonregering-maste-vi-kunna-vara-beredda-att-gora/",
+      "description": "NORRKÖPING. Jimmie Åkesson ser SD som tungan på vågen om en Kristerssonregering röstas fram på måndag. Samtidigt är han beredd att fälla regeringen om den inte klarar av att få igenom sin politik – och styra landet. – Det är riksdagens jobb att göra det, säger SD-ledaren.",
+      "pubDate": "2026-11-28T15:36:12Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M",
+        "SD"
+      ]
+    },
+    {
+      "title": "Åkesson om inflytandedebatten: Ett tröttmösseargument",
+      "link": "https://www.sverigesradio.se/artikel/9352214",
+      "description": "Jimmie Åkesson avfärdar debatten om Sverigedemokraternas inflytande inför måndagens statsministeromröstning om Ulf Kristersson. Frågan diskuteras flitigt inom Centerpartiet, men Åkesson menar att det är väljarna, inte andra partier, som ger SD inflytande. I lördagens tal kallar han resonemanget ett ”tröttmösseargument” och pekar på vad han anser krävs för att ändra de parlamentariska förutsättningarna. Samtidigt hävdar han att det är sannolikt att Kristersson blir statsminister.",
+      "pubDate": "2026-11-28T15:17:00Z",
       "source": "Sveriges Radio",
       "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
       "sourceType": "news",
       "topics": [
         "M",
+        "SD",
         "C",
         "Regeringsbildning"
       ]
     },
     {
-      "title": "Dagdostar uppmanar C",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=2e39b04a-797d-4c9a-8701-6a144abc4612",
-      "description": "Dadgostar: ”Vi finns här”",
-      "pubDate": "2026-11-28T10:06:15Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "V"
-      ]
-    },
-    {
-      "title": "V-topp: Bättre med en högerregering än att S driver högerpolitik",
-      "link": "https://www.dn.se/sverige/v-battre-med-en-hogerregering-an-att-s-driver-hogerpolitik/",
-      "description": "Nooshi Dadgostar lovar att göra sitt yttersta i förhandlingar om Centerpartiet röstar nej till Kristersson. Men kravet på ministerposter står fast, säger V-ledamoten Jonas Lindberg. – Just nu är det bättre med en högerregering som bedriver högerpolitik än att Magda ska göra det. Men det bästa är en fyrpartiregering där vi alla kompromissar, säger han.",
-      "pubDate": "2026-11-28T10:00:18Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "V",
-        "C",
-        "MP"
-      ]
-    },
-    {
-      "title": "Martin Liby Troein: I Kristerssons uppgörelse med C finns en ny förnedringsklausul",
-      "link": "https://www.dn.se/ledare/martin-liby-troein-i-kristerssons-uppgorelse-med-c-finns-en-ny-fornedringsklausul/",
-      "description": "Centerpartisterna lovades massor av sakpolitik om de gick åt höger – nu erbjuds de ett hån.",
-      "pubDate": "2026-11-28T09:05:36Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "C"
-      ]
-    },
-    {
-      "title": "Kristersson om SD: ”Inte kommit överens om något”",
-      "link": "https://www.expressen.se/nyheter/politik/kristersson-om-sd-inte-kommit-overens-om-nagot/",
-      "description": "En ny borgerlig regering kommer inte byta kurs. Det säger Ulf Kristersson (M) i TV4:s Nyhetsmorgon. – Det är alltså inte så att vi tänker byta riktning.",
-      "pubDate": "2026-11-28T08:56:01Z",
+      "title": "S-kängan till Kristersson: ”Lever i en fantasivärld”",
+      "link": "https://www.expressen.se/nyheter/politik/s-kangan-till-kristersson-lever-i-en-fantasivarld/",
+      "description": "Alla partier kan få en vågmästarroll om det blir en ny borgerlig regering, enligt Kristersson. Det får S-toppen Lena Hallengren att rasa. – Det är oärligt att hävda att man inte kommer vara beroende av SD, säger hon.",
+      "pubDate": "2026-11-28T15:15:33Z",
       "source": "Expressen",
       "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
       "sourceType": "news",
@@ -171,101 +233,39 @@
       ]
     },
     {
-      "title": "Insändare. Fälldins dotter: Håll gränsen mot SD",
-      "link": "https://www.dn.se/insandare/falldins-dotter-hall-gransen-mot-sd/",
-      "description": "INSÄNDARE. Centerkvinnorna i Västernorrland står inte bakom en högergir som accepterar inflytande av Sverigedemokraterna. Vi vill i stället se ett parti som går i en tydlig, självständig och konstruktiv opposition, skriver bland andra Eva Fälldin, dotter till den tidigare statsministern Thorbjörn Fälldin.",
-      "pubDate": "2026-11-28T08:07:34Z",
+      "title": "Jimmie Åkessons besked: ”Vi är inte dörrmatta”",
+      "link": "https://www.expressen.se/nyheter/politik/jimmie-akessons-besked-vi-ar-inte-dorrmatta/",
+      "description": "Från och med valet 2026 är SD ett regeringsparti eller ett oppositionsparti – ingen dörrmatta, meddelar Jimmie Åkesson under lördagen. – Ska vi garantera stöd för en regerings politik ska vi också sitta i den.",
+      "pubDate": "2026-11-28T15:13:59Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "SD"
+      ]
+    },
+    {
+      "title": "Lisa Magnusson: Inte konstigt att C-politikern gråter och säger att han hatar politik",
+      "link": "https://www.dn.se/ledare/lisa-magnusson-inte-konstigt-att-c-politikern-grater-och-sager-att-han-hatar-politik/",
+      "description": "Centerpartiet är på väg att fatta ett beslut som är förödande inte bara för dem själva utan för hela den svenska liberalismen. Men det finns faktiskt ett hopp.",
+      "pubDate": "2026-11-28T15:00:53Z",
       "source": "Dagens Nyheter",
       "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C"
+      ]
+    },
+    {
+      "title": "SD viktigaste partiet att motverka för C-väljare",
+      "link": "https://www.svt.se/nyheter/inrikes/sd-viktigaste-partiet-att-motverka-for-c-valjare",
+      "description": "Centerpartiet är det parti där störst andel väljare uppger att de röstade för att motverka andra partier. Nästan alla C-väljare som fick följdfrågan om vilka partier de ville motverka pekade i första hand ut Sverigedemokraterna. Det visar opublicerade siffror från Indikator Opinion som läckt till SVT från en annan källa.",
+      "pubDate": "2026-11-28T14:34:07Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
       "sourceType": "news",
       "topics": [
         "SD",
-        "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "Paarup-Petersen: Jag har kallats fascistkramare",
-      "link": "https://www.expressen.se/nyheter/politik/paarup-petersen-jag-har-kallats-fascistkramare/",
-      "description": "Niels Paarup-Petersen vill rösta ja till Ulf Kristersson på måndag.&nbsp; Nu berättar han att han kallats fascistkramare – av partivänner. ”Så jag hoppas att alla skärper sig lite och kommer ihåg att vi är partivänner. Inte fiender”, skriver han i ett Facebook-inlägg.&nbsp;",
-      "pubDate": "2026-11-28T07:41:20Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M"
-      ]
-    },
-    {
-      "title": "Insändare. C kan blockera SD genom att kräva nyckelposter",
-      "link": "https://www.dn.se/insandare/c-kan-blockera-sd-genom-att-krava-nyckelposter/",
-      "description": "INSÄNDARE. Det traditionella utskottsarbetet i riksdagen gör att många uppgörelser kan göras med hoppande majoriteter. Om Centerpartiet dessutom kräver ministerposter som blockerar Sverigedemokraternas mest illiberala program ökar sannolikheten för att en sådan regering kan fungera, skriver Max Hüttner.",
-      "pubDate": "2026-11-28T06:49:08Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "SD",
-        "C"
-      ]
-    },
-    {
-      "title": "Statsvetare: Då bör C-politiker lämna sina uppdrag",
-      "link": "https://www.dn.se/sverige/statsvetare-da-bor-c-politiker-lamna-sina-uppdrag/",
-      "description": "Flera av Centerns riksdagsledamöter har aviserat att de kommer att trycka rött i måndagens statsministeromröstning – oavsett vilket beslut som fattas av partiets förtroenderåd. – Exceptionellt, säger statsvetaren och Timbro-förläggaren Andreas Johansson Heinö, som anser att ledamöterna då bör överväga att lämna sina uppdrag.",
-      "pubDate": "2026-11-28T06:20:29Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "Insändare. Nu behövs ett nytt socialliberalt parti",
-      "link": "https://www.dn.se/insandare/nu-behovs-ett-nytt-socialliberalt-parti/",
-      "description": "INSÄNDARE. Nog kan Sverige bättre än de tre små partier som nu med Ulf Kristersson (M) som undergiven ledare öppnar för SD-politiken. Ett nytt socialliberalt parti som är värt namnet behövs, skriver Elisabet Näsman.",
-      "pubDate": "2026-11-28T05:10:12Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M"
-      ]
-    },
-    {
-      "title": "Insändare. Elisabeth Thand Ringqvist visar gott ledarskap",
-      "link": "https://www.dn.se/insandare/elisabeth-thand-ringqvist-visar-gott-ledarskap/",
-      "description": "INSÄNDARE. Liberalerna och Centerpartiet bör som liberala partier båda ingå i samma borgerliga regering. Det är viktigare att slåss för de liberala värderingarna snarare än att gömma sig bakom den ”röda linjen”, skriver C-medlemmen Krister Forsberg.",
-      "pubDate": "2026-11-28T05:00:04Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C",
-        "L"
-      ]
-    },
-    {
-      "title": "Insändare. Skulle Birgitta Ohlsson lura väljarna?",
-      "link": "https://www.dn.se/insandare/skulle-birgitta-ohlsson-lura-valjarna/",
-      "description": "INSÄNDARE. Att säga en sak och göra det diametralt motsatta får inte ske i politik som handlar om att förvalta väljarnas förtroende. Var Birgitta Ohlsson bara ett dragplåster för Centerpartiet att locka (lura) väljarna? undrar Marie Johansson.",
-      "pubDate": "2026-11-28T04:45:45Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C"
-      ]
-    },
-    {
-      "title": "Amanda Sokolnicki: Thand Ringqvist riskerar att krossa det Centerpartiet har byggt upp",
-      "link": "https://www.dn.se/ledare/amanda-sokolnicki-thand-ringqvist-riskerar-att-krossa-det-centerpartiet-har-byggt-upp/",
-      "description": "Vem ska rösta på Centerpartiet när det här är över?",
-      "pubDate": "2026-11-28T04:08:16Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
         "C"
       ]
     }
