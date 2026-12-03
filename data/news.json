@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T09:11:35.981482Z",
+  "updated_at": "2026-12-03T11:48:56.290214Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,200 +79,214 @@
   ],
   "news": [
     {
-      "title": "Max Hjelm: Dadgostar sa en sak i 78 dagar – nu vill hon att vi ska glömma den",
-      "link": "https://www.dn.se/ledare/max-hjelm-dadgostar-sa-en-sak-i-78-dagar-nu-vill-hon-att-vi-ska-glomma-den/",
-      "description": "Nu, när regeringsbildningen är över och de rödgröna förlorat, påstår Vänsterpartiet att de varit kompromissvilliga. Sanningen är en helt annan.",
-      "pubDate": "2026-12-02T06:04:11Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "V",
-        "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "De kan bli nya C-ministrar i den borgerliga regeringen",
-      "link": "https://www.svt.se/nyheter/inrikes/de-kan-bli-nya-c-ministrar-i-den-borgerliga-regeringen",
-      "description": "På fredag får Sverige en ny regering. Här är C-politikerna som kan ta plats vid sidan av Elisabeth Thand Ringqvist som centerpartistiska ministrar.",
-      "pubDate": "2026-12-02T04:45:50Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C"
-      ]
-    },
-    {
-      "title": "Tankesmedjorna om SD:s nya position: ”Kommer se radikal skiftning”",
-      "link": "https://www.svt.se/nyheter/inrikes/sds-nya-maktposition-kommer-se-radikal-skiftning",
-      "description": "Regeringsbeskedet ritar om det politiska landskapet och ställer nya krav på både Sverigedemokraterna och Centerpartiet. – Jag tror att den linjen som C har satt upp nu är helt godtycklig och vi kommer att se en utveckling som vi sett i de andra borgliga partierna, säger Adam Danieli, chef för tankesmedjan Timbro idé.",
-      "pubDate": "2026-12-01T21:36:49Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "SD",
-        "C"
-      ]
-    },
-    {
-      "title": "Avgångskraven mot S-ledaren: ”Kan vara rätt på längre sikt”",
-      "link": "https://www.dn.se/sverige/avgangskraven-mot-s-ledaren-kan-vara-ratt-pa-langre-sikt/",
-      "description": "Trots en rödgrön majoritet och S-ledarens uttalade tro på sin förmåga som ”stenhård förhandlare” är Ulf Kristersson åter statsminister. Nu växer frågan om S väg framåt inom partiet. Flera anser dock att det vore fel att byta partiledare just nu. – Jag tror att det kan vara rätt på lite längre sikt, säger en S-källa i riksdagen.",
-      "pubDate": "2026-12-01T19:57:32Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "Ulf Kristersson om avhoppet: ”Tack för den här tiden”",
-      "link": "https://www.sverigesradio.se/artikel/9354132",
-      "description": "Statsminister Ulf Kristersson kommenterar utrikesminister Maria Malmer Stenergards (M) avhopp från politiken med inlägg på sociala medier. ”Maria, tack för den här tiden och för allt du har gjort för mig, för regeringen och för Sverige”, skriver Kristersson. Kristersson skriver också att han beklagar att utrikesministern nu vill kliva av, och att hon är varmt välkommen tillbaka i hans lag.",
-      "pubDate": "2026-12-01T18:26:00Z",
+      "title": "Furtenbach: Troligt att övergångsbudgeten går vinnande",
+      "link": "https://www.sverigesradio.se/artikel/9355315",
+      "description": "Det är fortfarande öppet om vilken budget som kommer röstas genom av riksdagen nästa vecka. Regeringen behöver SD:s stöd för att få en majoritet, men partiet tänker inte ge det stödet nu. ”Står Sverigedemokraterna på sig, då låter det ju ganska troligt att övergångsbudgeten skulle gå vinnande ur det här spelet”, säger Ekots inrikespolitiske kommentator Fredrik Furtenbach.",
+      "pubDate": "2026-12-03T11:43:00Z",
       "source": "Sveriges Radio",
       "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
       "sourceType": "news",
       "topics": [
-        "M",
-        "Regeringsbildning"
+        "SD"
       ]
     },
     {
-      "title": "Rödgröna styret utökar sin politiska stab kraftigt: ”Osmakligt”",
-      "link": "https://www.dn.se/sverige/rodgrona-styret-utokar-sin-politiska-stab-kraftigt-osmakligt/",
-      "description": "Göteborgs 18 kommunalråd får en utökad stab av politiska sekreterare. Det rödgröna styrets ökar med omkring 50 procent samtidigt som oppositionens minskar. – Jag tycker det är osmakligt, säger Moderaternas Hampus Magnusson. – Jag tycker att omfördelningen är rimlig, säger Socialdemokraternas Jonas Attenius.",
-      "pubDate": "2026-12-01T17:20:30Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "title": "S och M kommer samtala om budgeten: ”Desperata”",
+      "link": "https://www.sverigesradio.se/artikel/9355281",
+      "description": "Socialdemokraterna kommer att träffa Moderaterna i eftermiddag för att samtala om budgeten, det uppger S-källor för Ekot. Mikael Damberg, Socialdemokraternas ekonomiskpolitiska talesperson bekräftar att han är inbjuden till samtal men ser det som att regeringen är desperat. Sverigedemokraterna gav idag besked om att partiet inte kommer att rösta för den budgetmotion som M, KD och L har lagt fram, utan kommer att rösta för övergångsbudgeten.",
+      "pubDate": "2026-12-03T11:09:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
       "sourceType": "news",
       "topics": [
         "S",
-        "M"
+        "M",
+        "SD"
       ]
     },
     {
-      "title": "Catia Hultquist: Elisabeth Thand Ringqvist har svidat om från flanell till östermalmsk sidenskjorta",
-      "link": "https://www.dn.se/kultur/catia-hultquist-elisabeth-thand-ringqvist-har-svidat-om-fran-flanell-till-ostermalmsk-sidenskjorta/",
-      "description": "Centerpartiet har inte bara gjort en politisk omsvängning – partiledaren har dessutom bytt stil. Elisabeth Thand Ringqvists flanellskjortor ligger numera för utförsäljning på Tradera. Verkligheten överträffar dikten, konstaterar Catia Hultquist.",
-      "pubDate": "2026-12-01T16:55:12Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C"
-      ]
-    },
-    {
-      "title": "Hur är det demokratiskt när majoriteten röstade för regeringsskifte?",
-      "link": "https://www.sverigesradio.se/artikel/9354022",
-      "description": "I en extrasändning från Ekot besvarades lyssnarnas frågor om regeringsbildningen. Lyssnaren David undrar hur det är demokratiskt att Ulf Kristersson (M) kommer bilda regering när majoriteten röstade för ett regeringsskifte. Statsvetaren Jenny Madestam svarar.",
-      "pubDate": "2026-12-01T16:42:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "title": "Inför regeringsförklaringen: Därför pratar alla om Ebba Busch (KD)",
+      "link": "https://www.svt.se/nyheter/inrikes/infor-regeringsforklaringen-darfor-pratar-alla-om-ebba-busch-kd",
+      "description": "Inför att Ulf Kristersson ska presentera sin nya regering är det framför allt en tung post, och ett tungt namn, som de mesta spekulationerna handlar om. – Det alla pratar om i det politiska Sverige är om Ebba Busch kommer bli ny utrikesminister, säger SVT:s politikreporter Tomas Nordenskiöld i Aktuellt.",
+      "pubDate": "2026-12-03T10:43:03Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
       "sourceType": "news",
       "topics": [
         "M",
-        "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "Så vände Kristersson spelplanen",
-      "link": "https://www.dn.se/podd/alskade-politik/sa-vande-kristersson-spelplanen/",
-      "description": "Fanns det en dold strategi från M-ledaren hela tiden? Och vem får regeringsbildningens röda kort? Programledare: Evelyn Jones. Med Annie Reuterskiöld och Hand Rosén. Producent: Sabina Marmullakaj. Ansvarig utgivare: Peter Wolodarski, Dagens Nyheter AB.",
-      "pubDate": "2026-12-01T16:20:32Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "Hur kunde Ulf Kristersson bli statsminister?",
-      "link": "https://www.sverigesradio.se/artikel/9354019",
-      "description": "I en extrasändning från Ekot besvarades lyssnarnas frågor om regeringsbildningen. Lyssnaren Anders undrar hur Ulf Kristersson (M) kunde bli statsminister när 127 riksdagsledamöter röstade för och 158 emot. Ekots inrikespolitiska kommentator Helena Gissén svarar.",
-      "pubDate": "2026-12-01T16:16:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "De tippas bli nya ministrar – och de väntas lämna",
-      "link": "https://www.dn.se/sverige/de-tippas-bli-nya-ministrar-och-de-vantas-lamna/",
-      "description": "Centerledaren Elisabeth Thand Ringqvist väntas ersätta Ebba Busch (KD) och bli näringsminister när den nya regeringen presenteras på fredag. Flera ministrar kan behöva lämna sina poster. Två moderater pekas särskilt ut.",
-      "pubDate": "2026-12-01T14:26:13Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "C",
         "KD"
       ]
     },
     {
-      "title": "KU återupptar Landerholmgranskningen – C gav de rödgröna majoritet",
-      "link": "https://www.dn.se/sverige/ku-aterupptar-landerholmgranskningen-c-gav-de-rodgrona-majoritet/",
-      "description": "Riksdagens konstitutionsutskott (KU) återupptar granskningen av skandalen kring den tidigare nationella säkerhetsrådgivaren Henrik Landerholm. Centerpartiet röstade med S, V och MP och gav därmed förslaget majoritet.",
-      "pubDate": "2026-12-01T13:03:45Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "title": "Muf-kravet om alkoholen: ”Ulf lovade”",
+      "link": "https://www.expressen.se/nyheter/politik/muf-kravet-om-alkoholen-ulf-lovade/",
+      "description": "Ulf Kristerssons (M) nya regering måste prioritera vallöftet om att sänka åldersgränsen på Systembolaget.&nbsp; Det skarpa kravet kommer från Moderata ungdomsförbundet. – Han stod på scen och lovade detta i valet, säger ordföranden Alice Landerholm.",
+      "pubDate": "2026-12-03T10:36:49Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
       "sourceType": "news",
       "topics": [
-        "C"
+        "M"
       ]
     },
     {
-      "title": "Om Centerns högersväng: ”Ett plåster som långsamt dras av”",
-      "link": "https://www.dn.se/sverige/om-centerns-hogersvang-ett-plaster-som-langsamt-dras-av/",
-      "description": "Var tionde lundabo röstade på Centerpartiet i riksdagsvalet. När DN ger sig ut i Lund för att ställa frågor om den högersväng som partiet gjort, går åsikterna isär. Vissa ser det som pragmatiskt och modigt – andra tycker att partiet svikit sitt viktigaste vallöfte.",
-      "pubDate": "2026-12-01T10:36:03Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "title": "SD nobbar borgerlig budget: ”För dålig”",
+      "link": "https://www.svt.se/nyheter/inrikes/sd-nobbar-regeringens-budget-for-dalig",
+      "description": "Sverigedemokraterna nobbar de borgerliga partiernas budgetförslag, meddelar partiets ekonomisk-politiska talesperson Henrik Vinge. – Det förslag som M, KD och L lägger är helt enkelt för dåligt, säger han till SVT Nyheter. I stället ska partiet rösta för övergångsbudgeten om det egna förslaget faller.",
+      "pubDate": "2026-12-03T10:28:37Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
       "sourceType": "news",
       "topics": [
-        "C"
+        "SD"
       ]
     },
     {
-      "title": "Insändare. Historien kommer att gå igen",
-      "link": "https://www.dn.se/insandare/historien-kommer-att-ga-igen/",
-      "description": "INSÄNDARE. Liberalernas röda linjer mot SD suddades ut en efter en och nu kommer Centern att gå igenom samma process. Det blev precis som Åkesson, Timbro och Elisabeth Thand Ringqvist planerat, skriver Göran Lund.",
-      "pubDate": "2026-12-01T10:34:56Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "title": "Kan vi lita på att Centern ljuger?",
+      "link": "https://www.expressen.se/kronikorer/viktor-barth-kron/kan-vi-lita-pa-att-centern-ljuger/",
+      "description": "Utan samverkan med SD blir regeringen Kristersson II bara ett kort avbrott på resan mot extravalet.",
+      "pubDate": "2026-12-03T10:22:13Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
       "sourceType": "news",
       "topics": [
-        "SD",
+        "M"
+      ]
+    },
+    {
+      "title": "Jubel i M-fästet efter Kristerssons comeback",
+      "link": "https://www.svt.se/nyheter/inrikes/jubel-i-m-fastet-efter-kristerssons-comeback",
+      "description": "Att Ulf Kristersson (M) har valts till statsminister välkomnas i Danderyd. Men i Moderaternas starkaste fäste finns också en oro för framtiden.",
+      "pubDate": "2026-12-03T10:06:01Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M",
+        "Regeringsbildning"
+      ]
+    },
+    {
+      "title": "C under spärren i ny mätning från Infostat",
+      "link": "https://www.expressen.se/nyheter/politik/c-under-sparren-i-ny-matning-fran-infostat/",
+      "description": "Centerpartiet blir näst minsta parti i en ny opinionsmätning från Infostat.&nbsp; Partiet hamnar under spärren – och stödet har halverats sedan september, enligt mätningen. Samtidigt är M mycket nära att ta över rollen som Sveriges största parti.&nbsp;",
+      "pubDate": "2026-12-03T09:39:05Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
         "C",
-        "L"
+        "Opinion"
       ]
     },
     {
-      "title": "Insändare. Centerpartiet har svikit väljarna",
-      "link": "https://www.dn.se/insandare/centerpartiet-har-svikit-sina-valjarna/",
-      "description": "INSÄNDARE. Centerpartiet har svikit sitt största vallöfte: att inte samarbeta med Sverigedemokraterna. Nu blir det som vi väljare röstade för inte verklighet, skriver Mikael Larsson.",
-      "pubDate": "2026-12-01T10:27:27Z",
+      "title": "Hen kan bli kulturminister i den nya regeringen",
+      "link": "https://www.dn.se/kultur/hen-kan-bli-kulturminister-i-den-nya-regeringen/",
+      "description": "På fredag presenterar statsminister Ulf Kristersson sin nya regering. Kommer moderaten Parisa Liljestrand fortsätta som kulturminister i fyra år till, eller får hon en efterträdare? DN har sonderat spekulationsterrängen.",
+      "pubDate": "2026-12-03T09:05:00Z",
       "source": "Dagens Nyheter",
       "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
       "sourceType": "news",
       "topics": [
-        "SD",
+        "M",
+        "Regeringsbildning"
+      ]
+    },
+    {
+      "title": "Sverigedemokraterna: Röstar inte på budgeten från M, KD och L",
+      "link": "https://www.dn.se/sverige/sverigedemokraterna-rostar-inte-pa-budgeten-fran-m-kd-och-l/",
+      "description": "Sverigedemokraterna tänker rösta nej till budgeten från M, KD och L. I stället ska partiet rösta på övergångsbudgeten. – Det förslag som de tre regeringspartierna M, KD och L lägger fram är helt enkelt för dåligt, säger Henrik Vinge (SD).",
+      "pubDate": "2026-12-03T09:03:18Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "SD"
+      ]
+    },
+    {
+      "title": "SD säger nej till regeringens budget",
+      "link": "https://www.sverigesradio.se/artikel/9355144",
+      "description": "Regeringen riskerar att förlora den första budgetomröstningen i riksdagen nästa vecka. S, V och MP har skrivit ihop ett gemensamt budgetförslag – som samlar fler röster än det förslag som tre av regeringspartierna lämnat in – om inte regeringspartierna och Sverigedemokraterna kan enas. SD:s ekonomiskpolitiska talesperson Henrik Vinge hoppas att regeringspartierna också ska rösta på övergångsbudgeten för att undvika att den rödgröna oppositionens budget ska vinna. ”Risken finns att det skulle kunna utlösa en regeringskris”, säger Henrik Vinge (SD) om regeringen skulle vara tvunget att regera på oppositionens budget.",
+      "pubDate": "2026-12-03T08:56:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "SD"
+      ]
+    },
+    {
+      "title": "Rödgröna är överens om budget",
+      "link": "https://www.expressen.se/nyheter/politik/rodgrona-presenterar-budget-hvcou/",
+      "description": "De rödgröna är överens om en budget. Det skriver de i en gemensam debattartikel – och riktar samtidigt en känga till C. ”Ett historiskt svek”, skriver företrädare för S, V och MP på Aftonbladet debatt .",
+      "pubDate": "2026-12-03T05:31:16Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": []
+    },
+    {
+      "title": "Insändare. Ge plats för annat än besvikelsen i rapporteringen",
+      "link": "https://www.dn.se/insandare/ge-plats-for-annat-an-besvikelsen-i-rapporteringen/",
+      "description": "INSÄNDARE. Efter Centerpartiets vägval känns det som att majoritetens perspektiv knappt existerar i medierna. Var är intervjuerna med alla de centerpartister och väljare som faktiskt tycker att beslutet var rätt, frågar sig Charlotte Schill Salomonsson.",
+      "pubDate": "2026-12-03T04:19:06Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
         "C"
+      ]
+    },
+    {
+      "title": "Resenärer till Thailand känner sig lurade av flygbolag",
+      "link": "https://www.dn.se/ekonomi/resenarer-till-thailand-kanner-sig-lurade-av-flygbolag/",
+      "description": "Tusentals svenskar är strandsatta i Thailand efter flygbolaget Norses konkurs. Många känner sig lurade av bolaget eftersom de lockades att betala resan direkt med en banköverföring, och därmed inte får pengarna tillbaka. – Ett tips är att kolla om andra flygbolag ställer upp med rabatterade hemresor, säger juristen Maja Lindstrand på Konsumentverket.",
+      "pubDate": "2026-12-02T20:40:08Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "MP"
+      ]
+    },
+    {
+      "title": "Susanne Nyström: Ulf Kristerssons regering klarade inte första testet",
+      "link": "https://www.dn.se/ledare/susanne-nystrom-ulf-kristerssons-regering-klarade-inte-forsta-testet/",
+      "description": "Ulf Kristersson säger att han vill leda en samarbetsregering. Det ger honom väldigt mycket att bevisa.",
+      "pubDate": "2026-12-02T18:47:15Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M"
       ]
     }
   ],
   "blogs": [
+    {
+      "title": "Facken får klara striden om arbetstidsförkortningen själva",
+      "link": "https://www.dagensarena.se/opinion/facken-far-klara-striden-om-arbetstidsforkortningen-sjalva/",
+      "description": "Med ett rödgrönt regeringsalternativ hade förbunden kunnat räkna med stöd från Rosenbad. Inlägget Facken får klara striden om arbetstidsförkortningen själva dök först upp på Dagens Arena .",
+      "pubDate": "2026-12-03T10:23:57Z",
+      "source": "Dagens Arena",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dagensarena.se&sz=64",
+      "sourceType": "blog",
+      "topics": []
+    },
+    {
+      "title": "”S måste överge tanken på att val vinns i mitten”",
+      "link": "https://www.dagensarena.se/innehall/s-maste-overge-tanken-pa-att-val-vinns-mitten/",
+      "description": "Anders Lindberg om Socialdemokraternas väg framåt efter valnederlaget Inlägget ”S måste överge tanken på att val vinns i mitten” dök först upp på Dagens Arena .",
+      "pubDate": "2026-12-02T14:09:52Z",
+      "source": "Dagens Arena",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dagensarena.se&sz=64",
+      "sourceType": "blog",
+      "topics": [
+        "S",
+        "MP"
+      ]
+    },
     {
       "title": "Tidö 2.0 är Vänsterpartiets fel",
       "link": "https://www.parabol.press/tido-2-0-ar-vansterpartiets-fel/",
@@ -319,30 +333,6 @@
       "sourceType": "blog",
       "topics": [
         "S"
-      ]
-    },
-    {
-      "title": "Centern har blivit svensk politiks Pinocchio",
-      "link": "https://www.dagensarena.se/opinion/centern-har-blivit-svensk-politiks-pinocchio/",
-      "description": "Får vi höra även centerpartister förklara varför kompromisserna med SD är bra? Inlägget Centern har blivit svensk politiks Pinocchio dök först upp på Dagens Arena .",
-      "pubDate": "2026-11-30T13:42:11Z",
-      "source": "Dagens Arena",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dagensarena.se&sz=64",
-      "sourceType": "blog",
-      "topics": [
-        "C"
-      ]
-    },
-    {
-      "title": "Hur mår egentligen Centern?",
-      "link": "https://www.dagensarena.se/innehall/hur-mar-egentligen-centern/",
-      "description": "Spricker partiet efter att man gjort Liberalernas resa men i raketfart? Inlägget Hur mår egentligen Centern? dök först upp på Dagens Arena .",
-      "pubDate": "2026-11-30T13:09:56Z",
-      "source": "Dagens Arena",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dagensarena.se&sz=64",
-      "sourceType": "blog",
-      "topics": [
-        "L"
       ]
     },
     {
@@ -406,19 +396,64 @@
       "topics": [
         "S"
       ]
-    },
-    {
-      "title": "Så skapas bilden av “falska balanser” och en polarisering som inte finns",
-      "link": "https://ledarsidorna.se/sa-skapas-bilden-av-falska-balanser-och-en-polarisering-som-inte-finns/",
-      "description": "Journalistikens och medias ideal om balans och opartiskhet, vilket återspeglas i det pressetiska regelverket skapar ofta en vrångbild av folkopinionen i olika sakfrågor. Med en historiskt polariserande svensk valrörelse i färskt minne är medias roll i bildsättningen av olika frågor högaktuell. Då det är media som i flera fall skapar konflikter och polarisering där ingen, [&#8230;]",
-      "pubDate": "2026-11-25T04:30:06Z",
-      "source": "Ledarsidorna",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=ledarsidorna.se&sz=64",
-      "sourceType": "blog",
-      "topics": []
     }
   ],
   "podcasts": [
+    {
+      "title": "Rak höger: Därför ville Åkesson ha in Centern i regeringen",
+      "link": "https://pod.space/kvartal/rak-hoger-darfor-ville-akesson-ha-in-centern-i-regeringen",
+      "description": "När Jimmie Åkesson försvarade sänkta inkomstskatter tyckte PM Nilsson att han lät som en åttiotalsmoderat. I Rak höger berättar Timbrochefen vad Moderaterna upptäckte om SD under Tidöåren och hur nära Magdalena Andersson var att få ihop en regering. Om budgeten faller ser han bara en utväg för Ulf Kristersson.",
+      "pubDate": "2026-12-03T06:19:59Z",
+      "source": "Kvartal",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "S",
+        "M",
+        "SD"
+      ]
+    },
+    {
+      "title": "Inläst: Journalisterna är vår tids ludditer",
+      "link": "https://pod.space/kvartal/inlast-journalisterna-ar-var-tids-ludditer",
+      "description": "När både Socialdemokraterna och Sverigedemokraterna är i opposition är det logiskt att söka ett samarbete. Att stå upp för en svensk majoritetskultur passar båda partierna, skriver Widar Andersson. Inläsare: Magnus Thorén",
+      "pubDate": "2026-12-03T05:30:00Z",
+      "source": "Kvartal",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "S",
+        "SD"
+      ]
+    },
+    {
+      "title": "Han dömer ut MP:s energipolitik | Fredagsintervjun",
+      "link": "https://pod.space/kvartal/han-domer-ut-mps-energipolitik-fredagsintervjun",
+      "description": "Miljöpartiets energipolitik får kritik av den egna medlemmen Take Aanstoot. Han förklarar varför han röstar på Socialdemokraterna, men varnar även för att låta S och C styra energipolitiken. Om MP får ansvaret är hans besked: ”Det vore katastrofalt”. Han befarar fler effekttoppar och mer elbrist på vintern. Aanstoot beskriver hur energifattigdomen i Kenya får honom att börja räkna på Sveriges energibehov. Slutsatsen blir att kärnkraft behövs, en hållning som kostar honom vänner. Magnus Thorén prövar invändningarna om kärnavfall, uranbrytning och kostnader. Aanstoot framhåller industrins behov av stabila elpriser och ifrågasätter att batterier och smarta elnät kan ersätta kärnkraften.",
+      "pubDate": "2026-12-02T17:00:00Z",
+      "source": "Kvartal",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "S",
+        "MP"
+      ]
+    },
+    {
+      "title": "Suhonen: ”Åkesson styr alla partierna” | Veckopanelen",
+      "link": "https://pod.space/kvartal/suhonen-akesson-styr-alla-partierna-veckopanelen",
+      "description": "Jimmie Åkesson styr alla partierna, hävdar Daniel Suhonen. Han menar att SD-ledarens besked sätter fart på regeringsbildningen och gör det möjligt för Centern att välja en borgerlig regering. Åkesson anpassar sig till Centerns röda linje på ett sätt som Vänsterpartiet inte gör, enligt Suhonen. Karin Källström ser en chans för Centern att påverka högerns politik. Paulina Neuding invänder mot bilden av SD som motorn i regeringsbildningen. Hon menar att Socialdemokraterna och Magdalena Andersson agerar som om de har mer makt än de har. Källström lägger en del av ansvaret för SD:s inflytande på Socialdemokraterna. Suhonen kritiserar Centerns vägval med hänvisning till löftet att inte stödja sig på SD. Får C-ledningen stöd i förtroenderådet?",
+      "pubDate": "2026-12-02T14:00:00Z",
+      "source": "Kvartal",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "S",
+        "SD",
+        "V",
+        "Regeringsbildning"
+      ]
+    },
     {
       "title": "Kan vindkraftskritiker vara med i MP? | Fredagsintervjun",
       "link": "https://pod.space/kvartal/kan-vindkraftskritiker-vara-med-i-mp-fredagsintervjun",
@@ -564,56 +599,6 @@
         "M",
         "SD",
         "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "339. Centerns inbördeskrig",
-      "link": "https://pod.space/politikrummet/339-centerns-inbordeskrig",
-      "description": "Centerledaren Elisabeth Thand Ringqvist vill hoppa över till Kristerssons lag. Kommer hon att få med sig partiet – eller blir högersvängen hennes fall? I riksdagsstudion: Filippa Rogvall, Max V Karlsson och Viktor Barth-Kron Producent: Anna Westman Swantesson Ansvarig utgivare: Klas Granström, Expressen AB",
-      "pubDate": "2026-11-27T12:40:58Z",
-      "source": "Politikrummet",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "M",
-        "C"
-      ]
-    },
-    {
-      "title": "Chockbeskedet: ”Ovanligt att C är så öppet sönderslitet”",
-      "link": "https://pod.space/alskadepolitik/chockbeskedet-ovanligt-att-c-ar-sa-oppet-sonderslitet",
-      "description": "Efter ett känslomässigt maratonmöte kom Centerpartiet med ett beslut. Får Kristersson en ”kaosregering” om C-beslutet håller till måndag? Ansvarig utgivare: Peter Wolodarski, Dagens Nyheter AB.",
-      "pubDate": "2026-11-27T12:02:24Z",
-      "source": "Älskade politik",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "M",
-        "C"
-      ]
-    },
-    {
-      "title": "Fredagsintervjun: Det stundar en vinter i Ukraina utan dess like",
-      "link": "https://pod.space/kvartal/fredagsintervjun-det-stundar-en-vinter-i-ukraina-utan-dess-like",
-      "description": "Sedan flera år kör han regelbundet lastbilar, materiel och förnödenheter till Ukraina genom organisationen som han grundat: Blågula bilen. Take Aanstoot har också ett långt förflutet inom Miljöpartiet och har engagerat sig särskilt i energifrågor. Den här vintern bedöms bli särskilt hård och kall för många i Ukraina på grund av Rysslands terrorbombningar. Har kriget förändrat hans syn på klassiska gröna värden kring försvar, kärnkraft och behovet av en stark, och kanske också om det krävs repressiv stat? Och vore det bra eller dåligt för klimatet om Mp får inflytande över energipolitiken i en framtida regering?",
-      "pubDate": "2026-11-27T11:50:00Z",
-      "source": "Kvartal",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "MP"
-      ]
-    },
-    {
-      "title": "Pelle Zackrisson om Jomshofs framtid | Rak höger",
-      "link": "https://pod.space/kvartal/pelle-zackrisson-om-jomshofs-framtid-rak-hoger",
-      "description": "Striden om svenskhet i Sverigedemokraterna är över, enligt Pelle Zackrisson. Han pekar på att Jimmie Åkesson delar reklam för Richard Jomshofs bok på Facebook. Det är en signal om att Jomshof inte ska petas från utskott, menar Zackrisson. ”Han sitter säkert”, säger han. Men frågan om ursprungets betydelse finns kvar. Enligt Zackrisson står alla SD-källor han talar med bakom öppen svenskhet, där det går att bli kulturellt svensk genom assimilering. Han kopplar bråket till sökandet efter en syndabock för valbakslaget. Själv pekar han på bristande ideologisk utveckling under Tidösamarbetet och svag kommunikation om genomförda reformer som möjliga förklaringar. Samtidigt beskriver hans SD-källor Tidöavtalet som en framgång.",
-      "pubDate": "2026-11-27T10:00:00Z",
-      "source": "Kvartal",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "SD"
       ]
     }
   ]
