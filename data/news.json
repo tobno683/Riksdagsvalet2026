@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T16:10:59.786053Z",
+  "updated_at": "2026-12-04T23:22:43.638778Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,6 +79,170 @@
   ],
   "news": [
     {
+      "title": "Marmorstein: Tre ministrar som får det tufft",
+      "link": "https://www.svt.se/nyheter/inrikes/marmorstein-tre-ministrar-som-far-det-tufft",
+      "description": "Näringsminister Elisabeth Thand Ringqvist (C), finansminister Elisabeth Svantesson (M) och klimatminister Emma Ytterell (C). De är ministrarna som kommer få en särskilt utmanande mandatperiod enligt SVT:s inrikespolitiska kommentator Elisabeth Marmorstein.",
+      "pubDate": "2026-12-04T23:00:05Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M",
+        "C"
+      ]
+    },
+    {
+      "title": "Centerns prägel på regeringsförklaringen",
+      "link": "https://www.sverigesradio.se/artikel/9356467",
+      "description": "I regeringsförklaringen från statsminister Ulf Kristersson (M) vad det fokus på flera politikområden för att blidka fyra partier. Det gäller inte minst Centerpartiet som nu ta plats i regeringen med profilfrågor som landsbygd, företagande och arbetsmarknad. Det blir också Centerpartiet som tar hand om posterna som näringsminister, arbetsmarknadsminister och miljö- och klimatminister.",
+      "pubDate": "2026-12-04T20:51:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M",
+        "C",
+        "Regeringsbildning"
+      ]
+    },
+    {
+      "title": "Experterna om Kristerssons nya regering: ”Var en skräll”",
+      "link": "https://www.expressen.se/nyheter/politik/experterna-om-kristerssons-nya-regering-var-en-skrall/",
+      "description": "Sverige har fått en ny regering.&nbsp; Den är rekordstor – med åtta helt nya namn.&nbsp; Samtidigt har tio veteraner nya uppdrag.&nbsp; Statsvetarna Andreas Johansson Heinö och Jenny Madestam pekar på olika partier som ”vinnare”.&nbsp;",
+      "pubDate": "2026-12-04T20:47:36Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M"
+      ]
+    },
+    {
+      "title": "Sverige föll i EM-premiären: ”Irriterad”",
+      "link": "https://www.dn.se/sport/sverige-foll-i-em-premiaren-irriterad/",
+      "description": "Det renoverade svenska handbollslandslaget förlorade EM-premiären mot Tyskland. Sverige föll med 23–29 i Bratislava. – Jag är irriterad, vi har läge att göra det bättre, säger Emma Lindqvist till Viaplay.",
+      "pubDate": "2026-12-04T19:16:05Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "MP"
+      ]
+    },
+    {
+      "title": "Andreas Carlson (KD) petad som minister – nya jobbet",
+      "link": "https://www.expressen.se/nyheter/politik/andreas-carlson-kd-petad-som-minister-nya-jobbet/",
+      "description": "Tidigare bostads- och infrastruktursministern Andreas Carlson (KD) missade riksdagsplatsen i valet. När Kristersson presenterade sin nya regering i dag så var han en av dem som petades. Nu står det klart att Carlson har fått ett nytt jobb.",
+      "pubDate": "2026-12-04T18:40:35Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M"
+      ]
+    },
+    {
+      "title": "Nya regeringen vill ha breddad elbilspremie",
+      "link": "https://teknikensvarld.expressen.se/nyheter/bil-och-trafik/elbil-laddhybrid/nya-regeringen-vill-ha-breddad-elbilspremie/",
+      "description": "I samband med fredagens regeringsförklaring presenterade statsminister Ulf Kristersson en breddad elbilspremie. Han betonade också att svenska hushåll ska skyddas mot höga drivmedelspriser.",
+      "pubDate": "2026-12-04T17:49:20Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M",
+        "Regeringsbildning"
+      ]
+    },
+    {
+      "title": "Kristersson petade sju – kan få miljonersättning",
+      "link": "https://www.expressen.se/nyheter/politik/kristersson-petade-sju-kan-fa-miljonersattning/",
+      "description": "Ulf Kristersson petade sju ministrar från sin förra regering. Men ministrarna lämnar inte regeringen lottlösa. Var och en av dem kan ha rätt till ersättning på omkring två miljoner kronor.",
+      "pubDate": "2026-12-04T17:20:05Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M"
+      ]
+    },
+    {
+      "title": "Nya klimatministern: Måste samarbeta med alla partier",
+      "link": "https://www.dn.se/sverige/nya-klimatministern-maste-samarbeta-med-alla-partier/",
+      "description": "Utsläppen ska minska snabbare med den nya regeringen, lovar Ulf Kristersson. Men SD har redan sagt nej till hans första budget och angett klimatpolitiken som skäl. – Jag kommer att behöva samarbeta med alla partier, säger nya klimatministern Emma Ytterell (C).",
+      "pubDate": "2026-12-04T17:02:07Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M"
+      ]
+    },
+    {
+      "title": "Tomas Ramberg: Ingen fredspipa om energin",
+      "link": "https://www.dn.se/sverige/tomas-ramberg-ingen-fredspipa-om-energin/",
+      "description": "Det finns en lucka i Ulf Kristerssons regeringsförklaring. Trots försäkringar om att vara en ”samarbetsregering” har ett viktigt löfte om samarbete lyfts bort. Genom att utse Carl-Oskar Bohlin till energiminister signalerar regeringen fortsatt konflikt i energipolitiken.",
+      "pubDate": "2026-12-04T17:00:57Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M"
+      ]
+    },
+    {
+      "title": "SD: Tidö-partierna har gjort upp om budgeten",
+      "link": "https://www.sverigesradio.se/artikel/9356187",
+      "description": "De tidigare Tidö-partierna M, KD, L och SD överens om att stödja övergångsbudgeten med ett antal tillägg meddelar Sverigedemokraternas Henrik Vinge. ”Det viktigaste tillägget för oss där har ju varit elstödet för att kunna hålla nere priserna på el för hushållen”, säger han. Finansminister Elisabeth Svantesson skriver i en kommentar till Ekot att moderaterna fört budgetsamtal med alla partier i riksdagen, att alla partier har fått samma möjlighet att påverka och att samtalen fortsätter. Den övergångsbudget som övergångsregeringen la på riksdagens bord är fortfarande ett alternativ, skriver hon.",
+      "pubDate": "2026-12-04T16:42:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M",
+        "SD"
+      ]
+    },
+    {
+      "title": "Nya kulturministern om extra stöd till public service: ”Kommer att visa sig”",
+      "link": "https://www.dn.se/kultur/nya-kulturministern-om-extra-stod-till-public-service-kommer-att-visa-sig/",
+      "description": "Centerpartiet har under valrörelsen drivit på för mer pengar till public service efter de ökade kostnaderna i marknätet. Som ny kulturminister är Niels Paarup-Petersen (C) mer försiktig i sina uttalanden. – Vi kommer så klart driva vår politik i en regering på alla möjliga olika områden. Så det är klart att vi tar med det, men vad som blir i slutändan kommer att visa sig, säger han till DN.",
+      "pubDate": "2026-12-04T16:26:21Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C"
+      ]
+    },
+    {
+      "title": "Furtenbach: ”Högsta post Moderaterna kunde tänka sig att släppa”",
+      "link": "https://www.sverigesradio.se/artikel/9356593",
+      "description": "Nu har Sverige en regering på plats, och idag presenterade statsminister Ulf Kristersson vilka som tillträder ministerposterna. Bland annat får KD-ledaren Ebba Busch uppdraget som utrikesminister. ”Utrikesminister är den högsta post som Moderaterna kunde tänka sig att släppa”, säger Ekots politikkommentator Fredrik Furtenbach.",
+      "pubDate": "2026-12-04T16:14:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M",
+        "KD",
+        "Regeringsbildning"
+      ]
+    },
+    {
+      "title": "Barn- och idrottsminister: Nike Örbrink (KD)",
+      "link": "https://www.sverigesradio.se/artikel/9356316",
+      "description": "Kristdemokraten Nike Öbrink blir barn- och idrottsminister. Det är en ny kombinerad roll, där idrottsministern nu även får ansvar för barn. Rollen fanns inte i den tidigare Kristersson-regeringen. Örbrink kommer senast från rollen som gruppledare för Kristdemokraterna i Stockholm stad, och ledamot i Stockholms kommunfullmäktige.",
+      "pubDate": "2026-12-04T16:09:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M",
+        "KD"
+      ]
+    },
+    {
       "title": "Näringsminister och vice statsminister: Elisabeth Thand Ringqvist (C)",
       "link": "https://www.sverigesradio.se/artikel/9356322",
       "description": "Elisabeth Thand Ringqvist valdes till partiledare för Centerpartiet i november 2025, och blev därmed den fjärde personen på posten efter valet 2022. Thand Ringqvist är 54 år gammal, och växte upp på Frösön i Östersunds kommun i Jämtland. Hon har bland annat jobbat som managementkonsult och vd för Företagarna, och var politiskt sakkunnig hos näringsminister Maud Olofsson under Alliansens första mandatperiod.",
@@ -101,170 +265,6 @@
       "sourceType": "news",
       "topics": [
         "C"
-      ]
-    },
-    {
-      "title": "Ministrarnas skelett i garderoben: Gräs, böter och fejklegg",
-      "link": "https://www.dn.se/sverige/ministrarnas-skelett-i-garderoben-gras-boter-och-fejklegg/",
-      "description": "– Jag har inget spännande att bjuda på där, säger statsminister Ulf Kristersson. Men hans nytillträdda ministrar har mer att säga om sina gamla synder. Så här svarar de på frågan: ”Vad har du för skelett i garderoben?”",
-      "pubDate": "2026-12-04T16:04:02Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "Socialminister: Lina Nordquist (L)",
-      "link": "https://www.sverigesradio.se/artikel/9356334",
-      "description": "Ny socialminister i regeringen blir liberalen Lina Nordquist. Hon är docent i fysiologi och har doktorerat med sin forskning om diabetes och har varit partiets sjukvårdspolitiska talesperson. När Liberalerna skulle ta ställning till partiets hållning gentemot Sverigedemokraterna sågs Lina Nordquist som en försvarare av partledningens linje.",
-      "pubDate": "2026-12-04T16:03:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "SD",
-        "L"
-      ]
-    },
-    {
-      "title": "Utmaningen: ”Hålla Åkesson på gott humör utan att C imploderar”",
-      "link": "https://www.svt.se/nyheter/inrikes/utmaningen-halla-akesson-pa-gott-humor-utan-att-c-imploderar",
-      "description": "Med regeringsförklaring, konselj på slottet och glada miner från nya ministrar kan fredagen mycket väl ha varit Ulf Kristerssons lyckligaste dag under hela mandatperioden. Redan nästa vecka börjar minoritetsregerandets svåra prövningar. En rad svåra utmaningar väntar Ulf Kristersson.",
-      "pubDate": "2026-12-04T16:01:37Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "SD"
-      ]
-    },
-    {
-      "title": "Arbetsmarknadsminister: Magnus Demervall (C)",
-      "link": "https://www.sverigesradio.se/artikel/9356319",
-      "description": "Centerpartisten Magnus Demervall från Segersta utanför Bollnäs blir ny arbetsmarknadsminister. Under sina år i ungdomsförbundet skapade han rubriken med en kampanj som var skarpt kritisk till fackföreningarnas inflytande på arbetsmarknaden, ”Fuck facket 4 ever”. Som tidigare vd för Företagarna har han också argumenterat för att fackens makt ska begränsas.",
-      "pubDate": "2026-12-04T16:01:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C"
-      ]
-    },
-    {
-      "title": "Kulturminister: Niels Paarup-Petersen (C)",
-      "link": "https://www.sverigesradio.se/artikel/9356302",
-      "description": "Centerpartisten Niels Paarup-Petersen får jobbet som kultur- och demokratiminister i den nya regeringen. Hans politiska karriär började i Malmö där han engagerat sig för frågor som rör Öresundsregionen, digitalisering och utbildning. Om nya uppdraget säger Paarup-Petersen att han inte är här för att kulturkriga mot kulturen utan vill skapa kulturpolitik med kulturen.",
-      "pubDate": "2026-12-04T15:59:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C"
-      ]
-    },
-    {
-      "title": "Minister för civilt försvar: Tobias Karlström (KD)",
-      "link": "https://www.sverigesradio.se/artikel/9356280",
-      "description": "Kristdemokraten Tobias Karlström från Täby tar över efter Carl-Oscar Bohlin som minister för civilt försvar. Han är född och uppvuxen i Täby och det är också där han politiska karriär tog fart. Innan uppdraget som kommunalråd har han haft flera olika roller inom näringslivet.",
-      "pubDate": "2026-12-04T15:58:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "KD"
-      ]
-    },
-    {
-      "title": "Miljö och klimatminister: Emma Ytterell (C)",
-      "link": "https://www.sverigesradio.se/artikel/9356264",
-      "description": "Centerpartisten Emma Ytterell, tidigare Wiesner, blir ny miljö- och klimatminister i regeringen. Hon kommer närmast från Europapolitiken där hon drivit på för sänkta utsläpp och för att värna skogsbruket. Det politiska engagemanget växte fram när hon som 13-åring såg Al Gores film ”En obekväm sanning” och kände att klimatet är en ödesfråga.",
-      "pubDate": "2026-12-04T15:56:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C"
-      ]
-    },
-    {
-      "title": "De blir C-nykomlingarna i regeringen: ”Håll gränsen”",
-      "link": "https://www.dn.se/sverige/de-blir-c-nykomlingarna-i-regeringen-hall-gransen/",
-      "description": "Ett splittrat Centerpartiet får fem ministerposter i den nya regeringen. Flera tunga namn från valrörelsen hamnar utanför – bara två av C-ministrarna kommer från riksdagsgruppen. En av dem vill hellre söka stöd till vänster än hos SD. – Vi ska se till att vi för en politik som ligger i den här regeringsförklaringen och inte i deras politik, säger nya nya landsbygdsministern Hanna Wagenius.",
-      "pubDate": "2026-12-04T15:44:47Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C"
-      ]
-    },
-    {
-      "title": "Ebba Busch: Vi kommer fortsätta att fördöma Israel",
-      "link": "https://www.dn.se/sverige/ebba-busch-vi-kommer-fortsatta-att-fordoma-israel/",
-      "description": "Sveriges utrikespolitiska linje ligger fast, deklarerar nya utrikesministern Ebba Busch (KD) – känd för sin frispråkighet och sina drastiska formuleringar. – Jag ser fram mot att addera ännu större engagemang för barns rättigheter och situation i världen, säger hon om Sveriges politik framöver.",
-      "pubDate": "2026-12-04T15:42:22Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "KD"
-      ]
-    },
-    {
-      "title": "Skrällar och skelett i garderoben – så blir nya regeringen",
-      "link": "https://www.dn.se/podd/alskade-politik/skrallar-och-skelett-i-garderoben-sa-blir-nya-regeringen/",
-      "description": "5 centerpartister från ett splittrat parti tar plats i Ulf Kristerssons regering. Vilka är de största skrällarna – och vilka har petats?",
-      "pubDate": "2026-12-04T15:02:57Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "C"
-      ]
-    },
-    {
-      "title": "Ministrarna avslöjar sina tidigare synder",
-      "link": "https://www.expressen.se/podcast/politikrummet-1/ministrarna-avslojar-sina-tidigare-synder/",
-      "description": "Tio ministrar får byta portfölj i Ulf Kristerssons nya regering – och åtta helt färska namn kommer in. Vad har de för lik i lasten och skelett i garderoben?&nbsp; Och hur blir egentligen ”The Swedish Busch administration”? Lyssna på ”Politikrummet”.",
-      "pubDate": "2026-12-04T14:50:53Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "KD"
-      ]
-    },
-    {
-      "title": "Leo Gerdén: Någon lär behöva sätta munkavle på nya ministern",
-      "link": "https://www.dn.se/kultur/leo-gerden-nagon-lar-behova-satta-munkavle-pa-nya-ministern/",
-      "description": "Den nya kulturministern står framför en omöjlig balansgång. Motviljan mot Niels Paarup-Petersen kan komma att förena vänstern med Sverigedemokraterna, skriver centerpolitikern Leo Gerdén.",
-      "pubDate": "2026-12-04T14:15:52Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "SD"
-      ]
-    },
-    {
-      "title": "M, L, KD och SD överens om övergångsbudgeten",
-      "link": "https://www.svt.se/nyheter/inrikes/m-l-kd-och-sd-overens-om-overgangsbudgeten",
-      "description": "Moderaterna, Liberalerna, Kristdemokraterna och Sverigedemokraterna har enats om en budget. Detta efter samtal om övergångsbudgeten som gjort SD tillräckligt nöjda. – Det är en ganska bra produkt ändå, säger Henrik Vinge, partiets ekonomiskpolitiska talesperson.",
-      "pubDate": "2026-12-04T14:13:39Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "SD",
-        "KD",
-        "L"
       ]
     }
   ],
