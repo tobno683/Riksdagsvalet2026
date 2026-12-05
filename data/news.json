@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T23:22:43.638778Z",
+  "updated_at": "2026-12-05T04:32:45.172000Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -78,6 +78,18 @@
     }
   ],
   "news": [
+    {
+      "title": "Amanda Sokolnicki: Anders Borgs förtäckta hot visar hur illa ute Centern är",
+      "link": "https://www.dn.se/ledare/amanda-sokolnicki-anders-borgs-fortackta-hot-visar-hur-illa-ute-centern-ar/",
+      "description": "Centern behöver inte förhandla budget med SD, sa borgerligheten för att få Elisabeth Thand Ringqvist att ta betet. Nu, när hon nappat, låter det annorlunda.",
+      "pubDate": "2026-12-05T04:15:58Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C"
+      ]
+    },
     {
       "title": "Marmorstein: Tre ministrar som får det tufft",
       "link": "https://www.svt.se/nyheter/inrikes/marmorstein-tre-ministrar-som-far-det-tufft",
@@ -230,41 +242,29 @@
       ]
     },
     {
-      "title": "Barn- och idrottsminister: Nike Örbrink (KD)",
-      "link": "https://www.sverigesradio.se/artikel/9356316",
-      "description": "Kristdemokraten Nike Öbrink blir barn- och idrottsminister. Det är en ny kombinerad roll, där idrottsministern nu även får ansvar för barn. Rollen fanns inte i den tidigare Kristersson-regeringen. Örbrink kommer senast från rollen som gruppledare för Kristdemokraterna i Stockholm stad, och ledamot i Stockholms kommunfullmäktige.",
-      "pubDate": "2026-12-04T16:09:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "title": "Ministrarnas skelett i garderoben: Gräs, böter och fejkleg",
+      "link": "https://www.dn.se/sverige/ministrarnas-skelett-i-garderoben-gras-boter-och-fejklegg/",
+      "description": "– Jag har inget spännande att bjuda på där, säger statsminister Ulf Kristersson. Men hans nytillträdda ministrar har mer att säga om sina gamla synder. Så här svarar de på frågan: ”Vad har du för skelett i garderoben?”",
+      "pubDate": "2026-12-04T16:04:02Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
       "sourceType": "news",
       "topics": [
         "M",
-        "KD"
-      ]
-    },
-    {
-      "title": "Näringsminister och vice statsminister: Elisabeth Thand Ringqvist (C)",
-      "link": "https://www.sverigesradio.se/artikel/9356322",
-      "description": "Elisabeth Thand Ringqvist valdes till partiledare för Centerpartiet i november 2025, och blev därmed den fjärde personen på posten efter valet 2022. Thand Ringqvist är 54 år gammal, och växte upp på Frösön i Östersunds kommun i Jämtland. Hon har bland annat jobbat som managementkonsult och vd för Företagarna, och var politiskt sakkunnig hos näringsminister Maud Olofsson under Alliansens första mandatperiod.",
-      "pubDate": "2026-12-04T16:07:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C",
         "Regeringsbildning"
       ]
     },
     {
-      "title": "Landsbygdsminister: Hanna Wagenius (C)",
-      "link": "https://www.sverigesradio.se/artikel/9356326",
-      "description": "Hanna Wagenius är 38 år och är uppvuxen i Bruksvallarna, i Härjedalen, och valdes till ordförande för Centerpartiets ungdomsförbund när hon var 22 år. Under hennes tid i ungdomsförbundet skapade hon debatt när hon drev på för att avskaffa sexköpslagen. Något som kritiserades av bland annat kvinnoorganisationer. Efter tiden i ungdomsförbundet utbildade hon sig till jurist vid Uppsala universitet och har engagerat sig som kommunpolitiker i Östersund.",
-      "pubDate": "2026-12-04T16:05:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "title": "Utmaningen: ”Hålla Åkesson på gott humör utan att C imploderar”",
+      "link": "https://www.svt.se/nyheter/inrikes/utmaningen-halla-akesson-pa-gott-humor-utan-att-c-imploderar",
+      "description": "Med regeringsförklaring, konselj på slottet och glada miner från nya ministrar kan fredagen mycket väl ha varit Ulf Kristerssons lyckligaste dag under hela mandatperioden. Redan nästa vecka börjar minoritetsregerandets svåra prövningar. En rad svåra utmaningar väntar Ulf Kristersson.",
+      "pubDate": "2026-12-04T16:01:37Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
       "sourceType": "news",
       "topics": [
-        "C"
+        "M",
+        "SD"
       ]
     }
   ],
@@ -414,18 +414,6 @@
         "S",
         "C",
         "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "När Socialdemokraterna tappade kontakten med verkligheten",
-      "link": "https://ledarsidorna.se/nar-socialdemokraterna-tappade-kontakten-med-verkligheten/",
-      "description": "Socialdemokraternas genomklappning och kris har flera förklaringar och samverkande faktorer. En av de tyngsta är ofrånkomligen det faktum att partiet idag saknar den naturliga koppling till verkligheten som partiet byggt på. Och frågan är ytterst om den politiska grundlagen gäller även partiet. Den om att varje partis opinonsstöd börjar och slutar i samma punkt. Noll [&#8230;]",
-      "pubDate": "2026-11-27T03:33:43Z",
-      "source": "Ledarsidorna",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=ledarsidorna.se&sz=64",
-      "sourceType": "blog",
-      "topics": [
-        "S"
       ]
     }
   ],
