@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T13:54:32.228202Z",
+  "updated_at": "2026-12-05T21:37:18.285798Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,6 +79,128 @@
   ],
   "news": [
     {
+      "title": "Svantesson: Regeringen har enats om ny budget",
+      "link": "https://www.sverigesradio.se/artikel/9356936",
+      "description": "Regeringen har enats om ett nytt budgetförslag med elstöd till hushållen och sänkt skatt på jordbruksdiesel, enligt finansminister Elisabeth Svantesson. Förslaget kompletterar övergångsbudgeten med åtgärder som regeringen vill införa vid årsskiftet. Samtal med samtliga oppositionspartier fortsätter för att söka brett stöd. Budgeten innehåller även åtgärder som enligt Svantesson ska hindra vissa museer från att stänga.",
+      "pubDate": "2026-12-05T21:09:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M"
+      ]
+    },
+    {
+      "title": "Svaret från C – efter Thand Ringqvists kritiserade ord om budgeten",
+      "link": "https://www.expressen.se/nyheter/politik/svaret-fran-c-efter-thand-ringqvists-kritiserade-ord-om-budgeten/",
+      "description": "Elisabeth Thand Ringqvist sa i ”Nyhetsmorgon” att C förhandlar om budgeten med alla oppositionspartier i helgen.&nbsp; Men S, MP, V och SD förnekade det. &nbsp; C står dock fast vid orden. – Vi har inget mer att tillägga i nuläget, säger hennes pressekreterare Olle Romlin.&nbsp;",
+      "pubDate": "2026-12-05T20:35:51Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C"
+      ]
+    },
+    {
+      "title": "Regeringen överens om budget: Elstöd till hushåll",
+      "link": "https://www.dn.se/sverige/regeringen-overens-om-budget-elstod-till-hushall/",
+      "description": "Regeringen är överens om en budget, meddelar finansminister Elisabeth Svantesson. Förslaget innehåller elstöd till hushållen och sänkt skatt på jordbruksdiesel. ”Vi kommer nu att fortsätta samtalen med samtliga oppositionspartier.”",
+      "pubDate": "2026-12-05T20:20:26Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M"
+      ]
+    },
+    {
+      "title": "Elisabeth Svantesson: Regeringen överens om ny budget",
+      "link": "https://www.expressen.se/nyheter/politik/elisabeth-svantesson-regeringen-overens-om-ny-budget/",
+      "description": "Regeringen är överens om en ny budget. Det uppger finansminister Elisabeth Svantesson (M). ”Efter att den nya regeringen tillträdde i går eftermiddag så har regeringspartierna nu kommit överens om en budget som vi tror har goda förutsättningar att få ett brett stöd i riksdagen”, skriver hon i ett uttalande.",
+      "pubDate": "2026-12-05T19:36:07Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M"
+      ]
+    },
+    {
+      "title": "Regeringen överens",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=746837d3-b12e-422c-b1fe-e1f71bf7fbf0",
+      "description": "Svantessons besked om budgeten",
+      "pubDate": "2026-12-05T19:21:53Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M"
+      ]
+    },
+    {
+      "title": "Regeringen överens om budget",
+      "link": "https://www.svt.se/nyheter/inrikes/regeringen-overens-om-ny-budget",
+      "description": "Regeringen har kommit överens om en budget, enligt Elisabeth Svantesson (M).",
+      "pubDate": "2026-12-05T19:21:22Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M"
+      ]
+    },
+    {
+      "title": "Busch (KD) beskrivs som Israelvän i utländska medier",
+      "link": "https://www.expressen.se/nyheter/politik/busch-kd-beskrivs-som-israelvan-i-utlandska-medier-/",
+      "description": "En Israelvän – och Ukrainas nya ”utrikespolitiska förälskelse”.&nbsp; Så reagerar omvärlden på Sveriges nya utrikesminister Ebba Busch (KD).&nbsp;",
+      "pubDate": "2026-12-05T18:26:45Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "KD"
+      ]
+    },
+    {
+      "title": "Saknar stöd för budgeten i Norge – kan tvingas avgå",
+      "link": "https://www.sverigesradio.se/artikel/9356891",
+      "description": "I Norge finns nu en risk för regeringskris. Miljöpartiet MDG har vägrat ställa sig bakom Arbeiderpartiet och statsminister Jonas Gahr Støres statsbudget. Miljöpartiet de Grønne (MDG) har i snart två veckor sagt att de inte kommer rösta för en budget som inte gör mer för att få ner Norges utsläpp av växthusgaser. En av knäckfrågorna handlar om Norge ska fortsätta leta efter ny olja och gas i Barentshav. Enligt planen ska Stortinget rösta om förslaget på måndag, och nu under helgen pågår förhandlingarna på övertid.",
+      "pubDate": "2026-12-05T17:37:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "MP",
+        "Regeringsbildning"
+      ]
+    },
+    {
+      "title": "C-ministrarnas hårda ord om nya kollegerna",
+      "link": "https://www.expressen.se/nyheter/politik/c-ministrarnas-harda-ord-om-nya-kollegerna/",
+      "description": "Flera Centerministrar riktade under den förra mandatperioden skarp kritik mot Tidöregeringen. Nu sitter de i regering med samma personer de tidigare sågat. ”Det finns uppenbarligen kvinnor som inte förstår hur man driver en regering”, skrev Niels Paarup-Petersen i en pik till Simona Mohamsson (L).",
+      "pubDate": "2026-12-05T15:58:46Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "L"
+      ]
+    },
+    {
+      "title": "Statsvetaren om S: ”Frustration kan välla fram”",
+      "link": "https://www.svt.se/nyheter/inrikes/statsvetaren-om-s-frustration-kan-valla-fram",
+      "description": "Socialdemokraterna såg sig som segrare och firade med tårta. Men på fredagen presenterade Ulf Kristersson sin regering. – Det kan finnas en frustration och intern kritik över var partiet har tagit vägen, säger statsvetaren Jonas Hinnfors.",
+      "pubDate": "2026-12-05T15:01:51Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S",
+        "M"
+      ]
+    },
+    {
       "title": "MP om C-uttalandet: ”De förhandlar inte med oss”",
       "link": "https://www.sverigesradio.se/artikel/9356800",
       "description": "Centerpartiet budgetförhandlar med ”alla oppositionspartier”, uppger C-ledaren Elisabeth Thand Ringqvist för TV4 .&nbsp;Men detta dementeras av Socialdemokraterna och Miljöpartiet. ”Hyckleri från Elisabeth Thand Ringqvist. Hon fortsätter föra sina väljare och medlemmar bakom ljuset”, säger Janine Alm Ericson, ekonomisk-politisk talesperson för MP. Socialdemokraterna skriver i ett SMS till Ekot att de inte har blivit inbjudna till några budgetförhandlingar, och att några sådana förhandlingar inte heller pågår. Ekot söker Elisabeth Thand Ringqvist.",
@@ -139,134 +261,6 @@
       "sourceType": "news",
       "topics": [
         "C"
-      ]
-    },
-    {
-      "title": "Ordbråk om budgeten: Ingen förhandling, enligt S",
-      "link": "https://www.dn.se/sverige/ordbrak-om-budgeten-ingen-forhandling-enligt-s/",
-      "description": "C-ledaren Elisabeth Thand Ringqvist säger till TV4:s Nyhetsmorgon att budgetförhandlingar med S, V och MP pågår under helgen. Det tillbakavisas dock av samtliga partier. – Det här är teater, säger S:s ekonomisk-politiska talesperson Mikael Dambergs pressekreterare Mirjam Kontio.",
-      "pubDate": "2026-12-05T08:56:04Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S",
-        "C"
-      ]
-    },
-    {
-      "title": "Rödgröna slår tillbaka mot C: ”Inte blivit inbjudna”",
-      "link": "https://www.expressen.se/nyheter/politik/thand-ringqvist-forhandlingar-i-helgen/",
-      "description": "Centerpartiet förhandlar med oppositionen om budgeten i helgen, enligt Elisabeth Thand Ringqvist. Men det är inte sant, enligt oppositionen.&nbsp; – Det här är teater, säger Mirjam Kontio på Socialdemokraternas presstjänst. Missa inga politiknyheter - ladda ned Expressens app här &nbsp;",
-      "pubDate": "2026-12-05T08:34:43Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S",
-        "C"
-      ]
-    },
-    {
-      "title": "Experterna: Elisabeth Thand Ringqvist måste förklara för C",
-      "link": "https://www.expressen.se/nyheter/politik/statsvetare-om-budgetlosningen-c-maste-vara-med-framover/",
-      "description": "Unikt – men inte så konstigt givet omständigheterna.&nbsp; Det säger statsvetare om att M, KD, L och SD har förhandlat fram en budgetöverenskommelse. Framöver måste dock även C vara med på tåget.&nbsp; – Det här kan knappast vara en modell för hur man ska göra sen, säger Andreas Johansson Heinö.&nbsp;",
-      "pubDate": "2026-12-05T07:50:35Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C"
-      ]
-    },
-    {
-      "title": "Ledare: Det märks att Kristersson inte trodde att han skulle bli statsminister igen",
-      "link": "https://www.dn.se/ledare/det-marks-att-kristersson-inte-trodde-att-han-skulle-bli-statsminister-igen/",
-      "description": "Den nya regeringen lider en uppenbar brist på sakpolitiska idéer. Det är bara halva problemet.",
-      "pubDate": "2026-12-05T06:23:52Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "Amanda Lind (MP): Historiskt svek från Centern",
-      "link": "https://www.sverigesradio.se/artikel/9356673",
-      "description": "Miljöpartiets språkrör Amanda Lind ger i Ekots lördagsintervju sin bild av de rödgrönas regeringsförhandlingar. ”Det dröjde flera veckor innan vi ens kunde komma till bordet. Det var inte en förtroendeskapande tid”, säger hon. Amanda Lind är kritisk mot Vänsterpartiet för att ha avfärdat det så kallade startpaketet utan motbud. Men störst ansvar för sammanbrottet lägger hon på Centerpartiet: ”De som fattade det här beslutet, det här historiska sveket, var centerpartiet”, säger Amanda Lind.",
-      "pubDate": "2026-12-05T05:06:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "V",
-        "C",
-        "MP"
-      ]
-    },
-    {
-      "title": "Nya vågmästarna: Så mycket makt får SD nu",
-      "link": "https://www.svt.se/nyheter/inrikes/nya-vagmastarna-sa-mycket-makt-far-sd-nu",
-      "description": "Sverigedemokraterna får inga ministerposter, men de kan ändå få ett avgörande inflytande. Som vågmästare kan partiet pressa både regeringen och oppositionen. – SD kommer kunna skaffa sig ett rejält inflytande, om de spelar sina kort rätt, säger SVT:s inrikespolitiska kommentator, Mats Knutson.",
-      "pubDate": "2026-12-05T04:51:22Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "SD"
-      ]
-    },
-    {
-      "title": "Amanda Sokolnicki: Anders Borgs förtäckta hot visar hur illa ute Centern är",
-      "link": "https://www.dn.se/ledare/amanda-sokolnicki-anders-borgs-fortackta-hot-visar-hur-illa-ute-centern-ar/",
-      "description": "Centern behöver inte förhandla budget med SD, sa borgerligheten för att få Elisabeth Thand Ringqvist att ta betet. Nu, när hon nappat, låter det annorlunda.",
-      "pubDate": "2026-12-05T04:15:58Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C"
-      ]
-    },
-    {
-      "title": "Marmorstein: Tre ministrar som får det tufft",
-      "link": "https://www.svt.se/nyheter/inrikes/marmorstein-tre-ministrar-som-far-det-tufft",
-      "description": "Näringsminister Elisabeth Thand Ringqvist (C), finansminister Elisabeth Svantesson (M) och klimatminister Emma Ytterell (C). De är ministrarna som kommer få en särskilt utmanande mandatperiod enligt SVT:s inrikespolitiska kommentator Elisabeth Marmorstein.",
-      "pubDate": "2026-12-04T23:00:05Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "C"
-      ]
-    },
-    {
-      "title": "Centerns prägel på regeringsförklaringen",
-      "link": "https://www.sverigesradio.se/artikel/9356467",
-      "description": "I regeringsförklaringen från statsminister Ulf Kristersson (M) vad det fokus på flera politikområden för att blidka fyra partier. Det gäller inte minst Centerpartiet som nu ta plats i regeringen med profilfrågor som landsbygd, företagande och arbetsmarknad. Det blir också Centerpartiet som tar hand om posterna som näringsminister, arbetsmarknadsminister och miljö- och klimatminister.",
-      "pubDate": "2026-12-04T20:51:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "C",
-        "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "Sverige föll i EM-premiären: ”Irriterad”",
-      "link": "https://www.dn.se/sport/sverige-foll-i-em-premiaren-irriterad/",
-      "description": "Det renoverade svenska handbollslandslaget förlorade EM-premiären mot Tyskland. Sverige föll med 23–29 i Bratislava. – Jag är irriterad, vi har läge att göra det bättre, säger Emma Lindqvist till Viaplay.",
-      "pubDate": "2026-12-04T19:16:05Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "MP"
       ]
     }
   ],
