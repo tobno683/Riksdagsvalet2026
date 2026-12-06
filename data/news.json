@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T21:37:18.285798Z",
+  "updated_at": "2026-12-06T02:50:54.573716Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -117,7 +117,7 @@
     {
       "title": "Elisabeth Svantesson: Regeringen överens om ny budget",
       "link": "https://www.expressen.se/nyheter/politik/elisabeth-svantesson-regeringen-overens-om-ny-budget/",
-      "description": "Regeringen är överens om en ny budget. Det uppger finansminister Elisabeth Svantesson (M). ”Efter att den nya regeringen tillträdde i går eftermiddag så har regeringspartierna nu kommit överens om en budget som vi tror har goda förutsättningar att få ett brett stöd i riksdagen”, skriver hon i ett uttalande.",
+      "description": "Regeringen är överens om en ny budget.&nbsp; Men SD vet inte om det är samma förslag som partiet förhandlade fram med M, KD och L i går.&nbsp; – Det är möjligt att det är samma. Men jag vet inte, säger SD:s presschef Oskar Cavalli-Björkman till DN. &nbsp;",
       "pubDate": "2026-12-05T19:36:07Z",
       "source": "Expressen",
       "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
@@ -133,18 +133,6 @@
       "pubDate": "2026-12-05T19:21:53Z",
       "source": "Expressen",
       "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M"
-      ]
-    },
-    {
-      "title": "Regeringen överens om budget",
-      "link": "https://www.svt.se/nyheter/inrikes/regeringen-overens-om-ny-budget",
-      "description": "Regeringen har kommit överens om en budget, enligt Elisabeth Svantesson (M).",
-      "pubDate": "2026-12-05T19:21:22Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
       "sourceType": "news",
       "topics": [
         "M"
@@ -260,6 +248,19 @@
       "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
       "sourceType": "news",
       "topics": [
+        "C"
+      ]
+    },
+    {
+      "title": "Ordbråk om budgeten: Ingen förhandling, enligt S",
+      "link": "https://www.dn.se/sverige/ordbrak-om-budgeten-ingen-forhandling-enligt-s/",
+      "description": "C-ledaren Elisabeth Thand Ringqvist säger till TV4:s Nyhetsmorgon att budgetförhandlingar med S, V och MP pågår under helgen. Det tillbakavisas dock av samtliga partier. – Det här är teater, säger Socialdemokraternas ekonomisk-politiska talesperson Mikael Dambergs pressekreterare Mirjam Kontio.",
+      "pubDate": "2026-12-05T08:56:04Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S",
         "C"
       ]
     }
