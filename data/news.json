@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T02:50:54.573716Z",
+  "updated_at": "2026-12-06T11:02:06.608088Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,6 +79,42 @@
   ],
   "news": [
     {
+      "title": "Helena Gissén: Väldigt underlig budgetprocess",
+      "link": "https://www.sverigesradio.se/artikel/9356978",
+      "description": "Det har och är mycket turbulens kring budgetfrågan i svensk politik, det har inte minst de senaste turerna under helgen visat. ”Det är mycket förvirrande, hela den här budgetprocessen har varit väldigt underlig och ord står mot ord om huruvida det pågår förhandlingar eller ej”, säger Ekots inrikespolitiska kommentator Helena Gissén i Godmorgon Världen . De tidigare Tidöpartierna har enats om att ställa sig bakom övergångsbudgeten, med vissa tillägg. Samtidigt har Centerpartiets partiledare Elisabeth Thand Ringqvist sagt i TV4 att det pågår förhandlingar med alla oppositionspartier, vilket har dementerats.",
+      "pubDate": "2026-12-06T09:35:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C"
+      ]
+    },
+    {
+      "title": "Peter Wolodarski: Vakna Ulf Kristersson – låt inte Sverige bli en digital koloni",
+      "link": "https://www.dn.se/ledare/peter-wolodarski-vakna-ulf-kristersson-lat-inte-sverige-bli-en-digital-koloni/",
+      "description": "Efter 82 dagar fick Sverige en ny borgerlig regering. Den borde göra AI till en huvudfråga.",
+      "pubDate": "2026-12-06T06:10:59Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M"
+      ]
+    },
+    {
+      "title": "Lena Andersson: Har svårt att förstå fetma",
+      "link": "https://www.expressen.se/nyheter/sverige/lena-andersson-har-svart-att-forsta-fetma/",
+      "description": "Hon retar upp halva opinionssverige med sina texter, trots att det egentligen inte är hennes avsikt. Nu närmar sig Lena Andersson åter känslig mark med nyutgåvan av sin bok ”Duck city” där hon resonerar kring kroppar och fetma.&nbsp; – Det är lite svårt att förstå vad man menar med att detta är en sjukdom. Vården har bestämt sig för att beskriva det så men jag tycker aldrig att de förklarar sig riktigt där, säger författaren.",
+      "pubDate": "2026-12-06T05:00:00Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S"
+      ]
+    },
+    {
       "title": "Svantesson: Regeringen har enats om ny budget",
       "link": "https://www.sverigesradio.se/artikel/9356936",
       "description": "Regeringen har enats om ett nytt budgetförslag med elstöd till hushållen och sänkt skatt på jordbruksdiesel, enligt finansminister Elisabeth Svantesson. Förslaget kompletterar övergångsbudgeten med åtgärder som regeringen vill införa vid årsskiftet. Samtal med samtliga oppositionspartier fortsätter för att söka brett stöd. Budgeten innehåller även åtgärder som enligt Svantesson ska hindra vissa museer från att stänga.",
@@ -88,18 +124,6 @@
       "sourceType": "news",
       "topics": [
         "M"
-      ]
-    },
-    {
-      "title": "Svaret från C – efter Thand Ringqvists kritiserade ord om budgeten",
-      "link": "https://www.expressen.se/nyheter/politik/svaret-fran-c-efter-thand-ringqvists-kritiserade-ord-om-budgeten/",
-      "description": "Elisabeth Thand Ringqvist sa i ”Nyhetsmorgon” att C förhandlar om budgeten med alla oppositionspartier i helgen.&nbsp; Men S, MP, V och SD förnekade det. &nbsp; C står dock fast vid orden. – Vi har inget mer att tillägga i nuläget, säger hennes pressekreterare Olle Romlin.&nbsp;",
-      "pubDate": "2026-12-05T20:35:51Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C"
       ]
     },
     {
@@ -115,42 +139,6 @@
       ]
     },
     {
-      "title": "Elisabeth Svantesson: Regeringen överens om ny budget",
-      "link": "https://www.expressen.se/nyheter/politik/elisabeth-svantesson-regeringen-overens-om-ny-budget/",
-      "description": "Regeringen är överens om en ny budget.&nbsp; Men SD vet inte om det är samma förslag som partiet förhandlade fram med M, KD och L i går.&nbsp; – Det är möjligt att det är samma. Men jag vet inte, säger SD:s presschef Oskar Cavalli-Björkman till DN. &nbsp;",
-      "pubDate": "2026-12-05T19:36:07Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M"
-      ]
-    },
-    {
-      "title": "Regeringen överens",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=746837d3-b12e-422c-b1fe-e1f71bf7fbf0",
-      "description": "Svantessons besked om budgeten",
-      "pubDate": "2026-12-05T19:21:53Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M"
-      ]
-    },
-    {
-      "title": "Busch (KD) beskrivs som Israelvän i utländska medier",
-      "link": "https://www.expressen.se/nyheter/politik/busch-kd-beskrivs-som-israelvan-i-utlandska-medier-/",
-      "description": "En Israelvän – och Ukrainas nya ”utrikespolitiska förälskelse”.&nbsp; Så reagerar omvärlden på Sveriges nya utrikesminister Ebba Busch (KD).&nbsp;",
-      "pubDate": "2026-12-05T18:26:45Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "KD"
-      ]
-    },
-    {
       "title": "Saknar stöd för budgeten i Norge – kan tvingas avgå",
       "link": "https://www.sverigesradio.se/artikel/9356891",
       "description": "I Norge finns nu en risk för regeringskris. Miljöpartiet MDG har vägrat ställa sig bakom Arbeiderpartiet och statsminister Jonas Gahr Støres statsbudget. Miljöpartiet de Grønne (MDG) har i snart två veckor sagt att de inte kommer rösta för en budget som inte gör mer för att få ner Norges utsläpp av växthusgaser. En av knäckfrågorna handlar om Norge ska fortsätta leta efter ny olja och gas i Barentshav. Enligt planen ska Stortinget rösta om förslaget på måndag, och nu under helgen pågår förhandlingarna på övertid.",
@@ -161,18 +149,6 @@
       "topics": [
         "MP",
         "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "C-ministrarnas hårda ord om nya kollegerna",
-      "link": "https://www.expressen.se/nyheter/politik/c-ministrarnas-harda-ord-om-nya-kollegerna/",
-      "description": "Flera Centerministrar riktade under den förra mandatperioden skarp kritik mot Tidöregeringen. Nu sitter de i regering med samma personer de tidigare sågat. ”Det finns uppenbarligen kvinnor som inte förstår hur man driver en regering”, skrev Niels Paarup-Petersen i en pik till Simona Mohamsson (L).",
-      "pubDate": "2026-12-05T15:58:46Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "L"
       ]
     },
     {
@@ -261,6 +237,31 @@
       "sourceType": "news",
       "topics": [
         "S",
+        "C"
+      ]
+    },
+    {
+      "title": "Nya vågmästarna: Så mycket makt får SD nu",
+      "link": "https://www.svt.se/nyheter/inrikes/nya-vagmastarna-sa-mycket-makt-far-sd-nu",
+      "description": "Sverigedemokraterna får inga ministerposter, men de kan ändå få ett avgörande inflytande. Som vågmästare kan partiet pressa både regeringen och oppositionen. – SD kommer kunna skaffa sig ett rejält inflytande, om de spelar sina kort rätt, säger SVT:s inrikespolitiska kommentator, Mats Knutson.",
+      "pubDate": "2026-12-05T04:51:22Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "SD"
+      ]
+    },
+    {
+      "title": "Marmorstein: Tre ministrar som får det tufft",
+      "link": "https://www.svt.se/nyheter/inrikes/marmorstein-tre-ministrar-som-far-det-tufft",
+      "description": "Näringsminister Elisabeth Thand Ringqvist (C), finansminister Elisabeth Svantesson (M) och klimatminister Emma Ytterell (C). De är ministrarna som kommer få en särskilt utmanande mandatperiod enligt SVT:s inrikespolitiska kommentator Elisabeth Marmorstein.",
+      "pubDate": "2026-12-04T23:00:05Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M",
         "C"
       ]
     }
