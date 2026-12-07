@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T19:25:23.265845Z",
+  "updated_at": "2026-12-07T01:20:02.926189Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -78,6 +78,91 @@
     }
   ],
   "news": [
+    {
+      "title": "Finansministern om budgetturerna: ”Spelar det någon roll?”",
+      "link": "https://www.svt.se/nyheter/inrikes/finansministern-om-budgetturerna-spelar-det-nagonn-roll",
+      "description": "Efter turerna kring budgeten under helgen säger finansminister Elisabeth Svantesson (M) att regeringens budget kommer att gå igenom riksdagen. Samtidigt vill hon inte gå in på några detaljer när det gäller processen. – Spelar det någon roll? frågar hon i Agenda.",
+      "pubDate": "2026-12-06T23:03:29Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M"
+      ]
+    },
+    {
+      "title": "Norsk budgetkris – klockan tickar för Gahr Störe",
+      "link": "https://www.sverigesradio.se/artikel/9357157",
+      "description": "I Norge tickar klockan mot det som kan bli en regeringskris för statsminister Jonas Gahr Störe. Miljöpartiet har vägrat ställa sig bakom regeringens budget. Miljöpartiet har varit tydliga med att de inte tänker rösta på en budget som inte gör mer för att få ned utsläppen av växthusgaser. De kräver kraftfullare klimatåtgärder efter att Senterpartiet lyckats få igenom en sänkt dieselskatt. Stortinget ska enligt planen ta ställning till budgeten klockan 10 i dag, men det finns fortfarande ingen majoritet – trots maratonförhandlingar under helgen.",
+      "pubDate": "2026-12-06T23:00:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "MP",
+        "Regeringsbildning"
+      ]
+    },
+    {
+      "title": "S-föreningen Reformisterna kräver Anderssons avgång",
+      "link": "https://www.expressen.se/nyheter/politik/s-foreningen-reformisterna-kraver-anderssons-avgang/",
+      "description": "Det blev ingen rödgrön regering.&nbsp; Nu kräver S-föreningen Reformisterna att Magdalena Andersson avgår.&nbsp; – Vi behöver en generationsväxling och nya personer som leder oss i valet framåt, säger ordföranden Annie Ross i SVT:s ”Agenda”. &nbsp;",
+      "pubDate": "2026-12-06T21:51:37Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S"
+      ]
+    },
+    {
+      "title": "SD och C väntas säga ja till samma budget",
+      "link": "https://www.dn.se/sverige/sd-och-c-vantas-saga-ja-till-samma-budget/",
+      "description": "Finansminister Elisabeth Svantesson (M) utgår från att regeringens budgetförslag får grönt ljus av en majoritet i riksdagen – med stöd från SD. Samtidigt meddelar nya C-ministern Magnus Demervall att alla i partiets riksdagsgrupp väntas rösta ja till förslaget.",
+      "pubDate": "2026-12-06T21:22:18Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M"
+      ]
+    },
+    {
+      "title": "Svantesson (M) vägrar svara om förvirringen kring budgeten",
+      "link": "https://www.expressen.se/nyheter/politik/svantesson-vagrar-svara-om-forvirringen-kring-budgeten/",
+      "description": "Tidöpartierna enades om att rösta på övergångsbudgeten med några tillägg.&nbsp; Sedan kom regeringspartierna överens om en budget.&nbsp; Men är det samma uppgörelse?&nbsp; Finansminister Elisabeth Svantesson (M) pressades om saken i SVT:s ”Agenda” men vägrade svara:&nbsp; – Jag kommer fortfarande inte säga exakt vad som sades och när. &nbsp;",
+      "pubDate": "2026-12-06T21:13:26Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M"
+      ]
+    },
+    {
+      "title": "Tung S-förening vill att Andersson avgår",
+      "link": "https://www.svt.se/nyheter/inrikes/tung-s-forening-vill-att-andersson-avgar",
+      "description": "Reformisterna, den största socialdemokratiska föreningen i Sverige, vill att partiledaren Magdalena Andersson och hela partiledningen ska bytas ut. – Vi behöver genomgå en generationsväxling och det behöver vara nya personer som leder oss i valet framåt, säger Annie Ross, ordförande för Reformisterna, i Agenda.",
+      "pubDate": "2026-12-06T20:58:34Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S"
+      ]
+    },
+    {
+      "title": "Elisabeth Thand Ringqvist (C) bryter tystnaden efter kritiken",
+      "link": "https://www.expressen.se/nyheter/politik/elisabeth-thand-ringqvist-c-bryter-tystnaden-efter-kritiken/",
+      "description": "Elisabeth Thand Ringqvist påstod i ”Nyhetsmorgon” i lördags att det pågick budgetförhandlingar med samtliga oppositionspartier under helgen.&nbsp; Men S, V, MP och SD förnekade det.&nbsp; Nu bryter C-ledaren tystnaden.",
+      "pubDate": "2026-12-06T20:10:54Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C"
+      ]
+    },
     {
       "title": "Norge eller England väntar Sverige i EM-kvalet",
       "link": "https://www.dn.se/sport/norge-eller-england-vantar-sverige-i-em-kvalet/",
@@ -161,18 +246,6 @@
       ]
     },
     {
-      "title": "Svantesson: Regeringen har enats om ny budget",
-      "link": "https://www.sverigesradio.se/artikel/9356936",
-      "description": "Regeringen har enats om ett nytt budgetförslag med elstöd till hushållen och sänkt skatt på jordbruksdiesel, enligt finansminister Elisabeth Svantesson. Förslaget kompletterar övergångsbudgeten med åtgärder som regeringen vill införa vid årsskiftet. Samtal med samtliga oppositionspartier fortsätter för att söka brett stöd. Budgeten innehåller även åtgärder som enligt Svantesson ska hindra vissa museer från att stänga.",
-      "pubDate": "2026-12-05T21:09:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M"
-      ]
-    },
-    {
       "title": "Regeringen överens om budget: Elstöd till hushåll",
       "link": "https://www.dn.se/sverige/regeringen-overens-om-budget-elstod-till-hushall/",
       "description": "Regeringen är överens om en budget, meddelar finansminister Elisabeth Svantesson. Förslaget innehåller elstöd till hushållen och sänkt skatt på jordbruksdiesel. ”Vi kommer nu att fortsätta samtalen med samtliga oppositionspartier.”",
@@ -183,83 +256,19 @@
       "topics": [
         "M"
       ]
-    },
-    {
-      "title": "Statsvetaren om S: ”Frustration kan välla fram”",
-      "link": "https://www.svt.se/nyheter/inrikes/statsvetaren-om-s-frustration-kan-valla-fram",
-      "description": "Socialdemokraterna såg sig som segrare och firade med tårta. Men på fredagen presenterade Ulf Kristersson sin regering. – Det kan finnas en frustration och intern kritik över var partiet har tagit vägen, säger statsvetaren Jonas Hinnfors.",
-      "pubDate": "2026-12-05T15:01:51Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S",
-        "M"
-      ]
-    },
-    {
-      "title": "Lina Lund: Från medvind till ”största förlorarna” – så tappade S greppet om Europa",
-      "link": "https://www.dn.se/varlden/lina-lund-fran-medvind-till-storsta-forlorarna-sa-tappade-s-greppet-om-europa/",
-      "description": "S-ledarna faller som furor när väljarna går till höger. Snart sitter bara två socialdemokrater med vid bordet i unionens verkliga maktcentrum, där de 27 EU-ledarna fattar avgörande beslut om Europas framtid.",
-      "pubDate": "2026-12-05T10:50:48Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S"
-      ]
-    },
-    {
-      "title": "Socialdemokratin på reträtt när EU-länderna vrider åt höger",
-      "link": "https://www.dn.se/varlden/socialdemokratin-pa-retratt-nar-eu-landerna-vrider-at-hoger/",
-      "description": "BERLIN/PARIS/STOCKHOLM. Socialdemokraterna backar och högerpartierna går framåt. Efter Spaniens Pedro Sánchez valförlust försvinner ytterligare en röd röst från EU:s maktländer. DN:s utrikesreportrar reder ut – så blåser de politiska vindarna i EU.",
-      "pubDate": "2026-12-05T10:50:41Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S"
-      ]
-    },
-    {
-      "title": "Rödgröna partierna nekar till samtal om budget med C",
-      "link": "https://www.svt.se/nyheter/inrikes/rodgrona-partierna-nekar-till-samtal-om-budget-med-c",
-      "description": "Enligt C-ledaren Elisabeth Thand Ringqvist pågår budgetförhandlingar med ”alla oppositionspartier” i helgen. Det tillbakavisas nu av S, V och MP. – Pågår förhandling med något parti i opposition så måste det vara med SD, säger Janine Alm Ericson (MP).",
-      "pubDate": "2026-12-05T10:32:34Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C"
-      ]
-    },
-    {
-      "title": "Ordbråk om budgeten: Ingen förhandling, enligt S",
-      "link": "https://www.dn.se/sverige/ordbrak-om-budgeten-ingen-forhandling-enligt-s/",
-      "description": "C-ledaren Elisabeth Thand Ringqvist säger till TV4:s Nyhetsmorgon att budgetförhandlingar med S, V och MP pågår under helgen. Det tillbakavisas dock av samtliga partier. – Det här är teater, säger Socialdemokraternas ekonomisk-politiska talesperson Mikael Dambergs pressekreterare Mirjam Kontio.",
-      "pubDate": "2026-12-05T08:56:04Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S",
-        "C"
-      ]
-    },
-    {
-      "title": "Nya vågmästarna: Så mycket makt får SD nu",
-      "link": "https://www.svt.se/nyheter/inrikes/nya-vagmastarna-sa-mycket-makt-far-sd-nu",
-      "description": "Sverigedemokraterna får inga ministerposter, men de kan ändå få ett avgörande inflytande. Som vågmästare kan partiet pressa både regeringen och oppositionen. – SD kommer kunna skaffa sig ett rejält inflytande, om de spelar sina kort rätt, säger SVT:s inrikespolitiska kommentator, Mats Knutson.",
-      "pubDate": "2026-12-05T04:51:22Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "SD"
-      ]
     }
   ],
   "blogs": [
+    {
+      "title": "Ingen mer trojansk häst – de rödgröna måste stå på egna ben",
+      "link": "https://www.dagensarena.se/opinion/ingen-mer-trojansk-hast-de-rodgrona-maste-sta-pa-egna-ben/",
+      "description": "Krävs en ärlig analys av vad högerpartierna gör bättre idag. Inlägget Ingen mer trojansk häst &#8211; de rödgröna måste stå på egna ben dök först upp på Dagens Arena .",
+      "pubDate": "2026-12-07T00:30:42Z",
+      "source": "Dagens Arena",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dagensarena.se&sz=64",
+      "sourceType": "blog",
+      "topics": []
+    },
     {
       "title": "Kristersson glömde AI-utvecklingen i sin regeringsdeklaration",
       "link": "https://www.dagensarena.se/opinion/kristersson-glomde-ai-utvecklingen-sin-regeringsdeklaration/",
@@ -310,28 +319,6 @@
         "C",
         "L"
       ]
-    },
-    {
-      "title": "Välkommen till Sveriges nya politik",
-      "link": "https://www.dagensarena.se/opinion/valkommen-till-sveriges-nya-politik/",
-      "description": "Sverigedemokraterna spänner musklerna och visar vilka som bestämmer. Inlägget Välkommen till Sveriges nya politik dök först upp på Dagens Arena .",
-      "pubDate": "2026-12-03T12:43:29Z",
-      "source": "Dagens Arena",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dagensarena.se&sz=64",
-      "sourceType": "blog",
-      "topics": [
-        "SD"
-      ]
-    },
-    {
-      "title": "Facken får klara striden om arbetstidsförkortningen själva",
-      "link": "https://www.dagensarena.se/opinion/facken-far-klara-striden-om-arbetstidsforkortningen-sjalva/",
-      "description": "Med ett rödgrönt regeringsalternativ hade förbunden kunnat räkna med stöd från Rosenbad. Inlägget Facken får klara striden om arbetstidsförkortningen själva dök först upp på Dagens Arena .",
-      "pubDate": "2026-12-03T10:23:57Z",
-      "source": "Dagens Arena",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dagensarena.se&sz=64",
-      "sourceType": "blog",
-      "topics": []
     },
     {
       "title": "Tidö 2.0 är Vänsterpartiets fel",
