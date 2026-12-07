@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T10:00:49.448719Z",
+  "updated_at": "2026-12-07T23:54:29.882204Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,14 +79,76 @@
   ],
   "news": [
     {
-      "title": "Orden om SD borta från Centerpartiets hemsida",
-      "link": "https://www.expressen.se/nyheter/politik/orden-om-sd-borta-fran-centerpartiets-hemsida/",
-      "description": "”Centerpartiet kommer inte sitta i en regering som behöver stöd av SD för att tillträda”. Det har partiet självt skrivit på sin hemsida.&nbsp; Nu har det ändrats.",
-      "pubDate": "2026-12-07T08:52:14Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "title": "Lokala C-toppen lämnar partiet: ”Enormt skadat förtroende”",
+      "link": "https://www.dn.se/sverige/lokala-c-toppen-lamnar-partiet-enormt-skadat-fortroende/",
+      "description": "När Centerpartiet sade ja till en Kristerssonregering lämnade Östersundstoppen Effie Kourlos posten som distriktsordförande. Nu lämnar hon partiet helt. Hon anser att C redan har gett SD inflytande. – Man måste vara sann mot sig själv och sin övertygelse, säger Kourlos.",
+      "pubDate": "2026-12-07T19:00:47Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
       "sourceType": "news",
       "topics": [
+        "M",
+        "C"
+      ]
+    },
+    {
+      "title": "M tiger om förhandlingspartner: ”Inga fortsatta tjafs”",
+      "link": "https://www.sverigesradio.se/artikel/9357842",
+      "description": "Regeringens övergångsbudget väntas vinna onsdagens omröstning i riksdagen sedan Sverigedemokraterna meddelat sitt stöd. Moderaterna vill inte uppge vilka partier Moderaterna förhandlat med. ”Jag går inte in på alla detaljer. Det viktiga för svenska folket är inte fortsatt tjafs”, säger Edward Riedl (M). Förhandlingar med SD är känsliga för Centerpartiet. Partiets avgående ekonomisk-politiske talesperson Martin Ådahl stöder budgeten men är osäker inför kommande budgetar.",
+      "pubDate": "2026-12-07T18:41:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M",
+        "SD",
+        "C"
+      ]
+    },
+    {
+      "title": "Isobel Hadley-Kamptz: Martin Ådahl – från debattlysten ekonom till oväntad hjälte",
+      "link": "https://www.dn.se/ledare/isobel-hadley-kamptz-martin-adahl-fran-debattlysten-ekonom-till-ovantad-hjalte/",
+      "description": "I många år har Martin Ådahl (C) varit en av vänsterns älsklingsfiender. Nu är han en av dem i Centerpartiet som tydligast står emot partiets högersväng.",
+      "pubDate": "2026-12-07T17:36:58Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C"
+      ]
+    },
+    {
+      "title": "Regeringen får igenom budget med stöd av SD",
+      "link": "https://www.sverigesradio.se/artikel/9357654",
+      "description": "Regeringspartierna uppger att de har stöd för budgetsatsningar på drygt tre miljarder kronor, med två miljarder till elstöd som största post. Sverigedemokraterna stöder tilläggsförslaget, men oenighet mellan partierna gör att bland annat extra pengar till cancervård och kampen mot gäng får vänta till tidigast januari. SD:s Henrik Vinge vill ge regeringen julveckorna att få ”ordning på torpet” inför nya förhandlingar.",
+      "pubDate": "2026-12-07T16:17:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "SD"
+      ]
+    },
+    {
+      "title": "Sveriges beslut: EM-kvalar inte hemma mot Belarus",
+      "link": "https://www.dn.se/sport/sveriges-beslut-em-kvalar-inte-hemma-mot-belarus/",
+      "description": "Fotbollsherrarna inleder EM-kvalet nästa år med ett riktigt tungviktsmöte på hemmaplan. Antingen Norge eller England väntar den 25 september. Nästa hemmamatch – mot Belarus – kommer inte att spelas i Sverige.",
+      "pubDate": "2026-12-07T15:01:14Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": []
+    },
+    {
+      "title": "Regeringen har stöd för sitt budgetförslag",
+      "link": "https://www.sverigesradio.se/artikel/9357454",
+      "description": "Regeringspartierna har stöd för sitt budgetförslag. I fredags meddelade Sverigedemokraterna att de kommit överens med M, KD och L om ett tillägg på drygt tre miljarder. Det var dock oklart hur Centerpartiet ställde sig till det.",
+      "pubDate": "2026-12-07T12:06:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "SD",
         "C"
       ]
     },
@@ -104,40 +166,15 @@
       ]
     },
     {
-      "title": "Martin Ådahl (C) lämnar uppdrag: Kan inte samarbeta med SD",
-      "link": "https://www.sverigesradio.se/artikel/9357203",
-      "description": "Centerpartiets ekonomiskpolitiska talesperson Martin Ådahl lämnar sin post i finansutskottet där han varit partiets förstanamn. I en intervju i Tv4:s Nyhetsmorgon säger han att han vill visa på en annan väg för Centerpartiet, där man inte är beroende av Sverigedemokraterna. ”Vi kan hitta andra möjligheter att regera Sverige och påverka politiken”, säger han.",
-      "pubDate": "2026-12-07T07:23:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "title": "Ådahl (C) lämnar politiska uppdrag",
+      "link": "https://www.dn.se/sverige/adahl-c-lamnar-politiska-uppdrag/",
+      "description": "Martin Ådahl lämnar sitt uppdrag som ekonomisk-politisk talesperson för Centerpartiet. Han lämnar samtidigt sin post i riksdagens finansutskott. – Jag kan inte ha de rollerna och samarbeta med SD, säger Ådahl.",
+      "pubDate": "2026-12-07T07:50:17Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
       "sourceType": "news",
       "topics": [
-        "SD",
         "C"
-      ]
-    },
-    {
-      "title": "Ådahl (C) lämnar dubbla uppdrag – kvar i riksdagen",
-      "link": "https://www.expressen.se/nyheter/politik/martin-adahl-c-lamnar-dubbla-uppdrag--/",
-      "description": "Martin Ådahl (C) har gjort öppet motstånd mot partiledningen. Nu lämnar han sina uppdrag. – Jag kan inte i min roll samarbeta med eller förhandla med Sverigedemokraterna, säger han i ”Nyhetsmorgon”. Samtidigt går han emot C-ministerns budgetutspel.",
-      "pubDate": "2026-12-07T06:42:05Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "SD"
-      ]
-    },
-    {
-      "title": "Anderssons avgång är livsfarlig för S",
-      "link": "https://www.expressen.se/kronikorer/viktor-barth-kron/anderssons-avgang-ar-livsfarlig-for-s/",
-      "description": "Eftervalsdebatten är i gång på allvar. Försiktigt lagda socialdemokrater har goda skäl till panik.",
-      "pubDate": "2026-12-07T05:00:05Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S"
       ]
     },
     {
@@ -163,19 +200,6 @@
       "sourceType": "news",
       "topics": [
         "M"
-      ]
-    },
-    {
-      "title": "Norsk budgetkris – klockan tickar för Gahr Störe",
-      "link": "https://www.sverigesradio.se/artikel/9357157",
-      "description": "I Norge tickar klockan mot det som kan bli en regeringskris för statsminister Jonas Gahr Störe. Miljöpartiet har vägrat ställa sig bakom regeringens budget. Miljöpartiet har varit tydliga med att de inte tänker rösta på en budget som inte gör mer för att få ned utsläppen av växthusgaser. De kräver kraftfullare klimatåtgärder efter att Senterpartiet lyckats få igenom en sänkt dieselskatt. Stortinget ska enligt planen ta ställning till budgeten klockan 10 i dag, men det finns fortfarande ingen majoritet – trots maratonförhandlingar under helgen.",
-      "pubDate": "2026-12-06T23:00:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "MP",
-        "Regeringsbildning"
       ]
     },
     {
@@ -225,18 +249,6 @@
       ]
     },
     {
-      "title": "Centern kan få svårt att driva igenom sina klimatlöften",
-      "link": "https://www.sverigesradio.se/artikel/9356435",
-      "description": "Klimatpolitiken kan bli en konfliktfråga för den nya regeringen, enligt statsvetaren Henrik Ekengren Oscarsson vid Göteborgs universitet. Centern vill se kraftfulla klimatåtgärder, medan Sverigedemokraterna har invänt mot utökat elbilsstöd i ett budgetförslag från M, KD och L. Det finns också skillnader mellan regeringspartierna och deras olika väljare. Centerns väljare placerar miljö och klimat i topp i vallokalsundersökningen från i höstas, medan övriga regeringspartiers väljare lägger frågorna sist.",
-      "pubDate": "2026-12-06T15:39:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "SD"
-      ]
-    },
-    {
       "title": "Förvirringen: Oklart vilken budget som ligger på bordet",
       "link": "https://www.svt.se/nyheter/inrikes/forvirringen-oklart-vilken-budget-som-ligger-pa-bordet",
       "description": "Det råder förvirring kring budgetförhandlingen. Trots att finansminister Elisabeth Svantesson (M) hävdar att regeringen är överens så kvarstår frågetecknen. Vilken budget gäller – och vilka har förhandlat fram den?",
@@ -247,21 +259,35 @@
       "topics": [
         "M"
       ]
-    },
-    {
-      "title": "Peter Wolodarski: Vakna Ulf Kristersson – låt inte Sverige bli en digital koloni",
-      "link": "https://www.dn.se/ledare/peter-wolodarski-vakna-ulf-kristersson-lat-inte-sverige-bli-en-digital-koloni/",
-      "description": "Efter 82 dagar fick Sverige en ny borgerlig regering. Den borde göra AI till en huvudfråga.",
-      "pubDate": "2026-12-06T06:10:59Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M"
-      ]
     }
   ],
   "blogs": [
+    {
+      "title": "Regeringsförklaringen är inte vatten värd",
+      "link": "https://www.dagensarena.se/opinion/regeringsforklaringen-ar-inte-vatten-vard/",
+      "description": "Regeringen kan inte få igenom ett dyft utan Sverigedemokraterna eller möjligen Socialdemokraterna. Inlägget Regeringsförklaringen är inte vatten värd dök först upp på Dagens Arena .",
+      "pubDate": "2026-12-07T13:13:42Z",
+      "source": "Dagens Arena",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dagensarena.se&sz=64",
+      "sourceType": "blog",
+      "topics": [
+        "S",
+        "SD"
+      ]
+    },
+    {
+      "title": "Konsumentskydd som princip i svensk spelpolitik",
+      "link": "https://ledarsidorna.se/konsumentskydd-som-princip-i-svensk-spelpolitik/",
+      "description": "Få idéer återkommer så ofta i den svenska politiska debatten som tanken att staten har ett ansvar att skydda medborgaren från sig själv. Den dyker upp i diskussionerna om Systembolagets monopol, i reglerna kring tobak och i varje nytt förslag om hur nöjesindustrier ska hållas i schack. När Socialdemokraterna talar om folkhälsa och Centerpartiet om [&#8230;]",
+      "pubDate": "2026-12-07T10:26:44Z",
+      "source": "Ledarsidorna",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=ledarsidorna.se&sz=64",
+      "sourceType": "blog",
+      "topics": [
+        "S",
+        "C"
+      ]
+    },
     {
       "title": "Ledde C-kampanjen inför valet – nu har hon lämnat",
       "link": "https://www.dagensarena.se/innehall/ledde-c-kampanjen-infor-valet-nu-har-hon-lamnat/",
@@ -369,33 +395,51 @@
       "topics": [
         "S"
       ]
+    }
+  ],
+  "podcasts": [
+    {
+      "title": "Borde Vänsterpartiet ha lagt ett motbud? | Veckopanelen",
+      "link": "https://pod.space/kvartal/borde-vansterpartiet-ha-lagt-ett-motbud-veckopanelen",
+      "description": "Socialdemokraterna går till val på regeringsduglighet utan att klargöra politik eller samarbetspartier, menar Pernilla Zethraeus. Hon beskriver S:s analys som ”fundamentalt felaktig”. Partiet försöker få Vänsterpartiet att släppa ministerkravet men saknar en plan B, säger hon. Thomas Gür pekar på hur S:s vägran att tala med SD för Moderaterna och Sverigedemokraterna närmare varandra. Widar Andersson pekar på valresultatet: S får för få röster för att kunna gå runt Vänsterpartiet. Han försvarar V:s krav på ministerposter. Zethraeus kritiserar också det egna partiet. Hon anser att Vänsterpartiet avbryter förhandlingarna för tidigt. I stället efterlyser hon ett motbud med politisk riktning och genomförandeplaner.",
+      "pubDate": "2026-12-07T17:00:00Z",
+      "source": "Kvartal",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "S",
+        "M",
+        "SD",
+        "V"
+      ]
     },
     {
-      "title": "Därför är Centerpartiet inte vänsterns lösning på sina egna problem",
-      "link": "https://ledarsidorna.se/darfor-ar-centerpartiet-inte-vansterns-losning-pa-sina-egna-problem/",
-      "description": "Aftonbladets ledarkrönikör Daniel Suhonens hopp om ett vänstervänt Centerparti är det sista hoppet som skulle kunna rädda ansiktet för en krympande och krisande vänster. Men detta hopp är bara en tillfällig lösning då samarbetet redan på kort sikt i varje sakpolitisk fråga skulle frontalkrocka med partiets marknadsliberala hårda kärna. I sin senaste ledarkrönika i Aftonbladet [&#8230;]",
-      "pubDate": "2026-11-29T02:48:38Z",
-      "source": "Ledarsidorna",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=ledarsidorna.se&sz=64",
-      "sourceType": "blog",
+      "title": "343. Centerpartiets lögner",
+      "link": "https://pod.space/politikrummet/343-centerpartiets-logner",
+      "description": "Det första avgångskravet har riktats mot Magdalena Andersson. Och försöker Centerpartiet skriva om historien? I studion: Filippa Rogvall, Max V Karlsson, Anette Holmqvist och Viktor Barth-Kron. Ansvarig utgivare: Klas Granström, Expressen AB",
+      "pubDate": "2026-12-07T14:13:31Z",
+      "source": "Politikrummet",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "podcast",
       "topics": [
+        "S",
         "C"
       ]
     },
     {
-      "title": "Resan mot nollpunkten",
-      "link": "https://ledarsidorna.se/resan-mot-nollpunkten/",
-      "description": "Det är ingen hemlighet längre att stämningen på Sveavägen 68 och i riksdagens Kanslihus, där Socialdemokraternas partikansli är inrymt, idag närmar sig den absoluta nollpunkten. Det är heller ingen statshemlighet att ansvarsfrågan för den uppkomna situationen i flera fall löper samman i en person. Partisekreteraren Tobias Baudin och hans närmaste krets. Det katastrofala valresultatet i september [&#8230;]",
-      "pubDate": "2026-11-28T04:40:00Z",
-      "source": "Ledarsidorna",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=ledarsidorna.se&sz=64",
-      "sourceType": "blog",
+      "title": "Gür dömer ut SD:s återvandringspolitik | Veckopanelen",
+      "link": "https://pod.space/kvartal/gur-domer-ut-sds-atervandringspolitik-veckopanelen",
+      "description": "Återvandringspolitiken saknas i Ulf Kristerssons regeringsförklaring. Thomas Gür säger att Sverigedemokraterna tvingade på de övriga Tidöpartierna politiken. Han kallar den ”sverigedemokratiska fantasier” och pekar på hur få som utnyttjar eller kvalificerar sig för de höjda återvandringsbidragen. Pernilla Zethraeus tror ändå att mycket av regeringens politik avgörs i samtal med SD. Jimmie Åkessons invändningar mot havsbaserad vindkraft handlar enligt Zethraeus om att skaffa ett förhandlingsläge. Hon tror att SD vill pressa fram eftergifter i andra frågor. Widar Andersson framhåller att Kristersson är tydlig med att kärnkraften ska byggas ut. Gür betonar att orden i regeringsförklaringen är noga vägda och att löftena kommer att följas upp.",
+      "pubDate": "2026-12-07T14:00:00Z",
+      "source": "Kvartal",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
+      "sourceType": "podcast",
       "topics": [
-        "S"
+        "S",
+        "M",
+        "SD"
       ]
-    }
-  ],
-  "podcasts": [
+    },
     {
       "title": "Veckopanelen: S gjorde en fundamentalt felaktig analys inför valrörelsen",
       "link": "https://pod.space/kvartal/veckopanelen-s-gjorde-en-fundamentalt-felaktig-analys-infor-valrorelsen",
@@ -557,49 +601,6 @@
       "topics": [
         "S",
         "M"
-      ]
-    },
-    {
-      "title": "Centerpartiets vägval i regeringsbildningen | Veckopanelen",
-      "link": "https://pod.space/kvartal/centerpartiets-vagval-i-regeringsbildningen-veckopanelen",
-      "description": "Centerpartiets vägval i regeringsbildningen väcker frågan om varför partiet bedömer Vänsterpartiet och Sverigedemokraterna olika. Karin Källström anser att samma linje borde gälla för båda partierna. Hon ser en ”oförmåga att se verkligheten som den är” hos dem som tycker att SD är värre än V. Paulina Neuding ifrågasätter att Centern söker stöd hos Vänsterpartiet i antifascismens namn. Daniel Suhonen pekar på SD:s människosyn och partiets grundande som skäl till motståndet mot partiet. Han hävdar också att det återkommande finns människor med nazistiska och antisemitiska åsikter i SD. Samtidigt kallar han Vänsterpartiets hantering av kandidatlistorna en ”skamfläck”. Suhonen varnar för en svekdebatt om Centerpartiet släpper fram Ulf Kristersson.",
-      "pubDate": "2026-12-01T14:00:00Z",
-      "source": "Kvartal",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "M",
-        "SD",
-        "V",
-        "C",
-        "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "Under all kritik: Centerpartiet fick äta upp sin ena sko",
-      "link": "https://pod.space/kvartal/under-all-kritik-centerpartiet-fick-ata-upp-sin-ena-sko",
-      "description": "Birgitta Ohlsson gick till val på sitt motstånd mot SD. När Centern säger ja till Ulf Kristersson trycker hon rött. Ivar Arpi är nöjd med utgången, men förstår varför den som kryssade henne kan känna sig blåst. Anna-Karin Wyndhamn har ett råd till dem som gick emot partilinjen. Och vilka väljare hade känt sig svikna om nejsägarna fått som de ville?",
-      "pubDate": "2026-12-01T05:00:00Z",
-      "source": "Kvartal",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "M",
-        "C"
-      ]
-    },
-    {
-      "title": "340. Buschs nya jobb",
-      "link": "https://pod.space/politikrummet/340-buschs-nya-jobb",
-      "description": "Ulf Kristersson har valts till statsminister. Hur länge håller den blågröna regeringen? Och är Ebba Busch hjärnan bakom allt? I riksdagsstudion: Filippa Rogvall, Max V Karlsson, Anette Holmqvist och Viktor Barth-Kron Producent: Anna Westman Swantesson Ansvarig utgivare: Klas Granström, Expressen AB",
-      "pubDate": "2026-11-30T17:26:40Z",
-      "source": "Politikrummet",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "M",
-        "KD",
-        "Regeringsbildning"
       ]
     }
   ]
