@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T01:20:02.926189Z",
+  "updated_at": "2026-12-07T10:00:49.448719Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,6 +79,81 @@
   ],
   "news": [
     {
+      "title": "Orden om SD borta från Centerpartiets hemsida",
+      "link": "https://www.expressen.se/nyheter/politik/orden-om-sd-borta-fran-centerpartiets-hemsida/",
+      "description": "”Centerpartiet kommer inte sitta i en regering som behöver stöd av SD för att tillträda”. Det har partiet självt skrivit på sin hemsida.&nbsp; Nu har det ändrats.",
+      "pubDate": "2026-12-07T08:52:14Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C"
+      ]
+    },
+    {
+      "title": "Ådahl (C) lämnar uppdrag: ”Kan inte samarbeta med SD”",
+      "link": "https://www.svt.se/nyheter/inrikes/adahl-c-lamnar-uppdrag-kan-inte-samarbeta-med-sd",
+      "description": "Martin Ådahl lämnar sin plats i finansutskottet och posten som ekonomisk-politisk talesperson för Centerpartiet. Till SVT Nyheter säger Ådahl att han behöver en ”friare roll” inom C. – Där jag kan säga min mening och driva på för att vi ska kunna vända det här beroendet av Sverigedemokraterna. Ådahl tillbakavisar även att C skulle ha enats om hur de kommer att rösta i onsdagens budgetomröstning.",
+      "pubDate": "2026-12-07T08:04:06Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "SD",
+        "C"
+      ]
+    },
+    {
+      "title": "Martin Ådahl (C) lämnar uppdrag: Kan inte samarbeta med SD",
+      "link": "https://www.sverigesradio.se/artikel/9357203",
+      "description": "Centerpartiets ekonomiskpolitiska talesperson Martin Ådahl lämnar sin post i finansutskottet där han varit partiets förstanamn. I en intervju i Tv4:s Nyhetsmorgon säger han att han vill visa på en annan väg för Centerpartiet, där man inte är beroende av Sverigedemokraterna. ”Vi kan hitta andra möjligheter att regera Sverige och påverka politiken”, säger han.",
+      "pubDate": "2026-12-07T07:23:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "SD",
+        "C"
+      ]
+    },
+    {
+      "title": "Ådahl (C) lämnar dubbla uppdrag – kvar i riksdagen",
+      "link": "https://www.expressen.se/nyheter/politik/martin-adahl-c-lamnar-dubbla-uppdrag--/",
+      "description": "Martin Ådahl (C) har gjort öppet motstånd mot partiledningen. Nu lämnar han sina uppdrag. – Jag kan inte i min roll samarbeta med eller förhandla med Sverigedemokraterna, säger han i ”Nyhetsmorgon”. Samtidigt går han emot C-ministerns budgetutspel.",
+      "pubDate": "2026-12-07T06:42:05Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "SD"
+      ]
+    },
+    {
+      "title": "Anderssons avgång är livsfarlig för S",
+      "link": "https://www.expressen.se/kronikorer/viktor-barth-kron/anderssons-avgang-ar-livsfarlig-for-s/",
+      "description": "Eftervalsdebatten är i gång på allvar. Försiktigt lagda socialdemokrater har goda skäl till panik.",
+      "pubDate": "2026-12-07T05:00:05Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S"
+      ]
+    },
+    {
+      "title": "Alex Schulman: Den här gången har Ulf Kristersson samlat ett toppgäng",
+      "link": "https://www.dn.se/sverige/alex-schulman-den-har-gangen-har-ulf-kristersson-samlat-ett-toppgang/",
+      "description": "Han har verkat makthungrig och lite för förtjust i sitt ämbete. Men i veckan klev en för första gången avspänd och värdig statsminister fram och presenterade sin regering.",
+      "pubDate": "2026-12-07T04:18:53Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M",
+        "Regeringsbildning"
+      ]
+    },
+    {
       "title": "Finansministern om budgetturerna: ”Spelar det någon roll?”",
       "link": "https://www.svt.se/nyheter/inrikes/finansministern-om-budgetturerna-spelar-det-nagonn-roll",
       "description": "Efter turerna kring budgeten under helgen säger finansminister Elisabeth Svantesson (M) att regeringens budget kommer att gå igenom riksdagen. Samtidigt vill hon inte gå in på några detaljer när det gäller processen. – Spelar det någon roll? frågar hon i Agenda.",
@@ -104,36 +179,12 @@
       ]
     },
     {
-      "title": "S-föreningen Reformisterna kräver Anderssons avgång",
-      "link": "https://www.expressen.se/nyheter/politik/s-foreningen-reformisterna-kraver-anderssons-avgang/",
-      "description": "Det blev ingen rödgrön regering.&nbsp; Nu kräver S-föreningen Reformisterna att Magdalena Andersson avgår.&nbsp; – Vi behöver en generationsväxling och nya personer som leder oss i valet framåt, säger ordföranden Annie Ross i SVT:s ”Agenda”. &nbsp;",
-      "pubDate": "2026-12-06T21:51:37Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S"
-      ]
-    },
-    {
       "title": "SD och C väntas säga ja till samma budget",
       "link": "https://www.dn.se/sverige/sd-och-c-vantas-saga-ja-till-samma-budget/",
       "description": "Finansminister Elisabeth Svantesson (M) utgår från att regeringens budgetförslag får grönt ljus av en majoritet i riksdagen – med stöd från SD. Samtidigt meddelar nya C-ministern Magnus Demervall att alla i partiets riksdagsgrupp väntas rösta ja till förslaget.",
       "pubDate": "2026-12-06T21:22:18Z",
       "source": "Dagens Nyheter",
       "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M"
-      ]
-    },
-    {
-      "title": "Svantesson (M) vägrar svara om förvirringen kring budgeten",
-      "link": "https://www.expressen.se/nyheter/politik/svantesson-vagrar-svara-om-forvirringen-kring-budgeten/",
-      "description": "Tidöpartierna enades om att rösta på övergångsbudgeten med några tillägg.&nbsp; Sedan kom regeringspartierna överens om en budget.&nbsp; Men är det samma uppgörelse?&nbsp; Finansminister Elisabeth Svantesson (M) pressades om saken i SVT:s ”Agenda” men vägrade svara:&nbsp; – Jag kommer fortfarande inte säga exakt vad som sades och när. &nbsp;",
-      "pubDate": "2026-12-06T21:13:26Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
       "sourceType": "news",
       "topics": [
         "M"
@@ -149,18 +200,6 @@
       "sourceType": "news",
       "topics": [
         "S"
-      ]
-    },
-    {
-      "title": "Elisabeth Thand Ringqvist (C) bryter tystnaden efter kritiken",
-      "link": "https://www.expressen.se/nyheter/politik/elisabeth-thand-ringqvist-c-bryter-tystnaden-efter-kritiken/",
-      "description": "Elisabeth Thand Ringqvist påstod i ”Nyhetsmorgon” i lördags att det pågick budgetförhandlingar med samtliga oppositionspartier under helgen.&nbsp; Men S, V, MP och SD förnekade det.&nbsp; Nu bryter C-ledaren tystnaden.",
-      "pubDate": "2026-12-06T20:10:54Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C"
       ]
     },
     {
@@ -210,30 +249,6 @@
       ]
     },
     {
-      "title": "Det här händer nu med budgeten",
-      "link": "https://www.sverigesradio.se/artikel/9357007",
-      "description": "Finansminister Elisabeth Svantesson har nu sagt att regeringspartierna är överens om budgeten och att den förväntas få stöd i riksdagen. Det efter gårdagens motstridiga uppgifter om budgetförhandlingar pågått med oppositionen eller inte. Så vad händer nu? Både oppositionens och regeringens budgetförslag ska diskuteras och tas beslut om i finansutskottet, på måndag. Deras huvudförslag går sedan vidare till kammaren.",
-      "pubDate": "2026-12-06T11:44:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M"
-      ]
-    },
-    {
-      "title": "Helena Gissén: Väldigt underlig budgetprocess",
-      "link": "https://www.sverigesradio.se/artikel/9356978",
-      "description": "Det har och är mycket turbulens kring budgetfrågan i svensk politik, det har inte minst de senaste turerna under helgen visat. ”Det är mycket förvirrande, hela den här budgetprocessen har varit väldigt underlig och ord står mot ord om huruvida det pågår förhandlingar eller ej”, säger Ekots inrikespolitiska kommentator Helena Gissén i Godmorgon Världen . De tidigare Tidöpartierna har enats om att ställa sig bakom övergångsbudgeten, med vissa tillägg. Samtidigt har Centerpartiets partiledare Elisabeth Thand Ringqvist sagt i TV4 att det pågår förhandlingar med alla oppositionspartier, vilket har dementerats.",
-      "pubDate": "2026-12-06T09:35:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C"
-      ]
-    },
-    {
       "title": "Peter Wolodarski: Vakna Ulf Kristersson – låt inte Sverige bli en digital koloni",
       "link": "https://www.dn.se/ledare/peter-wolodarski-vakna-ulf-kristersson-lat-inte-sverige-bli-en-digital-koloni/",
       "description": "Efter 82 dagar fick Sverige en ny borgerlig regering. Den borde göra AI till en huvudfråga.",
@@ -244,21 +259,33 @@
       "topics": [
         "M"
       ]
-    },
-    {
-      "title": "Regeringen överens om budget: Elstöd till hushåll",
-      "link": "https://www.dn.se/sverige/regeringen-overens-om-budget-elstod-till-hushall/",
-      "description": "Regeringen är överens om en budget, meddelar finansminister Elisabeth Svantesson. Förslaget innehåller elstöd till hushållen och sänkt skatt på jordbruksdiesel. ”Vi kommer nu att fortsätta samtalen med samtliga oppositionspartier.”",
-      "pubDate": "2026-12-05T20:20:26Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M"
-      ]
     }
   ],
   "blogs": [
+    {
+      "title": "Ledde C-kampanjen inför valet – nu har hon lämnat",
+      "link": "https://www.dagensarena.se/innehall/ledde-c-kampanjen-infor-valet-nu-har-hon-lamnat/",
+      "description": "\"SD:s ideologi går i helt motsatt riktning mot Centerpartiets.\" Inlägget Ledde C-kampanjen inför valet – nu har hon lämnat dök först upp på Dagens Arena .",
+      "pubDate": "2026-12-07T09:29:49Z",
+      "source": "Dagens Arena",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dagensarena.se&sz=64",
+      "sourceType": "blog",
+      "topics": [
+        "C"
+      ]
+    },
+    {
+      "title": "Partiet som slutade berätta om framtiden",
+      "link": "https://ledarsidorna.se/partiet-som-slutade-beratta-om-framtiden/",
+      "description": "Kring sekelskiftet hade Socialdemokraterna fortfarande en berättelse om vart Sverige var på väg: det gröna folkhemmet, globaliseringen som möjlighet och klassresan som löfte. Ett kvartssekel senare är berättelsen borta. I dess ställe finns en generation som lärt sig tala om visioner, men inte att ta ansvar för resultatet. Socialdemokratins styrka låg en gång i ett [&#8230;]",
+      "pubDate": "2026-12-07T04:27:51Z",
+      "source": "Ledarsidorna",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=ledarsidorna.se&sz=64",
+      "sourceType": "blog",
+      "topics": [
+        "S"
+      ]
+    },
     {
       "title": "Ingen mer trojansk häst – de rödgröna måste stå på egna ben",
       "link": "https://www.dagensarena.se/opinion/ingen-mer-trojansk-hast-de-rodgrona-maste-sta-pa-egna-ben/",
@@ -305,19 +332,6 @@
         "S",
         "SD",
         "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "Med enbart marknadspolitik föll barriären mot ytterhögern",
-      "link": "https://www.dagensarena.se/opinion/med-enbart-marknadspolitik-foll-barriaren-mot-ytterhogern/",
-      "description": "Centerpartiet och Liberalerna föll för att de reducerat liberalismen till ensidig marknadsliberalism. Inlägget Med enbart marknadspolitik föll barriären mot ytterhögern dök först upp på Dagens Arena .",
-      "pubDate": "2026-12-04T00:30:22Z",
-      "source": "Dagens Arena",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dagensarena.se&sz=64",
-      "sourceType": "blog",
-      "topics": [
-        "C",
-        "L"
       ]
     },
     {
@@ -378,20 +392,6 @@
       "sourceType": "blog",
       "topics": [
         "S"
-      ]
-    },
-    {
-      "title": "Spelbranschens flytt splittrar Socialdemokraterna och Centerpartiet",
-      "link": "https://ledarsidorna.se/spelbranschens-flytt-splittrar-socialdemokraterna-och-centerpartiet/",
-      "description": "I spelpolitiken möts två linjer som dragit isär allt mer under den senaste mandatperioden: Socialdemokraternas betoning på konsumentskydd och folkhälsa, och den mer näringsvänliga hållning som Centerpartiet och delar av regeringsunderlaget driver. När riksdagen skärper reglerna i syfte att skydda spelare och säkra skatteintäkter, uppstår frågan vad som egentligen händer med aktiviteten. Försvinner den, eller [&#8230;]",
-      "pubDate": "2026-11-27T14:33:04Z",
-      "source": "Ledarsidorna",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=ledarsidorna.se&sz=64",
-      "sourceType": "blog",
-      "topics": [
-        "S",
-        "C",
-        "Regeringsbildning"
       ]
     }
   ],
