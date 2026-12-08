@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T08:49:13.320312Z",
+  "updated_at": "2026-12-08T20:59:08.769701Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,25 +79,164 @@
   ],
   "news": [
     {
-      "title": "C backar efter splittringen – strax över spärren",
-      "link": "https://www.expressen.se/nyheter/politik/c-backar-efter-splittringen-strax-over-sparren/",
-      "description": "Det senaste vägvalet har splittrat C – och fått partiets väljarstöd att rasa. Nu ligger partiet knappt över riksdagsspärren, enligt en ny mätning från TV4/Novus .&nbsp; –&nbsp;Det är ju en radikal nedgång, säger Novus vd Torbjörn Sjöström till kanalen.",
-      "pubDate": "2026-12-08T06:14:31Z",
+      "title": "Maria Leissner uteslöts ur  L – via mejl: ”Lite skönt”",
+      "link": "https://www.expressen.se/nyheter/politik/maria-leissner-uteslots-ur--l-via-mejl-lite-skont/",
+      "description": "Hon har haft samma åsikter i 52 år och står fortfarande bakom Liberalernas partiprogram. Nu utesluts den tidigare partiledaren ur partiet. Men det är inte Maria Leissner som varit illojal – utan partiet, tycker hon. – Det är slutet på en era. Och jag vet inte om jag någonsin kommer att lära mig av med att säga ”vi.”",
+      "pubDate": "2026-12-08T20:53:10Z",
       "source": "Expressen",
       "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
       "sourceType": "news",
-      "topics": []
+      "topics": [
+        "L"
+      ]
     },
     {
-      "title": "Susanne Nyström: Thand Ringqvist måste lära sig att skilja mellan dröm och verklighet",
-      "link": "https://www.dn.se/ledare/susanne-nystrom-thand-ringqvist-maste-lara-sig-att-skilja-mellan-drom-och-verklighet/",
-      "description": "Det lät bra när Elisabeth Thand Ringqvist (C) sa att det pågick budgetförhandlingar med alla oppositionspartier. Problemet var att det inte stämde. Och det var inte första gången hon slirade på orden.",
-      "pubDate": "2026-12-08T05:06:36Z",
+      "title": "Energiministern om elpriserna: ”En mycket, mycket svår vinter”",
+      "link": "https://www.svt.se/nyheter/inrikes/energiministern-om-elpriserna-en-mycket-mycket-svar-vinter",
+      "description": "Elpriserna i södra Sverige är ”oanständiga” säger energiminister Carl-Oskar Bohlin (M) i Aktuellt. – Allting talar för att vi står inför en mycket, mycket svårt vinter, säger Bohlin. Han får medhåll av V-ledaren Nooshi Dadgostar, som vill bli inbjuden till breda samtal om energipolitiken.",
+      "pubDate": "2026-12-08T20:45:19Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "V"
+      ]
+    },
+    {
+      "title": "Lokala SD-förslaget: Utred rätt till vabb – för husdjur",
+      "link": "https://www.expressen.se/nyheter/sverige/lokala-sd-forslaget-utred-ratt-till-vabb-for-husdjur/",
+      "description": "Alla kommunanställda ska få stanna hemma om man förlorar sitt husdjur – betalt. Det vill Sverigedemokraterna i Ronneby utreda.&nbsp; – Det är ju ens allt när man har ett djur, säger Nicolas Westrup (SD), gruppledare i kommunfullmäktige.",
+      "pubDate": "2026-12-08T20:09:42Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "SD"
+      ]
+    },
+    {
+      "title": "DN Debatt. ”Maktspråk och oppositionens ovilja kan stjälpa samarbetet”",
+      "link": "https://www.dn.se/debatt/maktsprak-och-oppositionens-ovilja-kan-stjalpa-samarbetet/",
+      "description": "DN DEBATT. Sverige har nu en minoritetsregering, och då krävs det samarbete för att få igenom sin politik. Norge och Danmark visar att man kan regera i minoritet, men hur blir det här? Oppositionen tycks hellre vilja stjälpa än hjälpa, medan regeringspartierna brukar ett maktspråk som knappast rimmar med samarbete, skriver statsvetarprofessorerna Carl Dahlström och Johannes Lindvall.",
+      "pubDate": "2026-12-08T19:00:00Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "MP"
+      ]
+    },
+    {
+      "title": "Kulturdebatt. Per Molander: Centerpartiet och Liberalerna har reducerats till zombiepartier",
+      "link": "https://www.dn.se/kultur/per-molander-centerpartiet-och-liberalerna-har-reducerats-till-zombiepartier/",
+      "description": "De rödgröna kan inte hålla sams och borgerligheten paraderar högerut. Per Molander skriver en svensk vintersaga om marschen mot det politiska landskapets slukhål.",
+      "pubDate": "2026-12-08T17:04:28Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C",
+        "L"
+      ]
+    },
+    {
+      "title": "Kristersson inspireras av Danmarks budgetmodell",
+      "link": "https://www.sverigesradio.se/artikel/9358571",
+      "description": "Statsminister Ulf Kristersson vill inspireras av Danmarks budgetmodell för bättre samarbete med riksdagen. Modellen diskuterades när han och finansminister Elisabeth Svantesson besökte Danmark. Där bjuds alla partier in till inledande budgetförhandlingar, medan Sveriges budget ofta är färdigförhandlad när den presenteras. På frågan om Danmarks samarbetskultur går att överföra till Sverige medger Kristersson att förändringen inte sker över en natt.",
+      "pubDate": "2026-12-08T16:31:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M",
+        "Regeringsbildning"
+      ]
+    },
+    {
+      "title": "Rödgröna kör över regeringen – tillsammans med SD",
+      "link": "https://www.expressen.se/nyheter/politik/rodgrona-kor-over-regeringen-tillsammans-med-sd/",
+      "description": "S, V och MP får stöd av Sverigedemokraterna i frågan om Östersjöns trålfiske. Nu blir regeringen för första gången överkörd av riksdagen.&nbsp; – Det här är ett tecken på att vi har en väldigt svag regering, säger Åsa Westlund (S), klimat- och miljöpolitisk talesperson.",
+      "pubDate": "2026-12-08T16:20:00Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "SD"
+      ]
+    },
+    {
+      "title": "Liberalernas tidigare partiledare Maria Leissner utesluts",
+      "link": "https://www.dn.se/sverige/liberalernas-tidigare-partiledare-maria-leissner-utesluts/",
+      "description": "Liberalerna utesluter den tidigare partiledaren Maria Leissner efter att hon agerat illojalt, rapporterar SVT Nyheter. Hon stöttade öppet C-politiker under valrörelsen efter att L öppnat upp för att sitta i regering med SD. – Jag ser det som ett symboliskt beslut att rensa ut alla de gamla folkpartisterna, säger hon till tv-kanalen.",
+      "pubDate": "2026-12-08T16:19:11Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "L"
+      ]
+    },
+    {
+      "title": "”För tidigt för C att ertappas med fingrarna i SD-burken”",
+      "link": "https://www.dn.se/podd/alskade-politik/for-tidigt-for-c-att-ertappas-med-fingrarna-i-sd-burken/",
+      "description": "Är budgetfajten sista striden om SD i Centerpartiet? Och varför svajar Elisabeth Thand Ringqvist? Programledare: Evelyn Jones. Med Annie Reuterskiöld och Tomas Ramberg. Producent: Sabina Marmullakaj. Ansvarig utgivare: Peter Wolodarski, Dagens Nyheter AB.",
+      "pubDate": "2026-12-08T15:52:13Z",
       "source": "Dagens Nyheter",
       "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
       "sourceType": "news",
       "topics": [
         "C"
+      ]
+    },
+    {
+      "title": "Liberalerna utesluter tidigare partiledaren: ”Rensar ut”",
+      "link": "https://www.svt.se/nyheter/inrikes/liberalerna-utesluter-tidigare-partiledaren-rensar-ut",
+      "description": "På 1990-talet var Maria Leissner partiledare för Folkpartiet. Nu har hon kastats ut från partiet. – Jag ser det som ett symboliskt beslut att rensa ut alla de gamla folkpartisterna, säger hon.",
+      "pubDate": "2026-12-08T15:48:09Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "L"
+      ]
+    },
+    {
+      "title": "Anton Säll: Hur många ideologiska epitet kan rymmas i en budgetdebatt?",
+      "link": "https://www.dn.se/sverige/anton-sall-hur-manga-ideologiska-epitet-kan-rymmas-i-en-budgetdebatt/",
+      "description": "Budgetdebatt i Region Stockholm. Vänsterpartiet kallade det nya styret för mittenkonservativt medan Moderaterna varnade för vänsterpolitik. Finansregionrådet svarade på epiteten – med ett bibelcitat.",
+      "pubDate": "2026-12-08T15:15:58Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M",
+        "V"
+      ]
+    },
+    {
+      "title": "Rödgröna och SD kör över regeringen om trålgränsen i Östersjön",
+      "link": "https://www.sverigesradio.se/artikel/9358383",
+      "description": "De rödgröna partierna och Sverigedemokraterna i riksdagens miljö- och jordbruksutskott har kört över regeringen. Oppositionen vill att utflyttningen av trålgränsen i Östersjön ska förlängas. ”Det här är ett förslag som vi, Vänsterpartiet och Miljöpartiet har lagt fram. Vi har en svag regering som saknar stöd i riksdagen, och då blir det så att riksdagen går emot regeringen ibland”, säger Åsa Westlund (S), klimat- och miljöpolitisk talesperson. Det är första gången den här mandatperioden som oppositionen pressar regeringen på det här sättet.",
+      "pubDate": "2026-12-08T14:06:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "SD",
+        "V",
+        "MP"
+      ]
+    },
+    {
+      "title": "C-kritiker väljer att acceptera budgeten: ”Inte den största stridsfrågan”",
+      "link": "https://www.dn.se/sverige/c-kritiker-valjer-att-acceptera-budgeten-inte-den-storsta-stridsfragan/",
+      "description": "Flera av de C-ledamöter som är emot samarbetet med Sverigedemokraterna kommer ändå att acceptera regeringens budgetförslag, som slutförts efter förhandlingar med SD. – Det här är inte den största och viktigaste stridsfrågan. Det kommer budgetar längre fram med väldigt principiella frågor, säger Birgitta Ohlsson (C).",
+      "pubDate": "2026-12-08T12:15:28Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "SD"
       ]
     },
     {
@@ -122,141 +261,6 @@
       "sourceType": "news",
       "topics": [
         "SD"
-      ]
-    },
-    {
-      "title": "Lokala C-toppen lämnar partiet: ”Enormt skadat förtroende”",
-      "link": "https://www.dn.se/sverige/lokala-c-toppen-lamnar-partiet-enormt-skadat-fortroende/",
-      "description": "När Centerpartiet sade ja till en Kristerssonregering lämnade Östersundstoppen Effie Kourlos posten som distriktsordförande. Nu lämnar hon partiet helt. Hon anser att C redan har gett SD inflytande. – Man måste vara sann mot sig själv och sin övertygelse, säger Kourlos.",
-      "pubDate": "2026-12-07T19:00:47Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "C"
-      ]
-    },
-    {
-      "title": "M tiger om förhandlingspartner: ”Inga fortsatta tjafs”",
-      "link": "https://www.sverigesradio.se/artikel/9357842",
-      "description": "Regeringens övergångsbudget väntas vinna onsdagens omröstning i riksdagen sedan Sverigedemokraterna meddelat sitt stöd. Moderaterna vill inte uppge vilka partier Moderaterna förhandlat med. ”Jag går inte in på alla detaljer. Det viktiga för svenska folket är inte fortsatt tjafs”, säger Edward Riedl (M). Förhandlingar med SD är känsliga för Centerpartiet. Partiets avgående ekonomisk-politiske talesperson Martin Ådahl stöder budgeten men är osäker inför kommande budgetar.",
-      "pubDate": "2026-12-07T18:41:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "SD",
-        "C"
-      ]
-    },
-    {
-      "title": "Isobel Hadley-Kamptz: Martin Ådahl – från debattlysten ekonom till oväntad hjälte",
-      "link": "https://www.dn.se/ledare/isobel-hadley-kamptz-martin-adahl-fran-debattlysten-ekonom-till-ovantad-hjalte/",
-      "description": "I många år har Martin Ådahl (C) varit en av vänsterns älsklingsfiender. Nu är han en av dem i Centerpartiet som tydligast står emot partiets högersväng.",
-      "pubDate": "2026-12-07T17:36:58Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C"
-      ]
-    },
-    {
-      "title": "Regeringen får igenom budget med stöd av SD",
-      "link": "https://www.sverigesradio.se/artikel/9357654",
-      "description": "Regeringspartierna uppger att de har stöd för budgetsatsningar på drygt tre miljarder kronor, med två miljarder till elstöd som största post. Sverigedemokraterna stöder tilläggsförslaget, men oenighet mellan partierna gör att bland annat extra pengar till cancervård och kampen mot gäng får vänta till tidigast januari. SD:s Henrik Vinge vill ge regeringen julveckorna att få ”ordning på torpet” inför nya förhandlingar.",
-      "pubDate": "2026-12-07T16:17:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "SD"
-      ]
-    },
-    {
-      "title": "Sveriges beslut: EM-kvalar inte hemma mot Belarus",
-      "link": "https://www.dn.se/sport/sveriges-beslut-em-kvalar-inte-hemma-mot-belarus/",
-      "description": "Fotbollsherrarna inleder EM-kvalet nästa år med ett riktigt tungviktsmöte på hemmaplan. Antingen Norge eller England väntar den 25 september. Nästa hemmamatch – mot Belarus – kommer inte att spelas i Sverige.",
-      "pubDate": "2026-12-07T15:01:14Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": []
-    },
-    {
-      "title": "Ådahl (C) lämnar uppdrag: ”Kan inte samarbeta med SD”",
-      "link": "https://www.svt.se/nyheter/inrikes/adahl-c-lamnar-uppdrag-kan-inte-samarbeta-med-sd",
-      "description": "Martin Ådahl lämnar sin plats i finansutskottet och posten som ekonomisk-politisk talesperson för Centerpartiet. Till SVT Nyheter säger Ådahl att han behöver en ”friare roll” inom C. – Där jag kan säga min mening och driva på för att vi ska kunna vända det här beroendet av Sverigedemokraterna. Ådahl tillbakavisar även att C skulle ha enats om hur de kommer att rösta i onsdagens budgetomröstning.",
-      "pubDate": "2026-12-07T08:04:06Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "SD",
-        "C"
-      ]
-    },
-    {
-      "title": "Ådahl (C) lämnar politiska uppdrag",
-      "link": "https://www.dn.se/sverige/adahl-c-lamnar-politiska-uppdrag/",
-      "description": "Martin Ådahl lämnar sitt uppdrag som ekonomisk-politisk talesperson för Centerpartiet. Han lämnar samtidigt sin post i riksdagens finansutskott. – Jag kan inte ha de rollerna och samarbeta med SD, säger Ådahl.",
-      "pubDate": "2026-12-07T07:50:17Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C"
-      ]
-    },
-    {
-      "title": "Alex Schulman: Den här gången har Ulf Kristersson samlat ett toppgäng",
-      "link": "https://www.dn.se/sverige/alex-schulman-den-har-gangen-har-ulf-kristersson-samlat-ett-toppgang/",
-      "description": "Han har verkat makthungrig och lite för förtjust i sitt ämbete. Men i veckan klev en för första gången avspänd och värdig statsminister fram och presenterade sin regering.",
-      "pubDate": "2026-12-07T04:18:53Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "Finansministern om budgetturerna: ”Spelar det någon roll?”",
-      "link": "https://www.svt.se/nyheter/inrikes/finansministern-om-budgetturerna-spelar-det-nagonn-roll",
-      "description": "Efter turerna kring budgeten under helgen säger finansminister Elisabeth Svantesson (M) att regeringens budget kommer att gå igenom riksdagen. Samtidigt vill hon inte gå in på några detaljer när det gäller processen. – Spelar det någon roll? frågar hon i Agenda.",
-      "pubDate": "2026-12-06T23:03:29Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M"
-      ]
-    },
-    {
-      "title": "SD och C väntas säga ja till samma budget",
-      "link": "https://www.dn.se/sverige/sd-och-c-vantas-saga-ja-till-samma-budget/",
-      "description": "Finansminister Elisabeth Svantesson (M) utgår från att regeringens budgetförslag får grönt ljus av en majoritet i riksdagen – med stöd från SD. Samtidigt meddelar nya C-ministern Magnus Demervall att alla i partiets riksdagsgrupp väntas rösta ja till förslaget.",
-      "pubDate": "2026-12-06T21:22:18Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M"
-      ]
-    },
-    {
-      "title": "Tung S-förening vill att Andersson avgår",
-      "link": "https://www.svt.se/nyheter/inrikes/tung-s-forening-vill-att-andersson-avgar",
-      "description": "Reformisterna, den största socialdemokratiska föreningen i Sverige, vill att partiledaren Magdalena Andersson och hela partiledningen ska bytas ut. – Vi behöver genomgå en generationsväxling och det behöver vara nya personer som leder oss i valet framåt, säger Annie Ross, ordförande för Reformisterna, i Agenda.",
-      "pubDate": "2026-12-06T20:58:34Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S"
       ]
     }
   ],
@@ -397,6 +401,62 @@
     }
   ],
   "podcasts": [
+    {
+      "title": "Kan C och SD enas om budgeten? | Rak höger",
+      "link": "https://pod.space/kvartal/kan-c-och-sd-enas-om-budgeten-rak-hoger",
+      "description": "Vänsterpartiet säger nej till Magdalena Anderssons regeringsförslag trots erbjudanden om statssekreterare och ett eget kommunikationskontor i Statsrådsberedningen. PM Nilsson menar att Centerpartiet är seriöst i förhandlingarna och att V har möjlighet att släppa fram Andersson. ”V hade kunnat säga ja”, säger han. Då hade Andersson blivit statsminister, enligt Nilsson. Men Nilsson ser också andra orsaker till att Socialdemokraternas koalition mot SD faller. Sverigedemokraterna bygger enligt honom förtroende genom att hålla fast vid inflationsbekämpningen, trots att prisökningarna slår hårt mot de egna väljarna. Moderaterna ser ett parti att lita på. Vilken roll spelar erfarenheterna av Tidösamarbetet för regeringsbildningen?",
+      "pubDate": "2026-12-08T19:00:00Z",
+      "source": "Kvartal",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "S",
+        "M",
+        "SD",
+        "V",
+        "C",
+        "Regeringsbildning"
+      ]
+    },
+    {
+      "title": "”För tidigt för C att ertappas med fingrarna i SD-burken”",
+      "link": "https://pod.space/alskadepolitik/for-tidigt-for-c-att-ertappas-med-fingrarna-i-sd-burken",
+      "description": "Är budgetfajten sista striden om SD i Centerpartiet? Och varför svajar Elisabeth Thand Ringqvist? Programledare: Evelyn Jones. Med Annie Reuterskiöld och Tomas Ramberg. Producent: Sabina Marmullakaj. Ansvarig utgivare: Peter Wolodarski, Dagens Nyheter AB.",
+      "pubDate": "2026-12-08T15:52:13Z",
+      "source": "Älskade politik",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "C"
+      ]
+    },
+    {
+      "title": "Kvartal Idag: Jerneck: ”S var inte regeringsdugliga”",
+      "link": "https://pod.space/kvartal/kvartal-idag-jerneck-s-var-inte-regeringsdugliga",
+      "description": "Kritiken mot Socialdemokraternas partistyrelse växer. Bali: Ministrar förtjänar 24/7-skydd. SVT-profiler: S och C underskattade väljarna. Och därför gör få med utländsk bakgrund lumpen. Programledare: Cassandra Alm.",
+      "pubDate": "2026-12-08T14:43:27Z",
+      "source": "Kvartal",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "S"
+      ]
+    },
+    {
+      "title": "Ska Martin Ådahl få stanna i C:s riksdagsgrupp? | Veckopanelen",
+      "link": "https://pod.space/kvartal/ska-martin-adahl-fa-stanna-i-cs-riksdagsgrupp-veckopanelen",
+      "description": "Elisabeth Thand Ringqvist anklagas för att ljuga när Centerpartiet går in i Ulf Kristerssons regering. Pernilla Zethraeus pekar på kabinettsfrågan, beroendet av Sverigedemokraterna och de påstådda löftena om att följa partilinjen. Widar Andersson avvisar lögnanklagelserna och manar till försiktighet med ordet. Han säger att ”det är ingen lögn att en politiker ändrar sig”. Thomas Gür framhåller att Martin Ådahls vägran att samarbeta med Sverigedemokraterna inte är samma sak som att bryta mot partilinjen. Zethraeus tycker att det är hårklyverier. Andersson ifrågasätter de anonyma uppgifterna om ledamöternas löften. Är en kursändring en lögn? Vad innebär det att ställa kabinettsfråga?",
+      "pubDate": "2026-12-08T14:00:00Z",
+      "source": "Kvartal",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "S",
+        "M",
+        "SD",
+        "C"
+      ]
+    },
     {
       "title": "Inläst: Magdalena Anderssons livslånga rastrauma",
       "link": "https://pod.space/kvartal/inlast-magdalena-anderssons-livslanga-rastrauma",
@@ -546,59 +606,6 @@
       "topics": [
         "S",
         "SD"
-      ]
-    },
-    {
-      "title": "Han dömer ut MP:s energipolitik | Fredagsintervjun",
-      "link": "https://pod.space/kvartal/han-domer-ut-mps-energipolitik-fredagsintervjun",
-      "description": "Miljöpartiets energipolitik får kritik av den egna medlemmen Take Aanstoot. Han förklarar varför han röstar på Socialdemokraterna, men varnar även för att låta S och C styra energipolitiken. Om MP får ansvaret är hans besked: ”Det vore katastrofalt”. Han befarar fler effekttoppar och mer elbrist på vintern. Aanstoot beskriver hur energifattigdomen i Kenya får honom att börja räkna på Sveriges energibehov. Slutsatsen blir att kärnkraft behövs, en hållning som kostar honom vänner. Magnus Thorén prövar invändningarna om kärnavfall, uranbrytning och kostnader. Aanstoot framhåller industrins behov av stabila elpriser och ifrågasätter att batterier och smarta elnät kan ersätta kärnkraften.",
-      "pubDate": "2026-12-02T17:00:00Z",
-      "source": "Kvartal",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "S",
-        "MP"
-      ]
-    },
-    {
-      "title": "Suhonen: ”Åkesson styr alla partierna” | Veckopanelen",
-      "link": "https://pod.space/kvartal/suhonen-akesson-styr-alla-partierna-veckopanelen",
-      "description": "Jimmie Åkesson styr alla partierna, hävdar Daniel Suhonen. Han menar att SD-ledarens besked sätter fart på regeringsbildningen och gör det möjligt för Centern att välja en borgerlig regering. Åkesson anpassar sig till Centerns röda linje på ett sätt som Vänsterpartiet inte gör, enligt Suhonen. Karin Källström ser en chans för Centern att påverka högerns politik. Paulina Neuding invänder mot bilden av SD som motorn i regeringsbildningen. Hon menar att Socialdemokraterna och Magdalena Andersson agerar som om de har mer makt än de har. Källström lägger en del av ansvaret för SD:s inflytande på Socialdemokraterna. Suhonen kritiserar Centerns vägval med hänvisning till löftet att inte stödja sig på SD. Får C-ledningen stöd i förtroenderådet?",
-      "pubDate": "2026-12-02T14:00:00Z",
-      "source": "Kvartal",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "S",
-        "SD",
-        "V",
-        "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "Kan vindkraftskritiker vara med i MP? | Fredagsintervjun",
-      "link": "https://pod.space/kvartal/kan-vindkraftskritiker-vara-med-i-mp-fredagsintervjun",
-      "description": "Utbyggnaden av vindkraft bör stoppas, anser Take Aanstoot. Han är medlem i Miljöpartiet men kritiserar vindkraftens avkastning. När det blåser ordentligt tjänar verken inga pengar, och när vinden uteblir blir resultatet detsamma, säger han. Han avfärdar energilagring som lösning och beskriver vätgas som termodynamiskt nonsens. Magnus Thorén frågar om Aanstoot kan vara kvar i Miljöpartiet. Aanstoot vet inte, men öppnar för att partiet kan ändra sig. Han pekar på gröna partier som omprövar kärnkraften. Själv vill han bygga kärnkraft för att minska utsläppen och behovet av biomassa. Enligt honom kan det gynna biologisk mångfald och göra det möjligt att ta bort små vattenkraftverk.",
-      "pubDate": "2026-12-01T17:00:00Z",
-      "source": "Kvartal",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "MP"
-      ]
-    },
-    {
-      "title": "Så vände Kristersson spelplanen",
-      "link": "https://pod.space/alskadepolitik/sa-vande-kristersson-spelplanen",
-      "description": "Fanns det en dold strategi från M-ledaren hela tiden? Och vem får regeringsbildningens röda kort? Programledare: Evelyn Jones. Med Annie Reuterskiöld och Hand Rosén. Producent: Sabina Marmullakaj. Ansvarig utgivare: Peter Wolodarski, Dagens Nyheter AB.",
-      "pubDate": "2026-12-01T16:20:32Z",
-      "source": "Älskade politik",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "M",
-        "Regeringsbildning"
       ]
     }
   ]
