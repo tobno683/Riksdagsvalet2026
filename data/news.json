@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T23:54:29.882204Z",
+  "updated_at": "2026-12-08T08:49:13.320312Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,6 +79,52 @@
   ],
   "news": [
     {
+      "title": "C backar efter splittringen – strax över spärren",
+      "link": "https://www.expressen.se/nyheter/politik/c-backar-efter-splittringen-strax-over-sparren/",
+      "description": "Det senaste vägvalet har splittrat C – och fått partiets väljarstöd att rasa. Nu ligger partiet knappt över riksdagsspärren, enligt en ny mätning från TV4/Novus .&nbsp; –&nbsp;Det är ju en radikal nedgång, säger Novus vd Torbjörn Sjöström till kanalen.",
+      "pubDate": "2026-12-08T06:14:31Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": []
+    },
+    {
+      "title": "Susanne Nyström: Thand Ringqvist måste lära sig att skilja mellan dröm och verklighet",
+      "link": "https://www.dn.se/ledare/susanne-nystrom-thand-ringqvist-maste-lara-sig-att-skilja-mellan-drom-och-verklighet/",
+      "description": "Det lät bra när Elisabeth Thand Ringqvist (C) sa att det pågick budgetförhandlingar med alla oppositionspartier. Problemet var att det inte stämde. Och det var inte första gången hon slirade på orden.",
+      "pubDate": "2026-12-08T05:06:36Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C"
+      ]
+    },
+    {
+      "title": "Privata chattar och avklätt – men är det Fröken Snusk?",
+      "link": "https://www.dn.se/sverige/privata-chattar-och-avklatt-men-ar-det-froken-snusk/",
+      "description": "Rasmus Gozzi har lanserat en ny Fröken Snusk, närmat sig politiken och uppträtt med Jimmie Åkesson inför valet. Samtidigt har han rekryterat kvinnor till en sajt där besökarna betalar för avklädda bilder och privatchattar med bland annat Fröken Snusk. Flera kvinnor som haft konton på sajten uppger dock att chattarna är en bluff.",
+      "pubDate": "2026-12-08T05:00:36Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "SD"
+      ]
+    },
+    {
+      "title": "Privata chattar och avklätt – men är det Fröken Snusk?",
+      "link": "https://www.dn.se/podd/spotlight/privata-chattar-och-avklatt-men-ar-det-froken-snusk/",
+      "description": "Producenten Rasmus Gozzi har lanserat en ny Fröken Snusk, närmat sig politiken och uppträtt med Jimmie Åkesson inför valet. Samtidigt har han rekryterat kvinnor till en sajt där besökarna betalar för avklädda bilder och privata chattar. I en rad sexuellt anspelande inlägg på sociala medier lockas användare till att kliva in i en intim chatt med självaste Fröken Snusk – men flera kvinnor som haft konton på sajten uppger dock att chattarna är en bluff. Vem är det egentligen på andra sidan skärmen?",
+      "pubDate": "2026-12-08T04:50:00Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "SD"
+      ]
+    },
+    {
       "title": "Lokala C-toppen lämnar partiet: ”Enormt skadat förtroende”",
       "link": "https://www.dn.se/sverige/lokala-c-toppen-lamnar-partiet-enormt-skadat-fortroende/",
       "description": "När Centerpartiet sade ja till en Kristerssonregering lämnade Östersundstoppen Effie Kourlos posten som distriktsordförande. Nu lämnar hon partiet helt. Hon anser att C redan har gett SD inflytande. – Man måste vara sann mot sig själv och sin övertygelse, säger Kourlos.",
@@ -138,19 +184,6 @@
       "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
       "sourceType": "news",
       "topics": []
-    },
-    {
-      "title": "Regeringen har stöd för sitt budgetförslag",
-      "link": "https://www.sverigesradio.se/artikel/9357454",
-      "description": "Regeringspartierna har stöd för sitt budgetförslag. I fredags meddelade Sverigedemokraterna att de kommit överens med M, KD och L om ett tillägg på drygt tre miljarder. Det var dock oklart hur Centerpartiet ställde sig till det.",
-      "pubDate": "2026-12-07T12:06:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "SD",
-        "C"
-      ]
     },
     {
       "title": "Ådahl (C) lämnar uppdrag: ”Kan inte samarbeta med SD”",
@@ -224,40 +257,6 @@
       "sourceType": "news",
       "topics": [
         "S"
-      ]
-    },
-    {
-      "title": "Norge eller England väntar Sverige i EM-kvalet",
-      "link": "https://www.dn.se/sport/norge-eller-england-vantar-sverige-i-em-kvalet/",
-      "description": "Herrlandslaget i fotboll får möta Norge eller England i kvalet till EM 2028. Även Rumänien och Belarus har lottats i samma kvalgrupp.",
-      "pubDate": "2026-12-06T17:58:22Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": []
-    },
-    {
-      "title": "Gymmen lockar fler tonåringar: ”Hjälper jättemycket mot ilska”",
-      "link": "https://www.dn.se/ekonomi/gymmen-lockar-fler-tonaringar-hjalper-jattemycket-mot-ilska/",
-      "description": "Gymmet har blivit en allt viktigare plats för många tonåringar. Flera aktörer vittnar om en tydlig ökning av barn och ungdomar som tränar. – Om jag har en dålig dag, är arg och uppe i varv brukar jag ofta gå hit för att få ut allt. Det hjälper jättemycket mot ilska, säger Veronika Åkesson, 18. Samtidigt slår en läkare hål på myten om styrketräning för unga.",
-      "pubDate": "2026-12-06T17:50:39Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "SD"
-      ]
-    },
-    {
-      "title": "Förvirringen: Oklart vilken budget som ligger på bordet",
-      "link": "https://www.svt.se/nyheter/inrikes/forvirringen-oklart-vilken-budget-som-ligger-pa-bordet",
-      "description": "Det råder förvirring kring budgetförhandlingen. Trots att finansminister Elisabeth Svantesson (M) hävdar att regeringen är överens så kvarstår frågetecknen. Vilken budget gäller – och vilka har förhandlat fram den?",
-      "pubDate": "2026-12-06T12:59:47Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M"
       ]
     }
   ],
@@ -398,6 +397,18 @@
     }
   ],
   "podcasts": [
+    {
+      "title": "Inläst: Magdalena Anderssons livslånga rastrauma",
+      "link": "https://pod.space/kvartal/inlast-magdalena-anderssons-livslanga-rastrauma",
+      "description": "På S-kongressen 2015 berättade Magdalena Andersson om hur svarta och vita elever satt åtskilda i hennes amerikanska skola. Applåderna kom från en nästan helt vit publik. Sedan dess har hennes – och Socialdemokraternas – fixering vid ras och hudfärg lamslagit den svenska inrikesdebatten. Det skriver Jens Ganman, som undrar om det inte är dags för en ny generation S-politiker att ta över. Inläsare: Staffan Dopping",
+      "pubDate": "2026-12-08T05:30:00Z",
+      "source": "Kvartal",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "S"
+      ]
+    },
     {
       "title": "Borde Vänsterpartiet ha lagt ett motbud? | Veckopanelen",
       "link": "https://pod.space/kvartal/borde-vansterpartiet-ha-lagt-ett-motbud-veckopanelen",
@@ -588,19 +599,6 @@
       "topics": [
         "M",
         "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "Kvartal Idag: Hur ska Kristersson få ihop en budget?",
-      "link": "https://pod.space/kvartal/kvartal-idag-hur-ska-kristersson-fa-ihop-en-budget",
-      "description": "Tidigare C-förhandlaren om möjliga kompromisser med SD. Vilma Andersson åtalas för mord. Ali får mer i plånboken än Nooshi. Nordkorea på väg att bryta isoleringen. Ryssland fälls för bortförande av barn. Programledare: Cassandra Alm.",
-      "pubDate": "2026-12-01T14:55:47Z",
-      "source": "Kvartal",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "S",
-        "M"
       ]
     }
   ]
