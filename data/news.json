@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T20:59:08.769701Z",
+  "updated_at": "2026-12-09T05:17:59.422219Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,6 +79,43 @@
   ],
   "news": [
     {
+      "title": "MP:s kamp mot bilismen väcker ilska: ”Sveavägen är hemsk”",
+      "link": "https://www.dn.se/ekonomi/mps-kamp-mot-bilismen-vacker-ilska-sveavagen-ar-hemsk/",
+      "description": "Mer plats för cyklar och krympande ytor för bilar – så har det sett ut i Stockholm sedan Miljöpartiet tog över trafikpolitiken 2014. Nu vill man växla upp kampen mot bilismen men kritiken är hård. – En del av det politiska hantverket är att vara visionär och att våga, säger trafikborgarrådet Lars Strömgren (MP).",
+      "pubDate": "2026-12-09T04:50:29Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "MP"
+      ]
+    },
+    {
+      "title": "Maria Leissner: ”Har definitivt stöttat Birgitta Ohlsson”",
+      "link": "https://www.sverigesradio.se/artikel/9358709",
+      "description": "Maria Leissner, tidigare ledare för Folkpartiet, utesluts ur Liberalerna efter att under höstens val ha stöttat Birgitta Ohlsson, som gått till Centerpartiet. Liberalernas etikkommitté uppger för SVT att Leissner brustit i lojalitet. ”Jag har definitivt stöttat Birgitta Ohlsson i hennes kandidatur. För mig var Birgitta egentligen den enda kandidaten som jag känner mig trygg med skulle representera de värderingar som står i Liberalernas partiprogram,” säger Maria Leissner i Studio Ett. Ekot har sökt Liberalerna.",
+      "pubDate": "2026-12-08T23:15:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C",
+        "L"
+      ]
+    },
+    {
+      "title": "Bohlin om elpriserna: Då blir det handelskrig",
+      "link": "https://www.expressen.se/nyheter/sverige/bohlin-om-elpriserna-da-blir-det-handelskrig/",
+      "description": "Vänsterpartiet vill se ”Sverigepriser” i elsystemet. Energiministern varnar för att det skulle leda till handelskrig. – Skulle vi klippa våra utlandsförbindelser skulle Sveriges elsystem kollapsa inom en vecka, säger Carl-Oskar Bohlin (M).",
+      "pubDate": "2026-12-08T21:58:18Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "V"
+      ]
+    },
+    {
       "title": "Maria Leissner uteslöts ur  L – via mejl: ”Lite skönt”",
       "link": "https://www.expressen.se/nyheter/politik/maria-leissner-uteslots-ur--l-via-mejl-lite-skont/",
       "description": "Hon har haft samma åsikter i 52 år och står fortfarande bakom Liberalernas partiprogram. Nu utesluts den tidigare partiledaren ur partiet. Men det är inte Maria Leissner som varit illojal – utan partiet, tycker hon. – Det är slutet på en era. Och jag vet inte om jag någonsin kommer att lära mig av med att säga ”vi.”",
@@ -91,7 +128,7 @@
       ]
     },
     {
-      "title": "Energiministern om elpriserna: ”En mycket, mycket svår vinter”",
+      "title": "Ministern om elpriserna: ”En mycket, mycket svår vinter”",
       "link": "https://www.svt.se/nyheter/inrikes/energiministern-om-elpriserna-en-mycket-mycket-svar-vinter",
       "description": "Elpriserna i södra Sverige är ”oanständiga” säger energiminister Carl-Oskar Bohlin (M) i Aktuellt. – Allting talar för att vi står inför en mycket, mycket svårt vinter, säger Bohlin. Han får medhåll av V-ledaren Nooshi Dadgostar, som vill bli inbjuden till breda samtal om energipolitiken.",
       "pubDate": "2026-12-08T20:45:19Z",
@@ -105,7 +142,7 @@
     {
       "title": "Lokala SD-förslaget: Utred rätt till vabb – för husdjur",
       "link": "https://www.expressen.se/nyheter/sverige/lokala-sd-forslaget-utred-ratt-till-vabb-for-husdjur/",
-      "description": "Alla kommunanställda ska få stanna hemma om man förlorar sitt husdjur – betalt. Det vill Sverigedemokraterna i Ronneby utreda.&nbsp; – Det är ju ens allt när man har ett djur, säger Nicolas Westrup (SD), gruppledare i kommunfullmäktige.",
+      "description": "Alla kommunanställda ska få stanna hemma om man förlorar sitt husdjur – med betalt. Det vill Sverigedemokraterna i Ronneby utreda.&nbsp; – Det är ju ens allt när man har ett djur, säger Nicolas Westrup (SD), gruppledare i kommunfullmäktige.",
       "pubDate": "2026-12-08T20:09:42Z",
       "source": "Expressen",
       "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
@@ -153,18 +190,6 @@
       ]
     },
     {
-      "title": "Rödgröna kör över regeringen – tillsammans med SD",
-      "link": "https://www.expressen.se/nyheter/politik/rodgrona-kor-over-regeringen-tillsammans-med-sd/",
-      "description": "S, V och MP får stöd av Sverigedemokraterna i frågan om Östersjöns trålfiske. Nu blir regeringen för första gången överkörd av riksdagen.&nbsp; – Det här är ett tecken på att vi har en väldigt svag regering, säger Åsa Westlund (S), klimat- och miljöpolitisk talesperson.",
-      "pubDate": "2026-12-08T16:20:00Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "SD"
-      ]
-    },
-    {
       "title": "Liberalernas tidigare partiledare Maria Leissner utesluts",
       "link": "https://www.dn.se/sverige/liberalernas-tidigare-partiledare-maria-leissner-utesluts/",
       "description": "Liberalerna utesluter den tidigare partiledaren Maria Leissner efter att hon agerat illojalt, rapporterar SVT Nyheter. Hon stöttade öppet C-politiker under valrörelsen efter att L öppnat upp för att sitta i regering med SD. – Jag ser det som ett symboliskt beslut att rensa ut alla de gamla folkpartisterna, säger hon till tv-kanalen.",
@@ -174,18 +199,6 @@
       "sourceType": "news",
       "topics": [
         "L"
-      ]
-    },
-    {
-      "title": "”För tidigt för C att ertappas med fingrarna i SD-burken”",
-      "link": "https://www.dn.se/podd/alskade-politik/for-tidigt-for-c-att-ertappas-med-fingrarna-i-sd-burken/",
-      "description": "Är budgetfajten sista striden om SD i Centerpartiet? Och varför svajar Elisabeth Thand Ringqvist? Programledare: Evelyn Jones. Med Annie Reuterskiöld och Tomas Ramberg. Producent: Sabina Marmullakaj. Ansvarig utgivare: Peter Wolodarski, Dagens Nyheter AB.",
-      "pubDate": "2026-12-08T15:52:13Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C"
       ]
     },
     {
@@ -211,20 +224,6 @@
       "topics": [
         "M",
         "V"
-      ]
-    },
-    {
-      "title": "Rödgröna och SD kör över regeringen om trålgränsen i Östersjön",
-      "link": "https://www.sverigesradio.se/artikel/9358383",
-      "description": "De rödgröna partierna och Sverigedemokraterna i riksdagens miljö- och jordbruksutskott har kört över regeringen. Oppositionen vill att utflyttningen av trålgränsen i Östersjön ska förlängas. ”Det här är ett förslag som vi, Vänsterpartiet och Miljöpartiet har lagt fram. Vi har en svag regering som saknar stöd i riksdagen, och då blir det så att riksdagen går emot regeringen ibland”, säger Åsa Westlund (S), klimat- och miljöpolitisk talesperson. Det är första gången den här mandatperioden som oppositionen pressar regeringen på det här sättet.",
-      "pubDate": "2026-12-08T14:06:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "SD",
-        "V",
-        "MP"
       ]
     },
     {
@@ -265,6 +264,18 @@
     }
   ],
   "blogs": [
+    {
+      "title": "Elefanten på UD – UNRWA",
+      "link": "https://ledarsidorna.se/elefanten-pa-ud-unrwa/",
+      "description": "En av de glödande kolbitar som det nyligen tillträdda statsrådet Ebba Busch har att hantera är hur Sverige förhåller sig till FN-organet UNRWA. De egna väljarna samt staten Israel förväntar sig en fortsatt restriktiv linje samtidigt som pressen från oppositionen, personalen på UD och inte minst FN är hög på Sverige att fortsatt vara en [&#8230;]",
+      "pubDate": "2026-12-09T04:23:22Z",
+      "source": "Ledarsidorna",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=ledarsidorna.se&sz=64",
+      "sourceType": "blog",
+      "topics": [
+        "KD"
+      ]
+    },
     {
       "title": "Regeringsförklaringen är inte vatten värd",
       "link": "https://www.dagensarena.se/opinion/regeringsforklaringen-ar-inte-vatten-vard/",
@@ -338,18 +349,6 @@
       ]
     },
     {
-      "title": "Kristersson – visa att du menar allvar med en samarbetsregering!",
-      "link": "https://www.dagensarena.se/opinion/kristersson-visa-att-du-menar-allvar-med-en-samarbetsregering/",
-      "description": "Reformera skolpengssystemet så att friskolebolagen inte längre överkompenseras ekonomiskt. Inlägget Kristersson – visa att du menar allvar med en samarbetsregering! dök först upp på Dagens Arena .",
-      "pubDate": "2026-12-04T14:24:07Z",
-      "source": "Dagens Arena",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dagensarena.se&sz=64",
-      "sourceType": "blog",
-      "topics": [
-        "M"
-      ]
-    },
-    {
       "title": "Alltid någon annans fel",
       "link": "https://ledarsidorna.se/alltid-nagon-annans-fel/",
       "description": "I eftervalsdebatten 2026 och valanalysen blir ett partikulturellt drag tydligt hos främst Socialdemokraterna. Konsekvent, med få undantag, kopplas alla samhällsproblem till samma källa. Sverigedemokraternas blotta existens. Och är det inte Sverigedemokraternas fel så är det ingens fel. Efter riksdagsvalet 2026, där Socialdemokraterna gjorde sitt sämsta resultat sedan allmän rösträtt infördes och den efterföljande misslyckade regeringsbildningen, [&#8230;]",
@@ -388,12 +387,61 @@
       ]
     },
     {
-      "title": "Socialdemokraternas sminkade gris",
-      "link": "https://ledarsidorna.se/socialdemokraternas-sminkade-gris/",
-      "description": "Fler och fler företrädare för Socialdemokraternas ungdomsförbund SSU kräver nu ledningens avgång efter det som på objektiva rekvisit kan kallas ett fiasko-val. Men frågan är om det skulle innebära någon förändring i sak eller politiskt. En sminkad gris är fortfarande en gris, oavsett hur många gånger eller hur mycket du sminkar den. Nils Karleby formulerade [&#8230;]",
-      "pubDate": "2026-12-01T04:33:40Z",
-      "source": "Ledarsidorna",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=ledarsidorna.se&sz=64",
+      "title": "BREV 522 – Vitt slödder.",
+      "link": "https://jensganman.substack.com/p/brev-522-vitt-slodder",
+      "description": "La Gabrielsson skulle ta honom i armbrytning / Dambergs m&#246;rka arv / En blunddocka i Aktuellt / Sveriges viktigaste politiska fr&#229;ga / Ygemans nya jobb / Vilket Europa ska vi ha Fredde? / M.m., m.fl.",
+      "pubDate": null,
+      "source": "Jens Ganman",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=jensganman.substack.com&sz=64",
+      "sourceType": "blog",
+      "topics": [
+        "S"
+      ]
+    },
+    {
+      "title": "BREV 521 – Formuleringen som sänkte sossarna.",
+      "link": "https://jensganman.substack.com/p/brev-521-formuleringen-som-sankte",
+      "description": "Den centerpartistiska varb&#246;lden spricker / Start-paket fullt av n&#246;tter / Har hon huvudet s&#229; l&#229;ngt uppe i sin egen r-v att hon inte ser hur dumt hon uttrycker sig? / Ett hj&#228;rnsl&#228;pp jag inte gl&#246;mmer /",
+      "pubDate": null,
+      "source": "Jens Ganman",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=jensganman.substack.com&sz=64",
+      "sourceType": "blog",
+      "topics": [
+        "C"
+      ]
+    },
+    {
+      "title": "BREV 517 – Socialdemokraterna vallade bort sig.",
+      "link": "https://jensganman.substack.com/p/brev-517-socialdemokraterna-vallade",
+      "description": "Detta ing&#229;r i moderaternas mutpaket till C / Hela ledningen m&#229;ste bort / N&#228;sta stora valfr&#229;ga / &#8220;I Can&#8217;t Believe It&#8217;s islam!&#8221; / Samerna &#228;r lika hemska som oss / F&#228;lldin g&#229;r igen / M.m., m.fl.",
+      "pubDate": null,
+      "source": "Jens Ganman",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=jensganman.substack.com&sz=64",
+      "sourceType": "blog",
+      "topics": [
+        "S",
+        "M"
+      ]
+    },
+    {
+      "title": "BREV 513 – Åkesson & Romson möts i hästskoteorin.",
+      "link": "https://jensganman.substack.com/p/brev-513-akesson-and-romson-mots",
+      "description": "Blir &#8220;Mohamed Ali&#8221; svensk om han &#229;ker tunnelbana? / Svenska landskapsetniciteter / Gl&#246;m inte bort Sveriges klokaste kvinna / Svarta m&#228;nniskor &#228;r genetiskt &#246;verl&#228;gsna / VPK m&#229;ste korsa Rubicon / M.m.",
+      "pubDate": null,
+      "source": "Jens Ganman",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=jensganman.substack.com&sz=64",
+      "sourceType": "blog",
+      "topics": [
+        "SD"
+      ]
+    },
+    {
+      "title": "BREV 512 – Socialdemokraternas två desperata krisplaner.",
+      "link": "https://jensganman.substack.com/p/brev-512-socialdemokraternas-tva",
+      "description": "Uppgifter: Aftonbladet drar saker ur r-ven / Vad ska S g&#229; till extraval p&#229;? / Mattias Karlssons offentliga h&#228;rdsm&#228;lta / Det t&#228;nker jag n&#228;r jag ser Lawen Redar p&#229; gatan / M.m., m.fl",
+      "pubDate": null,
+      "source": "Jens Ganman",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=jensganman.substack.com&sz=64",
       "sourceType": "blog",
       "topics": [
         "S"
@@ -401,6 +449,16 @@
     }
   ],
   "podcasts": [
+    {
+      "title": "Inläst: När Tidös framgångar blir ett problem",
+      "link": "https://pod.space/kvartal/inlast-nar-tidos-framgangar-blir-ett-problem",
+      "description": "Medan all uppmärksamhet riktades mot de rödgröna försöken att bilda regering har något annat pågått i skymundan: Ledande borgerliga politiker började låta påfallande lika. Det är knappast en tillfällighet och säger något viktigt om vart Sverige kan vara på väg politiskt. Av Jörgen Huitfeldt Inläsare: Jörgen Huitfeldt",
+      "pubDate": "2026-12-08T23:00:00Z",
+      "source": "Kvartal",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
+      "sourceType": "podcast",
+      "topics": []
+    },
     {
       "title": "Kan C och SD enas om budgeten? | Rak höger",
       "link": "https://pod.space/kvartal/kan-c-och-sd-enas-om-budgeten-rak-hoger",
@@ -592,19 +650,6 @@
       "topics": [
         "S",
         "M",
-        "SD"
-      ]
-    },
-    {
-      "title": "Inläst: Journalisterna är vår tids ludditer",
-      "link": "https://pod.space/kvartal/inlast-journalisterna-ar-var-tids-ludditer",
-      "description": "När både Socialdemokraterna och Sverigedemokraterna är i opposition är det logiskt att söka ett samarbete. Att stå upp för en svensk majoritetskultur passar båda partierna, skriver Widar Andersson. Inläsare: Magnus Thorén",
-      "pubDate": "2026-12-03T05:30:00Z",
-      "source": "Kvartal",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "S",
         "SD"
       ]
     }
