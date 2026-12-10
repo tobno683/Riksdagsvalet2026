@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T19:11:03.259022Z",
+  "updated_at": "2026-12-10T08:25:22.709558Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,6 +79,90 @@
   ],
   "news": [
     {
+      "title": "Väljarna: Centerpartiet sviker sina löften",
+      "link": "https://www.expressen.se/nyheter/politik/valjarna-centerpartiet-sviker-sina-loften/",
+      "description": "Centerpartiets omsvängning i regeringsfrågan har fått ett tydligt pris. Över hälften av partiets egna väljare anser nu att C sviker sina löften. – Siffrorna är väldigt illavarslande, säger Per Oleskog Tryggvason på Indikator Opinion till SVT .",
+      "pubDate": "2026-12-10T06:51:48Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C"
+      ]
+    },
+    {
+      "title": "Sverigedemokraternas kvinnofientliga skandaler",
+      "link": "https://www.expressen.se/nyheter/sverige/sverigedemokraternas-kvinnofientliga-skandaler/",
+      "description": "Tunga SD-politiker har gång på gång genom åren avslöjats med kvinnoförnedrande och kvinnofientliga uttalanden och beteenden. Det handlar om allt från uttalanden om ”skit i den här lilla horan” under järnrörsskandalen till sexuella övergrepp och hån av våldtäktsoffer.",
+      "pubDate": "2026-12-10T05:28:26Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "SD"
+      ]
+    },
+    {
+      "title": "Väljarna: Centerpartiet sviker sina löften",
+      "link": "https://www.svt.se/nyheter/inrikes/valjarna-centerpartiet-sviker-sina-loften",
+      "description": "Centerpartiets högergir i regeringsfrågan tycks ha kommit med ett pris. Enligt en ny mätning från Indikator Opinion anser över hälften av de egna väljarna att partiet sviker sina löften. – Siffrorna är väldigt illavarslande för Centerpartiet. Att så många väljare uppfattar att partiet sviker sina löften riskerar att skada förtroendet för både partiet och dess ledning, säger opinionschef Per Oleskog Tryggvason.",
+      "pubDate": "2026-12-10T04:58:39Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C"
+      ]
+    },
+    {
+      "title": "Efter prissänkningen – färre åker fast för fuskåkning",
+      "link": "https://www.sverigesradio.se/artikel/9344147",
+      "description": "I nästan hälften av Sveriges regioner åker färre passagerare fast i biljettkontroller efter det sänkta biljettpriset, jämfört med samma period under de två senaste åren. Det visar statistik som Ekot har tagit del av. I Stockholm har fuskåkandet nästan halverats jämfört med åren innan. ”Det är jättespännande uppgifter. Det här är en av de effekter som vi inte riktigt hade tänkt skulle uppstå”, säger Mattias Andersson, expert på branschföreningen Svensk kollektivtrafik.",
+      "pubDate": "2026-12-10T02:21:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S"
+      ]
+    },
+    {
+      "title": "Regionpolitiker kräver akut elstöd till hushåll och företag",
+      "link": "https://www.sverigesradio.se/artikel/9359637",
+      "description": "Elva ledande regionpolitiker från södra Sverige går nu samman och kritiserar de skenande elpriserna i en debattartikel i Dagens nyheter . Bland annat kräver de snabbt elstöd och ett krafttag mot hur el och prissättning fördelas över landet idag. ”Det är orättvist, med fyra elprisområden där södra Sverige står med enorma kostnader, här behöver regeringen skyndsamt agera i de här frågorna”, säger Rachel De Basso, Socialdemokrat och en av debattörerna.",
+      "pubDate": "2026-12-09T21:27:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S"
+      ]
+    },
+    {
+      "title": "Skattesmällen: Så mycket skatt betalar du på elen",
+      "link": "https://www.sverigesradio.se/artikel/9359243",
+      "description": "De höga elpriserna i södra Sverige gör att villaägare också betalar ovanligt mycket i skatt på elen, visar Ekots genomgång. För en villaägare i sydligaste Sverige kan det bli 2600 kronor i elskatt och moms bara för november. I elområde 3 (där Stockholm och Göteborg ingår) hamnar kostnaden på 2200 kronor. ”Jag tror att många medborgare blir väldigt upprörda över det”, säger Helen Forslind, chefsekonom på Villaägarna till Ekot. Regeringens elstöd ger mindre tillbaka än hushållen betalar in till statskassan i skatt.",
+      "pubDate": "2026-12-09T20:03:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "MP"
+      ]
+    },
+    {
+      "title": "Daniel Swedin: Så kan Socialdemokraterna visa vägen igen",
+      "link": "https://www.dn.se/kultur/daniel-swedin-sa-kan-socialdemokraterna-visa-vagen-igen/",
+      "description": "Socialdemokraternas röstandel bland arbetare, partiets kärnväljare, har sjunkit i varje val sedan 2002. Varför rösta på ett parti som bara anpassar sig? Nu måste S börja påverka samhällsutvecklingen igen, skriver Daniel Swedin, politisk redaktör för Arbetet.",
+      "pubDate": "2026-12-09T19:11:02Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S"
+      ]
+    },
+    {
       "title": "Linda Hambäck om nya filmen: ”Barn behöver ’ånga av sig’ och komma ner i varv”",
       "link": "https://www.dn.se/kultur/linda-hamback-om-nya-filmen-barn-behover-anga-av-sig-och-komma-ner-i-varv/",
       "description": "Alla vill ha vänner, men kan man verkligen bli kompis med en råtta som bor på en soptipp? Den animerade långfilmen ”Dante & miljonerna” handlar om vänskapen mellan en snäll gnagare och en ensam bankman. DN träffar regissören Linda Hambäck som inspirerats av såväl en brittisk pusseldeckare som en känd svensk barnfilm.",
@@ -88,18 +172,6 @@
       "sourceType": "news",
       "topics": [
         "MP"
-      ]
-    },
-    {
-      "title": "Övergångsbudgeten klubbad – Alla i C röstade för",
-      "link": "https://www.sverigesradio.se/artikel/9359461",
-      "description": "Efter många turer röstade riksdagen idag igenom regeringens förslag till övergångsbudget. Det har varit oklart om alla centerpartister skulle rösta för, med tanke på splittringen inom partiet, men samtliga ledamöter som närvarade följde partilinjen. ”Eftersom det här är i praktiken är en slags vänta-och-se-budget, med extremt få och akuta ändringar, tyckte jag inte att det var några probelm att rösta grönt”, säger Martin Ådahl, som lämnat sitt uppdrag som ekonomisk-politisk talesperson i protest mot partiets linje i regeringsfrågan.",
-      "pubDate": "2026-12-09T15:58:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C"
       ]
     },
     {
@@ -115,19 +187,6 @@
       ]
     },
     {
-      "title": "Gissén: Väntat att budgeten klubbades igenom",
-      "link": "https://www.sverigesradio.se/artikel/9359401",
-      "description": "Regeringens budget har klubbats igenom efter en process präglad av splittring inom Centerpartiet kring beroendet av Sverigedemokraterna. Ekots politiska kommentator Helena Gissén säger att det var väntat att budgeten skulle röstas igenom, eftersom det inte hade spelat någon roll om de kritiska centerpartisterna hade röstat emot partilinjen.",
-      "pubDate": "2026-12-09T15:16:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "SD",
-        "C"
-      ]
-    },
-    {
       "title": "Regeringen får igenom budget med SD-stöd – alla C-ledamöter på plats röstade för",
       "link": "https://www.dn.se/sverige/regeringen-far-igenom-sin-budget-med-sd-stod-alla-c-ledamoter-rostade-for/",
       "description": "Regeringens budget för 2027 röstas igenom i riksdagen med Sverigedemokraternas stöd. De SD-kritiska C-ledamöterna valde också att stödja regeringen.",
@@ -137,44 +196,6 @@
       "sourceType": "news",
       "topics": [
         "SD"
-      ]
-    },
-    {
-      "title": "Åkessons drömsits kan bli obekväm",
-      "link": "https://www.expressen.se/kronikorer/viktor-barth-kron/akessons-dromsits-kan-bli-obekvam/",
-      "description": "Sverigedemokraternas tid som oppositionsparti-fast-ändå-inte har börjat. Den kan bli knepigare än de tänkt sig.",
-      "pubDate": "2026-12-09T12:52:21Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "SD"
-      ]
-    },
-    {
-      "title": "Budgetdebatt i riksdagen: ”En slags terapeutisk genomgång”",
-      "link": "https://www.sverigesradio.se/artikel/9359086",
-      "description": "Helgens förvirrade turer märktes av när budgeten för nästa år debatterades i riksdagen under onsdagen. Men debatten blev även slags terapeutisk genomgång av den långa regeringsbildningen, det enligt Helena Gissén, Ekots inrikespolitiska kommentator. ”Elisabeth Svantesson och Henrik Vinge skällde på de rödgröna och sa att de har lurat väljarna medan Mikael Damberg hävdade att Sverige har fått en regering som ingen röstat på, med en politik ingen förstår och ett regeringsunderlag ingen vill kännas vid”, säger Helena Gissén.",
-      "pubDate": "2026-12-09T12:12:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S",
-        "M",
-        "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "C-toppens vädjan: ”Stanna kvar! Ni behövs.”",
-      "link": "https://www.expressen.se/nyheter/politik/c-toppens-vadjan-stanna-kvar-ni-behovs/",
-      "description": "Centerpartiet är splittrat – och flera har valt att lämna partiet. Nu vädjar partitoppen Jonas Naddebo till C-medlemmarna i Stockholm i ett internt meddelande: ”Stanna kvar! Ni behövs”.",
-      "pubDate": "2026-12-09T11:43:14Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C"
       ]
     },
     {
@@ -237,33 +258,22 @@
         "C",
         "L"
       ]
-    },
-    {
-      "title": "Liberalernas tidigare partiledare Maria Leissner utesluts",
-      "link": "https://www.dn.se/sverige/liberalernas-tidigare-partiledare-maria-leissner-utesluts/",
-      "description": "Liberalerna utesluter den tidigare partiledaren Maria Leissner efter att hon agerat illojalt, rapporterar SVT Nyheter. Hon stöttade öppet C-politiker under valrörelsen efter att L öppnat upp för att sitta i regering med SD. – Jag ser det som ett symboliskt beslut att rensa ut alla de gamla folkpartisterna, säger hon till tv-kanalen.",
-      "pubDate": "2026-12-08T16:19:11Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "L"
-      ]
-    },
-    {
-      "title": "”För tidigt för C att ertappas med fingrarna i SD-burken”",
-      "link": "https://www.dn.se/podd/alskade-politik/for-tidigt-for-c-att-ertappas-med-fingrarna-i-sd-burken/",
-      "description": "Är budgetfajten sista striden om SD i Centerpartiet? Och varför svajar Elisabeth Thand Ringqvist? Programledare: Evelyn Jones. Med Annie Reuterskiöld och Tomas Ramberg. Producent: Sabina Marmullakaj. Ansvarig utgivare: Peter Wolodarski, Dagens Nyheter AB.",
-      "pubDate": "2026-12-08T15:52:13Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C"
-      ]
     }
   ],
   "blogs": [
+    {
+      "title": "Kan V och regeringen mötas om energin? Historien talar emot",
+      "link": "https://ledarsidorna.se/kan-v-och-regeringen-motas-om-energin-historien-talar-emot/",
+      "description": "Kan V och regeringen mötas om energin? Historien talar emot. Vänsterpartiet befinner sig i praktiken i en politisk extrem position och med socialdemokraternas erfarenheter från försöken att bilda regering med partiet ter sig varje påstående om vänsterpartiets deltagande i energiöverenskommelser som utopiska. I Aktuellt möttes under måndagen Vänsterpartiets partiledare Nooshi Dadgostar och energiminister Carl-Oskar Bohlin [&#8230;]",
+      "pubDate": "2026-12-10T03:40:42Z",
+      "source": "Ledarsidorna",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=ledarsidorna.se&sz=64",
+      "sourceType": "blog",
+      "topics": [
+        "S",
+        "V"
+      ]
+    },
     {
       "title": "“Risken att regeringen faller är ganska stor”",
       "link": "https://www.dagensarena.se/innehall/risken-att-regeringen-faller-ar-ganska-stor/",
@@ -337,16 +347,6 @@
       "topics": [
         "S"
       ]
-    },
-    {
-      "title": "Ingen mer trojansk häst – de rödgröna måste stå på egna ben",
-      "link": "https://www.dagensarena.se/opinion/ingen-mer-trojansk-hast-de-rodgrona-maste-sta-pa-egna-ben/",
-      "description": "Krävs en ärlig analys av vad högerpartierna gör bättre idag. Inlägget Ingen mer trojansk häst &#8211; de rödgröna måste stå på egna ben dök först upp på Dagens Arena .",
-      "pubDate": "2026-12-07T00:30:42Z",
-      "source": "Dagens Arena",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dagensarena.se&sz=64",
-      "sourceType": "blog",
-      "topics": []
     },
     {
       "title": "Alltid någon annans fel",
