@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T08:25:22.709558Z",
+  "updated_at": "2026-12-11T01:44:10.996437Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,28 +79,48 @@
   ],
   "news": [
     {
-      "title": "Väljarna: Centerpartiet sviker sina löften",
-      "link": "https://www.expressen.se/nyheter/politik/valjarna-centerpartiet-sviker-sina-loften/",
-      "description": "Centerpartiets omsvängning i regeringsfrågan har fått ett tydligt pris. Över hälften av partiets egna väljare anser nu att C sviker sina löften. – Siffrorna är väldigt illavarslande, säger Per Oleskog Tryggvason på Indikator Opinion till SVT .",
-      "pubDate": "2026-12-10T06:51:48Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "title": "Direktrapport om svensk politik efter valet 2026",
+      "link": "https://www.sverigesradio.se/artikel/9358686",
+      "description": "De senaste nyheterna&nbsp;om&nbsp;svensk politik. Följ Ekots bevakning om Ulf Kristerssons nya regering och oppositionen efter valet 2026.",
+      "pubDate": "2026-12-10T17:44:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
       "sourceType": "news",
       "topics": [
-        "C"
+        "M"
       ]
     },
     {
-      "title": "Sverigedemokraternas kvinnofientliga skandaler",
-      "link": "https://www.expressen.se/nyheter/sverige/sverigedemokraternas-kvinnofientliga-skandaler/",
-      "description": "Tunga SD-politiker har gång på gång genom åren avslöjats med kvinnoförnedrande och kvinnofientliga uttalanden och beteenden. Det handlar om allt från uttalanden om ”skit i den här lilla horan” under järnrörsskandalen till sexuella övergrepp och hån av våldtäktsoffer.",
-      "pubDate": "2026-12-10T05:28:26Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "title": "Är det här regeringen som inte kan misslyckas?",
+      "link": "https://www.dn.se/podd/alskade-politik/ar-det-har-regeringen-som-inte-kan-misslyckas/",
+      "description": "I valrörelsen fanns inte dagens regeringskvartett som alternativ. Betyder det att Ulf Kristerssons lag har fått ett frikort att överraska?",
+      "pubDate": "2026-12-10T15:44:21Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
       "sourceType": "news",
       "topics": [
-        "SD"
+        "M"
       ]
+    },
+    {
+      "title": "Inga svenska pengar till Unrwa – ”Centern bryter ett vallöfte”",
+      "link": "https://www.dn.se/sverige/inga-svenska-pengar-till-unrwa-centern-bryter-ett-vallofte/",
+      "description": "De rödgröna partiernas plan att Sverige ska återuppta stödet till FN-organet Unrwa åker på ett bakslag i utrikesutskottet. C bryter sin tidigare hållning och därmed finns ingen majoritet för förslaget. – Centern bryter ett vallöfte, säger Morgan Johansson (S), ordförande i utskottet.",
+      "pubDate": "2026-12-10T13:55:22Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": []
+    },
+    {
+      "title": "SD och rödgröna pressade C-ministern",
+      "link": "https://www.dn.se/sverige/sd-och-rodgrona-pressade-c-ministern/",
+      "description": "Förhandlingar pågår med Danmark om fortsatt skydd för sill och strömming i Östersjön. Det är miljöminister Emma Ytterells besked efter att de rödgröna och SD tillsammans satt press på regeringen.",
+      "pubDate": "2026-12-10T11:38:46Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": []
     },
     {
       "title": "Väljarna: Centerpartiet sviker sina löften",
@@ -112,42 +132,6 @@
       "sourceType": "news",
       "topics": [
         "C"
-      ]
-    },
-    {
-      "title": "Efter prissänkningen – färre åker fast för fuskåkning",
-      "link": "https://www.sverigesradio.se/artikel/9344147",
-      "description": "I nästan hälften av Sveriges regioner åker färre passagerare fast i biljettkontroller efter det sänkta biljettpriset, jämfört med samma period under de två senaste åren. Det visar statistik som Ekot har tagit del av. I Stockholm har fuskåkandet nästan halverats jämfört med åren innan. ”Det är jättespännande uppgifter. Det här är en av de effekter som vi inte riktigt hade tänkt skulle uppstå”, säger Mattias Andersson, expert på branschföreningen Svensk kollektivtrafik.",
-      "pubDate": "2026-12-10T02:21:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S"
-      ]
-    },
-    {
-      "title": "Regionpolitiker kräver akut elstöd till hushåll och företag",
-      "link": "https://www.sverigesradio.se/artikel/9359637",
-      "description": "Elva ledande regionpolitiker från södra Sverige går nu samman och kritiserar de skenande elpriserna i en debattartikel i Dagens nyheter . Bland annat kräver de snabbt elstöd och ett krafttag mot hur el och prissättning fördelas över landet idag. ”Det är orättvist, med fyra elprisområden där södra Sverige står med enorma kostnader, här behöver regeringen skyndsamt agera i de här frågorna”, säger Rachel De Basso, Socialdemokrat och en av debattörerna.",
-      "pubDate": "2026-12-09T21:27:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S"
-      ]
-    },
-    {
-      "title": "Skattesmällen: Så mycket skatt betalar du på elen",
-      "link": "https://www.sverigesradio.se/artikel/9359243",
-      "description": "De höga elpriserna i södra Sverige gör att villaägare också betalar ovanligt mycket i skatt på elen, visar Ekots genomgång. För en villaägare i sydligaste Sverige kan det bli 2600 kronor i elskatt och moms bara för november. I elområde 3 (där Stockholm och Göteborg ingår) hamnar kostnaden på 2200 kronor. ”Jag tror att många medborgare blir väldigt upprörda över det”, säger Helen Forslind, chefsekonom på Villaägarna till Ekot. Regeringens elstöd ger mindre tillbaka än hushållen betalar in till statskassan i skatt.",
-      "pubDate": "2026-12-09T20:03:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "MP"
       ]
     },
     {
@@ -211,18 +195,6 @@
       ]
     },
     {
-      "title": "MP:s kamp mot bilismen väcker ilska: ”Sveavägen är hemsk”",
-      "link": "https://www.dn.se/ekonomi/mps-kamp-mot-bilismen-vacker-ilska-sveavagen-ar-hemsk/",
-      "description": "Mer plats för cyklar och krympande ytor för bilar – så har det sett ut i Stockholm sedan Miljöpartiet tog över trafikpolitiken 2014. Nu vill man växla upp kampen mot bilismen men kritiken är hård. – En del av det politiska hantverket är att vara visionär och att våga, säger trafikborgarrådet Lars Strömgren (MP).",
-      "pubDate": "2026-12-09T04:50:29Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "MP"
-      ]
-    },
-    {
       "title": "Ministern om elpriserna: ”En mycket, mycket svår vinter”",
       "link": "https://www.svt.se/nyheter/inrikes/energiministern-om-elpriserna-en-mycket-mycket-svar-vinter",
       "description": "Elpriserna i södra Sverige är ”oanständiga” säger energiminister Carl-Oskar Bohlin (M) i Aktuellt. – Allting talar för att vi står inför en mycket, mycket svår vinter, säger Bohlin. Han får medhåll av V-ledaren Nooshi Dadgostar, som vill bli inbjuden till breda samtal om energipolitiken.",
@@ -235,28 +207,52 @@
       ]
     },
     {
-      "title": "DN Debatt. ”Maktspråk och oppositionens ovilja kan stjälpa samarbetet”",
-      "link": "https://www.dn.se/debatt/maktsprak-och-oppositionens-ovilja-kan-stjalpa-samarbetet/",
-      "description": "DN DEBATT. Sverige har nu en minoritetsregering, och då krävs det samarbete för att få igenom sin politik. Norge och Danmark visar att man kan regera i minoritet, men hur blir det här? Oppositionen tycks hellre vilja stjälpa än hjälpa, medan regeringspartierna brukar ett maktspråk som knappast rimmar med samarbete, skriver statsvetarprofessorerna Carl Dahlström och Johannes Lindvall.",
-      "pubDate": "2026-12-08T19:00:00Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "title": "Liberalerna utesluter tidigare partiledaren: ”Rensar ut”",
+      "link": "https://www.svt.se/nyheter/inrikes/liberalerna-utesluter-tidigare-partiledaren-rensar-ut",
+      "description": "På 1990-talet var Maria Leissner partiledare för Folkpartiet. Nu har hon kastats ut från partiet. – Jag ser det som ett symboliskt beslut att rensa ut alla de gamla folkpartisterna, säger hon.",
+      "pubDate": "2026-12-08T15:48:09Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
       "sourceType": "news",
       "topics": [
-        "MP"
+        "L"
       ]
     },
     {
-      "title": "Kulturdebatt. Per Molander: Centerpartiet och Liberalerna har reducerats till zombiepartier",
-      "link": "https://www.dn.se/kultur/per-molander-centerpartiet-och-liberalerna-har-reducerats-till-zombiepartier/",
-      "description": "De rödgröna kan inte hålla sams och borgerligheten paraderar högerut. Per Molander skriver en svensk vintersaga om marschen mot det politiska landskapets slukhål.",
-      "pubDate": "2026-12-08T17:04:28Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "title": "Ådahl (C) lämnar uppdrag: ”Kan inte samarbeta med SD”",
+      "link": "https://www.svt.se/nyheter/inrikes/adahl-c-lamnar-uppdrag-kan-inte-samarbeta-med-sd",
+      "description": "Martin Ådahl lämnar sin plats i finansutskottet och posten som ekonomisk-politisk talesperson för Centerpartiet. Till SVT Nyheter säger Ådahl att han behöver en ”friare roll” inom C. – Där jag kan säga min mening och driva på för att vi ska kunna vända det här beroendet av Sverigedemokraterna. Ådahl tillbakavisar även att C skulle ha enats om hur de kommer att rösta i onsdagens budgetomröstning.",
+      "pubDate": "2026-12-07T08:04:06Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
       "sourceType": "news",
       "topics": [
-        "C",
-        "L"
+        "SD",
+        "C"
+      ]
+    },
+    {
+      "title": "Finansministern om budgetturerna: ”Spelar det någon roll?”",
+      "link": "https://www.svt.se/nyheter/inrikes/finansministern-om-budgetturerna-spelar-det-nagonn-roll",
+      "description": "Efter turerna kring budgeten under helgen säger finansminister Elisabeth Svantesson (M) att regeringens budget kommer att gå igenom riksdagen. Samtidigt vill hon inte gå in på några detaljer när det gäller processen. – Spelar det någon roll? frågar hon i Agenda.",
+      "pubDate": "2026-12-06T23:03:29Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M"
+      ]
+    },
+    {
+      "title": "Tung S-förening vill att Andersson avgår",
+      "link": "https://www.svt.se/nyheter/inrikes/tung-s-forening-vill-att-andersson-avgar",
+      "description": "Reformisterna, den största socialdemokratiska föreningen i Sverige, vill att partiledaren Magdalena Andersson och hela partiledningen ska bytas ut. – Vi behöver genomgå en generationsväxling och det behöver vara nya personer som leder oss i valet framåt, säger Annie Ross, ordförande för Reformisterna, i Agenda.",
+      "pubDate": "2026-12-06T20:58:34Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S"
       ]
     }
   ],
@@ -299,19 +295,6 @@
       ]
     },
     {
-      "title": "Regeringsförklaringen är inte vatten värd",
-      "link": "https://www.dagensarena.se/opinion/regeringsforklaringen-ar-inte-vatten-vard/",
-      "description": "Regeringen kan inte få igenom ett dyft utan Sverigedemokraterna eller möjligen Socialdemokraterna. Inlägget Regeringsförklaringen är inte vatten värd dök först upp på Dagens Arena .",
-      "pubDate": "2026-12-07T13:13:42Z",
-      "source": "Dagens Arena",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dagensarena.se&sz=64",
-      "sourceType": "blog",
-      "topics": [
-        "S",
-        "SD"
-      ]
-    },
-    {
       "title": "Konsumentskydd som princip i svensk spelpolitik",
       "link": "https://ledarsidorna.se/konsumentskydd-som-princip-i-svensk-spelpolitik/",
       "description": "Få idéer återkommer så ofta i den svenska politiska debatten som tanken att staten har ett ansvar att skydda medborgaren från sig själv. Den dyker upp i diskussionerna om Systembolagets monopol, i reglerna kring tobak och i varje nytt förslag om hur nöjesindustrier ska hållas i schack. När Socialdemokraterna talar om folkhälsa och Centerpartiet om [&#8230;]",
@@ -321,18 +304,6 @@
       "sourceType": "blog",
       "topics": [
         "S",
-        "C"
-      ]
-    },
-    {
-      "title": "Ledde C-kampanjen inför valet – nu har hon lämnat",
-      "link": "https://www.dagensarena.se/innehall/ledde-c-kampanjen-infor-valet-nu-har-hon-lamnat/",
-      "description": "\"SD:s ideologi går i helt motsatt riktning mot Centerpartiets.\" Inlägget Ledde C-kampanjen inför valet – nu har hon lämnat dök först upp på Dagens Arena .",
-      "pubDate": "2026-12-07T09:29:49Z",
-      "source": "Dagens Arena",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dagensarena.se&sz=64",
-      "sourceType": "blog",
-      "topics": [
         "C"
       ]
     },
@@ -388,6 +359,57 @@
     }
   ],
   "podcasts": [
+    {
+      "title": "Måste liberaler vara emot SD? | Rak höger",
+      "link": "https://pod.space/kvartal/maste-liberaler-vara-emot-sd-rak-hoger",
+      "description": "Invandringen får definiera svensk liberalism, invänder PM Nilsson. Han pekar också på Dagens Nyheters motstånd mot Sverigedemokraterna. Synen på SD tycks avgöra vem tidningen räknar som liberal, menar han. Den som tycker annorlunda får i hans beskrivning beskedet: ”då är du inte liberal”. Samtidigt ser Nilsson ”starka liberala inslag i SD”, särskilt i de ekonomiska frågorna. Han lyfter fram fritt företagande, äganderätt och friheten att disponera sin lön. Ivar Arpi menar att SD närmar sig borgerligheten utan att vara ett borgerligt parti. Nilsson återger också Jimmie Åkessons invändning: SD är för likt Moderaterna.",
+      "pubDate": "2026-12-10T17:00:00Z",
+      "source": "Kvartal",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "M",
+        "SD"
+      ]
+    },
+    {
+      "title": "Är det här regeringen som inte kan misslyckas?",
+      "link": "https://pod.space/alskadepolitik/ar-det-har-regeringen-som-inte-kan-misslyckas",
+      "description": "I valrörelsen fanns inte dagens regeringskvartett som alternativ. Betyder det att Ulf Kristerssons lag har fått ett frikort att överraska?",
+      "pubDate": "2026-12-10T15:44:21Z",
+      "source": "Älskade politik",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "M"
+      ]
+    },
+    {
+      "title": "344. Då kan S och SD göra upp",
+      "link": "https://pod.space/politikrummet/344-da-kan-s-och-sd-gora-upp",
+      "description": "Sverigedemokraterna sträcker ut en hand till de rödgröna – hur säkert sitter Ulf Kristersson? I riksdagsstudion: Filippa Rogvall, Max V Karlsson och Viktor Barth-Kron. Producent: Anna Westman Swantesson. Ansvarig utgivare: Karin Olsson, Expressen AB",
+      "pubDate": "2026-12-10T13:04:39Z",
+      "source": "Politikrummet",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "M",
+        "SD"
+      ]
+    },
+    {
+      "title": "PM Nilsson kritiserar fackets SD-bojkott | Rak höger",
+      "link": "https://pod.space/kvartal/pm-nilsson-kritiserar-fackets-sd-bojkott-rak-hoger",
+      "description": "Fackföreningsrörelsens avståndstagande från Sverigedemokraterna är ”ett enormt misstag”, enligt PM Nilsson. Han kritiserar både oviljan att ha kvalificerade kontakter med partiet och uteslutningen av sverigedemokrater ur fackförbund. Timbro väljer i stället dialog och bjuder in SD:s företrädare. Nilsson menar att det är viktigt för näringslivet att SD hamnar på rätt sida i politiska frågor. Även Centerpartiets plats i den borgerliga gemenskapen diskuteras. Nilsson tror att samarbetet kan gå smärtfritt om partiet tar fasta på företagarintresset, men ser möjliga konflikter om fler kvotflyktingar och ökat bistånd. Ivar Arpi pekar på avståndet mellan partiets borgerliga företrädare och väljare som också står till vänster eller i mitten. Nilsson föreslår att Centerpartiet kan omdefiniera vad mitten betyder.",
+      "pubDate": "2026-12-10T09:00:00Z",
+      "source": "Kvartal",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "SD",
+        "C"
+      ]
+    },
     {
       "title": "Inläst: När Tidös framgångar blir ett problem",
       "link": "https://pod.space/kvartal/inlast-nar-tidos-framgangar-blir-ett-problem",
@@ -535,61 +557,6 @@
       "topics": [
         "M",
         "C"
-      ]
-    },
-    {
-      "title": "SD:s maktdrag får C att slita sitt hår",
-      "link": "https://pod.space/alskadepolitik/sds-maktdrag-far-c-att-slita-sitt-har",
-      "description": "Sverigedemokraterna har – sin vana trogen – rört om i grytan och nobbar M, KD och L:s budget. Vill Moderaterna samarbeta med Socialdemokraterna om budgeten i stället, eller är allt bara teater? Med: Annie Reuterskiöld och Tomas Ramberg Ansvarig utgivare: Peter Wolodarski, Dagens Nyheter AB.",
-      "pubDate": "2026-12-03T16:27:03Z",
-      "source": "Älskade politik",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "S",
-        "M",
-        "SD"
-      ]
-    },
-    {
-      "title": "Då kan Magdalena Andersson lämna | Veckopanelen",
-      "link": "https://pod.space/kvartal/da-kan-magdalena-andersson-lamna-veckopanelen",
-      "description": "Daniel Suhonen säger att han inte ser något tryck på Magdalena Andersson att avgå. Han vill se henne som statsminister och efterlyser nya personer och en ny attityd till samarbetspartierna. Paulina Neuding har svårt att se att Andersson skulle sitta kvar efter en förlust. Karin Källström tror att ett bättre alternativ behöver finnas innan något händer. Suhonen pekar på generationen kring Lawen Redar, men konstaterar att de ännu inte har varit statsråd. Källström ser det som ett problem att Socialdemokraterna inte har lyft fram sina politiska talanger. Suhonen kritiserar också partiets valstrategi och betonar behovet av ett gott samarbete med Vänsterpartiet.",
-      "pubDate": "2026-12-03T14:00:00Z",
-      "source": "Kvartal",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "S",
-        "V",
-        "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "341. Åkessons maktplan",
-      "link": "https://pod.space/politikrummet/341-akessons-maktplan",
-      "description": "Vilka M-toppar petas ur den nya regeringen? Och kommer Ulf Kristersson tvingas styra på en rödgrön budget? I studion: Filippa Rogvall, Anette Holmqvist, Max V Karlsson och Viktor Barth-Kron. Ansvarig utgivare: Klas Granström, Expressen AB",
-      "pubDate": "2026-12-03T13:12:29Z",
-      "source": "Politikrummet",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "M",
-        "SD"
-      ]
-    },
-    {
-      "title": "Rak höger: Därför ville Åkesson ha in Centern i regeringen",
-      "link": "https://pod.space/kvartal/rak-hoger-darfor-ville-akesson-ha-in-centern-i-regeringen",
-      "description": "När Jimmie Åkesson försvarade sänkta inkomstskatter tyckte PM Nilsson att han lät som en åttiotalsmoderat. I Rak höger berättar Timbrochefen vad Moderaterna upptäckte om SD under Tidöåren och hur nära Magdalena Andersson var att få ihop en regering. Om budgeten faller ser han bara en utväg för Ulf Kristersson.",
-      "pubDate": "2026-12-03T06:19:59Z",
-      "source": "Kvartal",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "S",
-        "M",
-        "SD"
       ]
     }
   ]
