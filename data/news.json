@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T01:44:10.996437Z",
+  "updated_at": "2026-12-11T17:15:41.895086Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,28 +79,88 @@
   ],
   "news": [
     {
-      "title": "Direktrapport om svensk politik efter valet 2026",
-      "link": "https://www.sverigesradio.se/artikel/9358686",
-      "description": "De senaste nyheterna&nbsp;om&nbsp;svensk politik. Följ Ekots bevakning om Ulf Kristerssons nya regering och oppositionen efter valet 2026.",
-      "pubDate": "2026-12-10T17:44:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "title": "M-pressekreterarens pik mot Carl-Oskar Bohlin",
+      "link": "https://www.expressen.se/nyheter/sverige/m-pressekreterarens-pik-mot-carl-oskar-bohlin/",
+      "description": "Carl-Oskar Bohlin är känd för sina långa inlägg på X. På torsdagen la han upp ett som var lite extra långt.&nbsp; Nu ger Ulf Kristerssons pressekreterare Tom Samuelsson en skämtsam pik till M-kollegan.",
+      "pubDate": "2026-12-11T15:01:16Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
       "sourceType": "news",
       "topics": [
         "M"
       ]
     },
     {
-      "title": "Är det här regeringen som inte kan misslyckas?",
-      "link": "https://www.dn.se/podd/alskade-politik/ar-det-har-regeringen-som-inte-kan-misslyckas/",
-      "description": "I valrörelsen fanns inte dagens regeringskvartett som alternativ. Betyder det att Ulf Kristerssons lag har fått ett frikort att överraska?",
-      "pubDate": "2026-12-10T15:44:21Z",
+      "title": "DN Debatt. ”Thand Ringqvist ville aldrig få till ett rödgrönt samarbete”",
+      "link": "https://www.dn.se/debatt/thand-ringqvist-ville-aldrig-fa-till-ett-rodgront-samarbete/",
+      "description": "DN DEBATT. Centerpartiets förhandlare visade ingen vilja att nå en kompromiss­lösning för att kunna bilda en rödgrön regering. Det bekräftar bilden av att C-ledningen redan före valet bestämt sig för att byta sida och att allt bara var ett spel för att uppnå det, skriver bland andra vice V-ledaren Ida Gabrielsson i Vänsterpartiets förhandlingsgrupp.",
+      "pubDate": "2026-12-11T14:14:21Z",
       "source": "Dagens Nyheter",
       "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
       "sourceType": "news",
       "topics": [
+        "V",
+        "C"
+      ]
+    },
+    {
+      "title": "Busch om Israels nya regering: ”En omstart”",
+      "link": "https://www.sverigesradio.se/artikel/9360900",
+      "description": "Sveriges utrikesminister Ebba Busch välkomnar den nya regeringen i Israel som leds att Gadi Eisenkot. Hon ser regeringsskiftet som en omstart för relationen mellan Israel och Sverige, men framför allt mellan Israel och den europeiska unionen. ”Där en del av Eisencots tidigare uttalanden såklart ger hopp om en möjlig annan väg. Både för humanitärt bistånd och hjälp på Gaza, inte minst inför den här vintern. Men också de markeringar som han har gjort tidigare runt bosättarvåldet på bland annat Västbanken”, säger hon.",
+      "pubDate": "2026-12-11T11:49:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "KD"
+      ]
+    },
+    {
+      "title": "Carl-Oskar Bohlin bjuder in Nooshi Dadgostar",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=fb09f2ec-26fd-4a3f-a7dc-44a878a8c372",
+      "description": "Bohlin skickar brev till V-ledaren",
+      "pubDate": "2026-12-11T11:21:46Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "V"
+      ]
+    },
+    {
+      "title": "Johanna Frändén: Det enda viktiga citatet under valhösten kom från SD",
+      "link": "https://www.dn.se/kultur/johanna-franden-det-enda-viktiga-citatet-under-valhosten-kom-fran-sd/",
+      "description": "Konsten att tiga vid rätt tillfälle, tala sanning eller i alla fall bluffa snyggt behärskas av ytterst få svenska politiker. Regeringsbildningen har varit en prövning för medborgare som vill bli upplysta – med ett undantag.",
+      "pubDate": "2026-12-11T10:14:06Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "Regeringsbildning"
+      ]
+    },
+    {
+      "title": "Andersson ställer krav på Kristersson: ”En vecka på sig”",
+      "link": "https://www.svt.se/nyheter/inrikes/andersson-staller-krav-pa-kristersson-en-vecka-pa-sig",
+      "description": "De skenande elpriserna har fått Socialdemokraternas partiledare Magdalena Andersson att sätta press på regeringen. Hon ställer nu flera krav på Ulf Kristerssons regering i ett inlägg på Instagram. ”Senast nästa fredag, före jul, ska regeringen ge besked om ett krispaket med åtgärderna”, står bland annat att läsa i inlägget.",
+      "pubDate": "2026-12-11T09:29:05Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S",
         "M"
       ]
+    },
+    {
+      "title": "Insändare. Väljarnas intresse måste gå före välfärdskoncernernas",
+      "link": "https://www.dn.se/insandare/valjarnas-intresse-maste-ga-fore-valfardskoncernernas/",
+      "description": "INSÄNDARE. Välorganiserade särintressen gör att friskolekoncerner kan fortsätta att dela ut miljonvinster. Sveriges skolpolitiker väljer att lyssna på lobbyisterna snarare än på sina väljare, skriver Iwan Langermo.",
+      "pubDate": "2026-12-11T03:59:00Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": []
     },
     {
       "title": "Inga svenska pengar till Unrwa – ”Centern bryter ett vallöfte”",
@@ -132,66 +192,6 @@
       "sourceType": "news",
       "topics": [
         "C"
-      ]
-    },
-    {
-      "title": "Daniel Swedin: Så kan Socialdemokraterna visa vägen igen",
-      "link": "https://www.dn.se/kultur/daniel-swedin-sa-kan-socialdemokraterna-visa-vagen-igen/",
-      "description": "Socialdemokraternas röstandel bland arbetare, partiets kärnväljare, har sjunkit i varje val sedan 2002. Varför rösta på ett parti som bara anpassar sig? Nu måste S börja påverka samhällsutvecklingen igen, skriver Daniel Swedin, politisk redaktör för Arbetet.",
-      "pubDate": "2026-12-09T19:11:02Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S"
-      ]
-    },
-    {
-      "title": "Linda Hambäck om nya filmen: ”Barn behöver ’ånga av sig’ och komma ner i varv”",
-      "link": "https://www.dn.se/kultur/linda-hamback-om-nya-filmen-barn-behover-anga-av-sig-och-komma-ner-i-varv/",
-      "description": "Alla vill ha vänner, men kan man verkligen bli kompis med en råtta som bor på en soptipp? Den animerade långfilmen ”Dante & miljonerna” handlar om vänskapen mellan en snäll gnagare och en ensam bankman. DN träffar regissören Linda Hambäck som inspirerats av såväl en brittisk pusseldeckare som en känd svensk barnfilm.",
-      "pubDate": "2026-12-09T18:45:21Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "MP"
-      ]
-    },
-    {
-      "title": "Kristina Lindquist: Har Sverige blivit mindre fritt? Ta en öl",
-      "link": "https://www.dn.se/kultur/kristina-lindquist-har-sverige-blivit-mindre-fritt-ta-en-ol/",
-      "description": "Civilsamhällesorganisationen Civicus har nedgraderat Sveriges status från ”öppet” till ”begränsat”. Här gäller det att vakta sin tunga, konstaterar Kristina Lindquist.",
-      "pubDate": "2026-12-09T15:42:48Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "MP"
-      ]
-    },
-    {
-      "title": "Regeringen får igenom budget med SD-stöd – alla C-ledamöter på plats röstade för",
-      "link": "https://www.dn.se/sverige/regeringen-far-igenom-sin-budget-med-sd-stod-alla-c-ledamoter-rostade-for/",
-      "description": "Regeringens budget för 2027 röstas igenom i riksdagen med Sverigedemokraternas stöd. De SD-kritiska C-ledamöterna valde också att stödja regeringen.",
-      "pubDate": "2026-12-09T15:03:24Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "SD"
-      ]
-    },
-    {
-      "title": "Tomas Ramberg: Det mesta talar trots allt för en stabil regering",
-      "link": "https://www.dn.se/sverige/tomas-ramberg-det-mesta-talar-trots-allt-for-en-stabil-regering/",
-      "description": "Ulf Kristerssons andra regering börjar sitt styre med en förvirrad budgetförhandling. Varningarna om en skakig färd verkade infrias redan från start. Men när röken lagt sig talar mycket för att den nya regeringen kan bli stabil och få brett stöd i riksdagen.",
-      "pubDate": "2026-12-09T09:43:34Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M"
       ]
     },
     {
@@ -271,18 +271,6 @@
       ]
     },
     {
-      "title": "“Risken att regeringen faller är ganska stor”",
-      "link": "https://www.dagensarena.se/innehall/risken-att-regeringen-faller-ar-ganska-stor/",
-      "description": "Vilka problem kommer Kristerssons regering att stöta på framöver? Inlägget “Risken att regeringen faller är ganska stor” dök först upp på Dagens Arena .",
-      "pubDate": "2026-12-09T16:30:33Z",
-      "source": "Dagens Arena",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dagensarena.se&sz=64",
-      "sourceType": "blog",
-      "topics": [
-        "M"
-      ]
-    },
-    {
       "title": "Elefanten på UD – UNRWA",
       "link": "https://ledarsidorna.se/elefanten-pa-ud-unrwa/",
       "description": "En av de glödande kolbitar som det nyligen tillträdda statsrådet Ebba Busch har att hantera är hur Sverige förhåller sig till FN-organet UNRWA. De egna väljarna samt staten Israel förväntar sig en fortsatt restriktiv linje samtidigt som pressen från oppositionen, personalen på UD och inte minst FN är hög på Sverige att fortsatt vara en [&#8230;]",
@@ -359,6 +347,16 @@
     }
   ],
   "podcasts": [
+    {
+      "title": "Fredagsintervjun: Då försvinner saker som är fundamentalt svenska",
+      "link": "https://pod.space/kvartal/fredagsintervjun-da-forsvinner-saker-som-ar-fundamentalt-svenska",
+      "description": "Integrations- och jämställdhetsminister Romina Pourmokhtari intervjuas av Jörgen Huitfeldt. Hon har hunnit bli 31 år och är redan inne på sin andra mandatperiod som minister. Som klimatminister fick hon ofta utstå hård kritik men är själv nöjd med sin insats. Frågan är om hon nu går ur askan i elden när hon får ansvar för integration och jämställdhet? Samtidigt är manöverutrymmet i en sådan position begränsat. Så hur ska hon bli mer än en \"pratminister\" och faktiskt göra konkret skillnad?",
+      "pubDate": "2026-12-11T11:50:00Z",
+      "source": "Kvartal",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
+      "sourceType": "podcast",
+      "topics": []
+    },
     {
       "title": "Måste liberaler vara emot SD? | Rak höger",
       "link": "https://pod.space/kvartal/maste-liberaler-vara-emot-sd-rak-hoger",
@@ -544,19 +542,6 @@
         "SD",
         "KD",
         "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "Skrällar och skelett i garderoben – så blir nya regeringen",
-      "link": "https://pod.space/alskadepolitik/skrallar-och-skelett-i-garderoben-sa-blir-nya-regeringen",
-      "description": "5 centerpartister från ett splittrat parti tar plats i Ulf Kristerssons regering. Vilka är de största skrällarna – och vilka har petats?",
-      "pubDate": "2026-12-04T15:02:57Z",
-      "source": "Älskade politik",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "M",
-        "C"
       ]
     }
   ]
