@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T17:15:41.895086Z",
+  "updated_at": "2026-12-12T08:53:12.857776Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,15 +79,27 @@
   ],
   "news": [
     {
-      "title": "M-pressekreterarens pik mot Carl-Oskar Bohlin",
-      "link": "https://www.expressen.se/nyheter/sverige/m-pressekreterarens-pik-mot-carl-oskar-bohlin/",
-      "description": "Carl-Oskar Bohlin är känd för sina långa inlägg på X. På torsdagen la han upp ett som var lite extra långt.&nbsp; Nu ger Ulf Kristerssons pressekreterare Tom Samuelsson en skämtsam pik till M-kollegan.",
-      "pubDate": "2026-12-11T15:01:16Z",
+      "title": "Jimmie Åkessons katt vinner pris",
+      "link": "https://www.expressen.se/nyheter/sverige/jimmie-akessons-katt-vinner-pris/",
+      "description": "Det blev en ordentlig seger för Jimmie Åkesson i år.&nbsp; Hans fyraåriga katt Takis har röstats fram till Årets lussekatt av Sydöstrans läsare.&nbsp;",
+      "pubDate": "2026-12-12T08:16:41Z",
       "source": "Expressen",
       "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
       "sourceType": "news",
       "topics": [
-        "M"
+        "SD"
+      ]
+    },
+    {
+      "title": "Martin Ådahl (C): Jag tänker inte lämna partiet frivilligt",
+      "link": "https://www.dn.se/sverige/martin-adahl-c-jag-tanker-inte-lamna-partiet-frivilligt/",
+      "description": "Han är en osannolik rebell – uppväxt på Östermalm och ekonomiskt höger. Men nu anför Martin Ådahl motståndet mot SD-samarbete i Centerpartiet och uppmanar medlemmar till kollektiv kamp. Plötsligt är den prydlige ekonomen hjälte hos sina gamla fiender i vänstern – medan högerprofiler hånar hans tårfyllda patos. Hur ska det sluta?",
+      "pubDate": "2026-12-12T05:05:24Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C"
       ]
     },
     {
@@ -101,30 +113,6 @@
       "topics": [
         "V",
         "C"
-      ]
-    },
-    {
-      "title": "Busch om Israels nya regering: ”En omstart”",
-      "link": "https://www.sverigesradio.se/artikel/9360900",
-      "description": "Sveriges utrikesminister Ebba Busch välkomnar den nya regeringen i Israel som leds att Gadi Eisenkot. Hon ser regeringsskiftet som en omstart för relationen mellan Israel och Sverige, men framför allt mellan Israel och den europeiska unionen. ”Där en del av Eisencots tidigare uttalanden såklart ger hopp om en möjlig annan väg. Både för humanitärt bistånd och hjälp på Gaza, inte minst inför den här vintern. Men också de markeringar som han har gjort tidigare runt bosättarvåldet på bland annat Västbanken”, säger hon.",
-      "pubDate": "2026-12-11T11:49:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "KD"
-      ]
-    },
-    {
-      "title": "Carl-Oskar Bohlin bjuder in Nooshi Dadgostar",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=fb09f2ec-26fd-4a3f-a7dc-44a878a8c372",
-      "description": "Bohlin skickar brev till V-ledaren",
-      "pubDate": "2026-12-11T11:21:46Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "V"
       ]
     },
     {
@@ -173,16 +161,6 @@
       "topics": []
     },
     {
-      "title": "SD och rödgröna pressade C-ministern",
-      "link": "https://www.dn.se/sverige/sd-och-rodgrona-pressade-c-ministern/",
-      "description": "Förhandlingar pågår med Danmark om fortsatt skydd för sill och strömming i Östersjön. Det är miljöminister Emma Ytterells besked efter att de rödgröna och SD tillsammans satt press på regeringen.",
-      "pubDate": "2026-12-10T11:38:46Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": []
-    },
-    {
       "title": "Väljarna: Centerpartiet sviker sina löften",
       "link": "https://www.svt.se/nyheter/inrikes/valjarna-centerpartiet-sviker-sina-loften",
       "description": "Centerpartiets högergir i regeringsfrågan tycks ha kommit med ett pris. Enligt en ny mätning från Indikator Opinion anser över hälften av de egna väljarna att partiet sviker sina löften. – Siffrorna är väldigt illavarslande för Centerpartiet. Att så många väljare uppfattar att partiet sviker sina löften riskerar att skada förtroendet för både partiet och dess ledning, säger opinionschef Per Oleskog Tryggvason.",
@@ -216,6 +194,18 @@
       "sourceType": "news",
       "topics": [
         "L"
+      ]
+    },
+    {
+      "title": "Privata chattar och avklätt – men är det Fröken Snusk?",
+      "link": "https://www.dn.se/podd/spotlight/privata-chattar-och-avklatt-men-ar-det-froken-snusk/",
+      "description": "Producenten Rasmus Gozzi har lanserat en ny Fröken Snusk, närmat sig politiken och uppträtt med Jimmie Åkesson inför valet. Samtidigt har han rekryterat kvinnor till en sajt där besökarna betalar för avklädda bilder och privata chattar. I en rad sexuellt anspelande inlägg på sociala medier lockas användare till att kliva in i en intim chatt med självaste Fröken Snusk – men flera kvinnor som haft konton på sajten uppger dock att chattarna är en bluff. Vem är det egentligen på andra sidan skärmen?",
+      "pubDate": "2026-12-08T04:50:00Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "SD"
       ]
     },
     {
@@ -254,9 +244,45 @@
       "topics": [
         "S"
       ]
+    },
+    {
+      "title": "Förvirringen: Oklart vilken budget som ligger på bordet",
+      "link": "https://www.svt.se/nyheter/inrikes/forvirringen-oklart-vilken-budget-som-ligger-pa-bordet",
+      "description": "Det råder förvirring kring budgetförhandlingen. Trots att finansminister Elisabeth Svantesson (M) hävdar att regeringen är överens så kvarstår frågetecknen. Vilken budget gäller – och vilka har förhandlat fram den?",
+      "pubDate": "2026-12-06T12:59:47Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M"
+      ]
     }
   ],
   "blogs": [
+    {
+      "title": "Ägenderätten – En självklar rätt att försvara för Socialdemokraterna",
+      "link": "https://ledarsidorna.se/agenderatten-en-sjalvklar-ratt-att-forsvara-for-socialdemokraterna/",
+      "description": "Om tillväxt och starkare äganderätt bara omfattar dem som redan har riskerar vi att få en samhällsutveckling där nästa generation ser ägande som något främmande snarare än något att sträva efter. Det är inte en högerfråga. Det är en fråga om jämlikhet i praktiken och om att fullfölja en linje som en gång var central [&#8230;]",
+      "pubDate": "2026-12-12T04:48:35Z",
+      "source": "Ledarsidorna",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=ledarsidorna.se&sz=64",
+      "sourceType": "blog",
+      "topics": [
+        "S"
+      ]
+    },
+    {
+      "title": "Var finns friheten i den “frihetliga högern”",
+      "link": "https://www.dagensarena.se/opinion/var-finns-friheten-den-frihetliga-hogern/",
+      "description": "Mohamssons omstöpning visar att vi lever i en post-liberal tid. Inlägget Var finns friheten i den &#8220;frihetliga högern&#8221; dök först upp på Dagens Arena .",
+      "pubDate": "2026-12-12T00:08:52Z",
+      "source": "Dagens Arena",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dagensarena.se&sz=64",
+      "sourceType": "blog",
+      "topics": [
+        "L"
+      ]
+    },
     {
       "title": "Kan V och regeringen mötas om energin? Historien talar emot",
       "link": "https://ledarsidorna.se/kan-v-och-regeringen-motas-om-energin-historien-talar-emot/",
@@ -308,20 +334,6 @@
       ]
     },
     {
-      "title": "Alltid någon annans fel",
-      "link": "https://ledarsidorna.se/alltid-nagon-annans-fel/",
-      "description": "I eftervalsdebatten 2026 och valanalysen blir ett partikulturellt drag tydligt hos främst Socialdemokraterna. Konsekvent, med få undantag, kopplas alla samhällsproblem till samma källa. Sverigedemokraternas blotta existens. Och är det inte Sverigedemokraternas fel så är det ingens fel. Efter riksdagsvalet 2026, där Socialdemokraterna gjorde sitt sämsta resultat sedan allmän rösträtt infördes och den efterföljande misslyckade regeringsbildningen, [&#8230;]",
-      "pubDate": "2026-12-04T04:24:37Z",
-      "source": "Ledarsidorna",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=ledarsidorna.se&sz=64",
-      "sourceType": "blog",
-      "topics": [
-        "S",
-        "SD",
-        "Regeringsbildning"
-      ]
-    },
-    {
       "title": "Tidö 2.0 är Vänsterpartiets fel",
       "link": "https://www.parabol.press/tido-2-0-ar-vansterpartiets-fel/",
       "description": "Hur kunde man sjabbla bort detta?",
@@ -347,6 +359,19 @@
     }
   ],
   "podcasts": [
+    {
+      "title": "Veckopanelen: Anderssons dagar borde vara räknade",
+      "link": "https://pod.space/kvartal/veckopanelen-anderssons-dagar-borde-vara-raknade",
+      "description": "Veckopanelen med Payam Moula, Lars Trägårdh och Dana Pourkomeylian under ledning av Magnus Thorén. En budget finns på plats, men var veckans alla turer bara lugnet före stormen för Kristerssons regering? Gör Sd skäl för beteckningen full opposition, och hur jobbiga är avgångskraven för Magdalena Andersson? Är franska avpolletteringen av aktivisten och akademikern Andreas Malm rimlig, eller ett oroande tecken i tiden? Och hur dyra kilowattimmar tål södra Sverige?&nbsp;",
+      "pubDate": "2026-12-12T04:50:00Z",
+      "source": "Kvartal",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "S",
+        "M"
+      ]
+    },
     {
       "title": "Fredagsintervjun: Då försvinner saker som är fundamentalt svenska",
       "link": "https://pod.space/kvartal/fredagsintervjun-da-forsvinner-saker-som-ar-fundamentalt-svenska",
@@ -526,22 +551,6 @@
         "S",
         "M",
         "SD"
-      ]
-    },
-    {
-      "title": "Veckopanelen: S gjorde en fundamentalt felaktig analys inför valrörelsen",
-      "link": "https://pod.space/kvartal/veckopanelen-s-gjorde-en-fundamentalt-felaktig-analys-infor-valrorelsen",
-      "description": "Veckopanelen med Pernilla Zethraeus, Widar Andersson och Thomas Gür under ledning av Staffan Dopping. En ny regering under Ulf Kristersson har tillträtt, som säger sig vara en samarbetsregering för tillväxt och välfärd. Centerledaren blir näringsminister och vice statsminister, och Ebba Busch blir utrikesminister. Men hur positionerar sig nu Sverigedemokraterna och Socialdemokraterna? Dessutom: Visst är väl den som åtalas för Rönningemordet en man och inte en \"hon\"? Och vilket blir avtrycket av investeraren och citatmaskinen Warren Buffett, som avled i veckan?",
-      "pubDate": "2026-12-05T04:40:00Z",
-      "source": "Kvartal",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "S",
-        "M",
-        "SD",
-        "KD",
-        "Regeringsbildning"
       ]
     }
   ]
