@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T00:41:36.219437Z",
+  "updated_at": "2026-12-13T13:57:34.285050Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,38 +79,38 @@
   ],
   "news": [
     {
-      "title": "V-toppen Ida Gabrielssons hån mot S: ”Ger V fler röster”",
-      "link": "https://www.expressen.se/nyheter/politik/v-toppen-ida-gabrielssons-han-mot-s-ger-v-fler-roster/",
-      "description": "De rödgröna fick inte ihop en regering.&nbsp; Många S-politiker skyller misslyckandet på V och hävdar att partiet ”spelade för högt” när man stod fast vid ministerkravet.&nbsp; Helt fel slutsats, enligt V-toppen Ida Gabrielsson:&nbsp; ”Att&nbsp;bli dissad av S ger V fler röster”, skriver hon på X.&nbsp;",
-      "pubDate": "2026-12-12T22:25:01Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": []
-    },
-    {
-      "title": "S-toppen Lena Hallengren om svåra hösten: ”Mental terror”",
-      "link": "https://www.expressen.se/nyheter/politik/s-toppen-lena-hallengren-om-svara-hosten-mental-terror/",
-      "description": "Det blev ingen rödgrön regering. &nbsp; S-toppen Lena Hallengren beskriver hösten som ”mental terror” i en intervju med Barometern. &nbsp; Hon ger också C-ledaren Elisabeth Thand Ringqvist en rejäl känga:&nbsp; – Varför är hon kvar som partiledare? Det är ju en gåta.",
-      "pubDate": "2026-12-12T21:22:13Z",
+      "title": "Mohamsson: Gör Sverige mer som Danmark",
+      "link": "https://www.expressen.se/nyheter/politik/mohamsson-gor-sverige-mer-som-danmark/",
+      "description": "Sverige borde bli ”mer som Danmark”, tycker Liberalernas partiledare Simona Mohamsson i sitt jultal.",
+      "pubDate": "2026-12-13T10:18:13Z",
       "source": "Expressen",
       "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
       "sourceType": "news",
       "topics": [
-        "C"
+        "L"
       ]
     },
     {
-      "title": "MP:s krav under elkrisen: Stäm Tyskland i EU-domstolen",
-      "link": "https://www.expressen.se/ekonomi/mps-krav-under-elkrisen-stam-tyskland-i-eu-domstolen/",
-      "description": "Skyhöga elpriser i söder.&nbsp; Det är delvis Tysklands fel, menar Miljöpartiet – som tycker att Sverige borde stämma landet i EU-domstolen.&nbsp; ”Då sänks elpriserna omedelbart och permanent i södra Sverige”, skriver språkrören Amanda Lind och Daniel Helldén.&nbsp;",
-      "pubDate": "2026-12-12T20:00:39Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "title": "Så ska katastrofer undvikas i Sveriges längsta vägtunnel",
+      "link": "https://www.dn.se/sverige/sa-ska-katastrofer-undvikas-i-sveriges-langsta-vagtunnel/",
+      "description": "Nu rullar trafiken genom Förbifart Stockholms först invigda, 1,8 kilometer långa tunnlar, Akallatunneln och Hästatunneln. Om olyckan är framme? Då kickar ett avancerat, förprogrammerat system i gång. – Mitt bästa tips – kör som vanligt. Om det händer något kommer du att få tydliga instruktioner, säger Peter Lindblad, teknisk chef på Trafikverket.",
+      "pubDate": "2026-12-13T10:13:28Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
       "sourceType": "news",
       "topics": [
         "MP"
       ]
+    },
+    {
+      "title": "Han vill ta efter Sveriges friskolesystem – stiger i franska mätningar",
+      "link": "https://www.dn.se/varlden/han-vill-ta-efter-sveriges-friskolesystem-stiger-i-franska-matningar/",
+      "description": "PARIS. Han vill göra drastiska nedskärningar, privatisera delar av Frankrikes statsapparat och införa ett nytt friskolesystem, som det i Sverige. David Lisnard stiger just nu som en raket i mätningarna inför presidentvalet nästa år. Håller han hela vägen – eller går luften ur när väljarna förstår vad han faktiskt vill göra?",
+      "pubDate": "2026-12-13T08:07:04Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": []
     },
     {
       "title": "Regeringsbildningen används i rysk propaganda",
@@ -159,18 +159,6 @@
       "topics": [
         "V",
         "C"
-      ]
-    },
-    {
-      "title": "Johanna Frändén: Det enda viktiga citatet under valhösten kom från SD",
-      "link": "https://www.dn.se/kultur/johanna-franden-det-enda-viktiga-citatet-under-valhosten-kom-fran-sd/",
-      "description": "Konsten att tiga vid rätt tillfälle, tala sanning eller i alla fall bluffa snyggt behärskas av ytterst få svenska politiker. Regeringsbildningen har varit en prövning för medborgare som vill bli upplysta – med ett undantag.",
-      "pubDate": "2026-12-11T10:14:06Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "Regeringsbildning"
       ]
     },
     {
@@ -256,9 +244,33 @@
         "SD",
         "C"
       ]
+    },
+    {
+      "title": "Finansministern om budgetturerna: ”Spelar det någon roll?”",
+      "link": "https://www.svt.se/nyheter/inrikes/finansministern-om-budgetturerna-spelar-det-nagonn-roll",
+      "description": "Efter turerna kring budgeten under helgen säger finansminister Elisabeth Svantesson (M) att regeringens budget kommer att gå igenom riksdagen. Samtidigt vill hon inte gå in på några detaljer när det gäller processen. – Spelar det någon roll? frågar hon i Agenda.",
+      "pubDate": "2026-12-06T23:03:29Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M"
+      ]
     }
   ],
   "blogs": [
+    {
+      "title": "Riksrevisionen pulvriserar S historierevisionism",
+      "link": "https://ledarsidorna.se/riksrevisionen-pulvriserar-s-historierevisionism/",
+      "description": "Socialdemokraternas partiledare Magdalena Andersson har på tio år gått från att vilja avveckla kärnkraften till att kalla den nödvändig. Omsvängningen har skett under galgen. Men de bärande delarna av hennes försvar, att nedläggningarna under hennes tid som finansminister var marknadens beslut och inte politikens, håller inte. Det visade Riksrevisionen i sin granskning av svensk energipolitik. [&#8230;]",
+      "pubDate": "2026-12-13T04:18:24Z",
+      "source": "Ledarsidorna",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=ledarsidorna.se&sz=64",
+      "sourceType": "blog",
+      "topics": [
+        "S"
+      ]
+    },
     {
       "title": "Vi fick en högerregering men det är inte Vänsterpartiets fel",
       "link": "https://blog.zaramis.se/2026/12/12/vi-fick-en-hogerregering-men-det-ar-inte-vansterpartiets-fel/",
