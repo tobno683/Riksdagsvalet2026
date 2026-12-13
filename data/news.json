@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T08:53:12.857776Z",
+  "updated_at": "2026-12-13T00:41:36.219437Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,15 +79,61 @@
   ],
   "news": [
     {
-      "title": "Jimmie Åkessons katt vinner pris",
-      "link": "https://www.expressen.se/nyheter/sverige/jimmie-akessons-katt-vinner-pris/",
-      "description": "Det blev en ordentlig seger för Jimmie Åkesson i år.&nbsp; Hans fyraåriga katt Takis har röstats fram till Årets lussekatt av Sydöstrans läsare.&nbsp;",
-      "pubDate": "2026-12-12T08:16:41Z",
+      "title": "V-toppen Ida Gabrielssons hån mot S: ”Ger V fler röster”",
+      "link": "https://www.expressen.se/nyheter/politik/v-toppen-ida-gabrielssons-han-mot-s-ger-v-fler-roster/",
+      "description": "De rödgröna fick inte ihop en regering.&nbsp; Många S-politiker skyller misslyckandet på V och hävdar att partiet ”spelade för högt” när man stod fast vid ministerkravet.&nbsp; Helt fel slutsats, enligt V-toppen Ida Gabrielsson:&nbsp; ”Att&nbsp;bli dissad av S ger V fler röster”, skriver hon på X.&nbsp;",
+      "pubDate": "2026-12-12T22:25:01Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": []
+    },
+    {
+      "title": "S-toppen Lena Hallengren om svåra hösten: ”Mental terror”",
+      "link": "https://www.expressen.se/nyheter/politik/s-toppen-lena-hallengren-om-svara-hosten-mental-terror/",
+      "description": "Det blev ingen rödgrön regering. &nbsp; S-toppen Lena Hallengren beskriver hösten som ”mental terror” i en intervju med Barometern. &nbsp; Hon ger också C-ledaren Elisabeth Thand Ringqvist en rejäl känga:&nbsp; – Varför är hon kvar som partiledare? Det är ju en gåta.",
+      "pubDate": "2026-12-12T21:22:13Z",
       "source": "Expressen",
       "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
       "sourceType": "news",
       "topics": [
-        "SD"
+        "C"
+      ]
+    },
+    {
+      "title": "MP:s krav under elkrisen: Stäm Tyskland i EU-domstolen",
+      "link": "https://www.expressen.se/ekonomi/mps-krav-under-elkrisen-stam-tyskland-i-eu-domstolen/",
+      "description": "Skyhöga elpriser i söder.&nbsp; Det är delvis Tysklands fel, menar Miljöpartiet – som tycker att Sverige borde stämma landet i EU-domstolen.&nbsp; ”Då sänks elpriserna omedelbart och permanent i södra Sverige”, skriver språkrören Amanda Lind och Daniel Helldén.&nbsp;",
+      "pubDate": "2026-12-12T20:00:39Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "MP"
+      ]
+    },
+    {
+      "title": "Regeringsbildningen används i rysk propaganda",
+      "link": "https://www.dn.se/sverige/regeringsbildningen-anvands-i-rysk-propaganda/",
+      "description": "Den svenska utdragna regeringsbildningen har plockats upp i rysk propaganda riktad till den egna befolkningen. Där framställs Sverige som ett avskräckande exempel och ett bevis på att demokratin är ett skådespel. – Egentligen bryr de sig inte om Sverige, säger Per Enerud på Myndigheten för psykologiskt försvar.",
+      "pubDate": "2026-12-12T19:22:38Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "Regeringsbildning"
+      ]
+    },
+    {
+      "title": "S-kris i EU – bara två ledare kvar: ”Väldigt allvarlig situation”",
+      "link": "https://www.sverigesradio.se/artikel/9360432",
+      "description": "Efter misslyckat försök att bilda regering i Sverige och efter valförlusten i Spanien finns det nästan inga socialdemokratiska ledare kvar inom EU. Och bland de som är kvar finns Danmarks Mette Frederiksen som kritiseras för högerextrem retorik. &nbsp; ”Det är klart att det är en väldigt allvarlig situation för socialdemokratin i Europa”, säger Heléne Fritzon, gruppledare för de svenska Socialdemokraterna i Europaparlamentet, i en intervju med Ekot.",
+      "pubDate": "2026-12-12T15:39:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S"
       ]
     },
     {
@@ -145,16 +191,6 @@
       "link": "https://www.dn.se/insandare/valjarnas-intresse-maste-ga-fore-valfardskoncernernas/",
       "description": "INSÄNDARE. Välorganiserade särintressen gör att friskolekoncerner kan fortsätta att dela ut miljonvinster. Sveriges skolpolitiker väljer att lyssna på lobbyisterna snarare än på sina väljare, skriver Iwan Langermo.",
       "pubDate": "2026-12-11T03:59:00Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": []
-    },
-    {
-      "title": "Inga svenska pengar till Unrwa – ”Centern bryter ett vallöfte”",
-      "link": "https://www.dn.se/sverige/inga-svenska-pengar-till-unrwa-centern-bryter-ett-vallofte/",
-      "description": "De rödgröna partiernas plan att Sverige ska återuppta stödet till FN-organet Unrwa åker på ett bakslag i utrikesutskottet. C bryter sin tidigare hållning och därmed finns ingen majoritet för förslaget. – Centern bryter ett vallöfte, säger Morgan Johansson (S), ordförande i utskottet.",
-      "pubDate": "2026-12-10T13:55:22Z",
       "source": "Dagens Nyheter",
       "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
       "sourceType": "news",
@@ -220,45 +256,22 @@
         "SD",
         "C"
       ]
-    },
-    {
-      "title": "Finansministern om budgetturerna: ”Spelar det någon roll?”",
-      "link": "https://www.svt.se/nyheter/inrikes/finansministern-om-budgetturerna-spelar-det-nagonn-roll",
-      "description": "Efter turerna kring budgeten under helgen säger finansminister Elisabeth Svantesson (M) att regeringens budget kommer att gå igenom riksdagen. Samtidigt vill hon inte gå in på några detaljer när det gäller processen. – Spelar det någon roll? frågar hon i Agenda.",
-      "pubDate": "2026-12-06T23:03:29Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M"
-      ]
-    },
-    {
-      "title": "Tung S-förening vill att Andersson avgår",
-      "link": "https://www.svt.se/nyheter/inrikes/tung-s-forening-vill-att-andersson-avgar",
-      "description": "Reformisterna, den största socialdemokratiska föreningen i Sverige, vill att partiledaren Magdalena Andersson och hela partiledningen ska bytas ut. – Vi behöver genomgå en generationsväxling och det behöver vara nya personer som leder oss i valet framåt, säger Annie Ross, ordförande för Reformisterna, i Agenda.",
-      "pubDate": "2026-12-06T20:58:34Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S"
-      ]
-    },
-    {
-      "title": "Förvirringen: Oklart vilken budget som ligger på bordet",
-      "link": "https://www.svt.se/nyheter/inrikes/forvirringen-oklart-vilken-budget-som-ligger-pa-bordet",
-      "description": "Det råder förvirring kring budgetförhandlingen. Trots att finansminister Elisabeth Svantesson (M) hävdar att regeringen är överens så kvarstår frågetecknen. Vilken budget gäller – och vilka har förhandlat fram den?",
-      "pubDate": "2026-12-06T12:59:47Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M"
-      ]
     }
   ],
   "blogs": [
+    {
+      "title": "Vi fick en högerregering men det är inte Vänsterpartiets fel",
+      "link": "https://blog.zaramis.se/2026/12/12/vi-fick-en-hogerregering-men-det-ar-inte-vansterpartiets-fel/",
+      "description": "Vi fick en högerregering men det är inte Vänsterpartiets fel. En del vänstermänniskor kritiserar Vänsterpartiet för att inställningen i regeringsförhandlingarna. Kravet på att få ingå i regeringen var nåt som V:s ledning inte backade ifrån och till slut valde Centerpartiet att istället ge stöd till en högerregering. Läs mer … Inlägget Vi fick en högerregering men det är inte Vänsterpartiets fel dök först upp på Svenssons Nyheter .",
+      "pubDate": "2026-12-12T10:42:57Z",
+      "source": "Svensson",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=blog.zaramis.se&sz=64",
+      "sourceType": "blog",
+      "topics": [
+        "V",
+        "C"
+      ]
+    },
     {
       "title": "Ägenderätten – En självklar rätt att försvara för Socialdemokraterna",
       "link": "https://ledarsidorna.se/agenderatten-en-sjalvklar-ratt-att-forsvara-for-socialdemokraterna/",
