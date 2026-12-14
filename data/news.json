@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T13:57:34.285050Z",
+  "updated_at": "2026-12-14T04:45:30.384545Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,16 +79,26 @@
   ],
   "news": [
     {
-      "title": "Mohamsson: Gör Sverige mer som Danmark",
-      "link": "https://www.expressen.se/nyheter/politik/mohamsson-gor-sverige-mer-som-danmark/",
-      "description": "Sverige borde bli ”mer som Danmark”, tycker Liberalernas partiledare Simona Mohamsson i sitt jultal.",
-      "pubDate": "2026-12-13T10:18:13Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "title": "Ledare: Regeringens nya rapport pressar Ulf Kristersson",
+      "link": "https://www.dn.se/ledare/regeringens-nya-rapport-pressar-ulf-kristersson/",
+      "description": "Ulf Kristerssons förra regering verkar ha velat motverka antimuslimsk rasism. Trots det drevs utvecklingen åt andra hållet.",
+      "pubDate": "2026-12-14T04:31:31Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
       "sourceType": "news",
       "topics": [
-        "L"
+        "M"
       ]
+    },
+    {
+      "title": "DN Debatt. ”Täpp till kryphålen i lagen som leder till marknadshyror”",
+      "link": "https://www.dn.se/debatt/tapp-till-kryphalen-i-lagen-som-leder-till-marknadshyror/",
+      "description": "DN DEBATT. Fastighetsägare fick grönt ljus av Tidöpartierna att med så kallad blockuthyrning ta ut rena marknadshyror. Nu riskerar fler vanliga hyresrätter att förvandlas till dyra och otrygga företagsbostäder. Den nya regeringen måste agera och täppa till kryphålen i lagen, skriver Hyresgästföreningens Ola Palmgren och Sebastian Ländin på juristbyrån Urban Rights.",
+      "pubDate": "2026-12-13T19:00:00Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": []
     },
     {
       "title": "Så ska katastrofer undvikas i Sveriges längsta vägtunnel",
@@ -125,18 +135,6 @@
       ]
     },
     {
-      "title": "S-kris i EU – bara två ledare kvar: ”Väldigt allvarlig situation”",
-      "link": "https://www.sverigesradio.se/artikel/9360432",
-      "description": "Efter misslyckat försök att bilda regering i Sverige och efter valförlusten i Spanien finns det nästan inga socialdemokratiska ledare kvar inom EU. Och bland de som är kvar finns Danmarks Mette Frederiksen som kritiseras för högerextrem retorik. &nbsp; ”Det är klart att det är en väldigt allvarlig situation för socialdemokratin i Europa”, säger Heléne Fritzon, gruppledare för de svenska Socialdemokraterna i Europaparlamentet, i en intervju med Ekot.",
-      "pubDate": "2026-12-12T15:39:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S"
-      ]
-    },
-    {
       "title": "Martin Ådahl (C): Jag tänker inte lämna partiet frivilligt",
       "link": "https://www.dn.se/sverige/martin-adahl-c-jag-tanker-inte-lamna-partiet-frivilligt/",
       "description": "Han är en osannolik rebell – uppväxt på Östermalm och ekonomiskt höger. Men nu anför Martin Ådahl motståndet mot SD-samarbete i Centerpartiet och uppmanar medlemmar till kollektiv kamp. Plötsligt är den prydlige ekonomen hjälte hos sina gamla fiender i vänstern – medan högerprofiler hånar hans tårfyllda patos. Hur ska det sluta?",
@@ -145,19 +143,6 @@
       "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
       "sourceType": "news",
       "topics": [
-        "C"
-      ]
-    },
-    {
-      "title": "DN Debatt. ”Thand Ringqvist ville aldrig få till ett rödgrönt samarbete”",
-      "link": "https://www.dn.se/debatt/thand-ringqvist-ville-aldrig-fa-till-ett-rodgront-samarbete/",
-      "description": "DN DEBATT. Centerpartiets förhandlare visade ingen vilja att nå en kompromiss­lösning för att kunna bilda en rödgrön regering. Det bekräftar bilden av att C-ledningen redan före valet bestämt sig för att byta sida och att allt bara var ett spel för att uppnå det, skriver bland andra vice V-ledaren Ida Gabrielsson i Vänsterpartiets förhandlingsgrupp.",
-      "pubDate": "2026-12-11T14:14:21Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "V",
         "C"
       ]
     },
@@ -173,16 +158,6 @@
         "S",
         "M"
       ]
-    },
-    {
-      "title": "Insändare. Väljarnas intresse måste gå före välfärdskoncernernas",
-      "link": "https://www.dn.se/insandare/valjarnas-intresse-maste-ga-fore-valfardskoncernernas/",
-      "description": "INSÄNDARE. Välorganiserade särintressen gör att friskolekoncerner kan fortsätta att dela ut miljonvinster. Sveriges skolpolitiker väljer att lyssna på lobbyisterna snarare än på sina väljare, skriver Iwan Langermo.",
-      "pubDate": "2026-12-11T03:59:00Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": []
     },
     {
       "title": "Väljarna: Centerpartiet sviker sina löften",
@@ -221,18 +196,6 @@
       ]
     },
     {
-      "title": "Privata chattar och avklätt – men är det Fröken Snusk?",
-      "link": "https://www.dn.se/podd/spotlight/privata-chattar-och-avklatt-men-ar-det-froken-snusk/",
-      "description": "Producenten Rasmus Gozzi har lanserat en ny Fröken Snusk, närmat sig politiken och uppträtt med Jimmie Åkesson inför valet. Samtidigt har han rekryterat kvinnor till en sajt där besökarna betalar för avklädda bilder och privata chattar. I en rad sexuellt anspelande inlägg på sociala medier lockas användare till att kliva in i en intim chatt med självaste Fröken Snusk – men flera kvinnor som haft konton på sajten uppger dock att chattarna är en bluff. Vem är det egentligen på andra sidan skärmen?",
-      "pubDate": "2026-12-08T04:50:00Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "SD"
-      ]
-    },
-    {
       "title": "Ådahl (C) lämnar uppdrag: ”Kan inte samarbeta med SD”",
       "link": "https://www.svt.se/nyheter/inrikes/adahl-c-lamnar-uppdrag-kan-inte-samarbeta-med-sd",
       "description": "Martin Ådahl lämnar sin plats i finansutskottet och posten som ekonomisk-politisk talesperson för Centerpartiet. Till SVT Nyheter säger Ådahl att han behöver en ”friare roll” inom C. – Där jag kan säga min mening och driva på för att vi ska kunna vända det här beroendet av Sverigedemokraterna. Ådahl tillbakavisar även att C skulle ha enats om hur de kommer att rösta i onsdagens budgetomröstning.",
@@ -256,9 +219,58 @@
       "topics": [
         "M"
       ]
+    },
+    {
+      "title": "Tung S-förening vill att Andersson avgår",
+      "link": "https://www.svt.se/nyheter/inrikes/tung-s-forening-vill-att-andersson-avgar",
+      "description": "Reformisterna, den största socialdemokratiska föreningen i Sverige, vill att partiledaren Magdalena Andersson och hela partiledningen ska bytas ut. – Vi behöver genomgå en generationsväxling och det behöver vara nya personer som leder oss i valet framåt, säger Annie Ross, ordförande för Reformisterna, i Agenda.",
+      "pubDate": "2026-12-06T20:58:34Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S"
+      ]
+    },
+    {
+      "title": "Förvirringen: Oklart vilken budget som ligger på bordet",
+      "link": "https://www.svt.se/nyheter/inrikes/forvirringen-oklart-vilken-budget-som-ligger-pa-bordet",
+      "description": "Det råder förvirring kring budgetförhandlingen. Trots att finansminister Elisabeth Svantesson (M) hävdar att regeringen är överens så kvarstår frågetecknen. Vilken budget gäller – och vilka har förhandlat fram den?",
+      "pubDate": "2026-12-06T12:59:47Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M"
+      ]
+    },
+    {
+      "title": "Statsvetaren om S: ”Frustration kan välla fram”",
+      "link": "https://www.svt.se/nyheter/inrikes/statsvetaren-om-s-frustration-kan-valla-fram",
+      "description": "Socialdemokraterna såg sig som segrare och firade med tårta. Men på fredagen presenterade Ulf Kristersson sin regering. – Det kan finnas en frustration och intern kritik över var partiet har tagit vägen, säger statsvetaren Jonas Hinnfors.",
+      "pubDate": "2026-12-05T15:01:51Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S",
+        "M"
+      ]
     }
   ],
   "blogs": [
+    {
+      "title": "Jag glömmer aldrig Thand Ringqvists svar om arbetarklassen",
+      "link": "https://www.dagensarena.se/opinion/jag-glommer-aldrig-thand-ringqvists-svar-om-arbetarklassen/",
+      "description": "Att backa från saker man sagt tidigare tycks vara en centerpartistisk paradgren. Inlägget Jag glömmer aldrig Thand Ringqvists svar om arbetarklassen dök först upp på Dagens Arena .",
+      "pubDate": "2026-12-14T00:55:50Z",
+      "source": "Dagens Arena",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dagensarena.se&sz=64",
+      "sourceType": "blog",
+      "topics": [
+        "C"
+      ]
+    },
     {
       "title": "Riksrevisionen pulvriserar S historierevisionism",
       "link": "https://ledarsidorna.se/riksrevisionen-pulvriserar-s-historierevisionism/",
@@ -384,6 +396,20 @@
     }
   ],
   "podcasts": [
+    {
+      "title": "PM Nilsson: ”Det blir ett helt annat land” | Rak höger",
+      "link": "https://pod.space/kvartal/pm-nilsson-det-blir-ett-helt-annat-land-rak-hoger",
+      "description": "Sverigedemokraternas mål att bli störst ställs mot möjligheten till varaktigt inflytande. PM Nilsson ser ”två visioner som konkurrerar mot varandra” inom SD. Den ena är kampanjartad och vill göra partiet störst. Han nämner ungdomsförbundet och Tobias Andersson som exempel på hur den kan låta. Den andra söker en beständig konservativ roll, liknande CSU:s i tysk regeringsbildning. Nilsson ser en möjlig väg från protestparti till något mer långsiktigt. Han kritiserar stora politiska förändringar utan respekt för varför samhällets institutioner ser ut som de gör. Migrationspolitiken är ett exempel. Ivar Arpi invänder mot formuleringen att svenskarna driver förändringen och pekar i stället på svenska politiker.",
+      "pubDate": "2026-12-13T19:30:00Z",
+      "source": "Kvartal",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "S",
+        "SD",
+        "Regeringsbildning"
+      ]
+    },
     {
       "title": "Veckopanelen: Anderssons dagar borde vara räknade",
       "link": "https://pod.space/kvartal/veckopanelen-anderssons-dagar-borde-vara-raknade",
@@ -562,20 +588,6 @@
       "topics": [
         "S",
         "C"
-      ]
-    },
-    {
-      "title": "Gür dömer ut SD:s återvandringspolitik | Veckopanelen",
-      "link": "https://pod.space/kvartal/gur-domer-ut-sds-atervandringspolitik-veckopanelen",
-      "description": "Återvandringspolitiken saknas i Ulf Kristerssons regeringsförklaring. Thomas Gür säger att Sverigedemokraterna tvingade på de övriga Tidöpartierna politiken. Han kallar den ”sverigedemokratiska fantasier” och pekar på hur få som utnyttjar eller kvalificerar sig för de höjda återvandringsbidragen. Pernilla Zethraeus tror ändå att mycket av regeringens politik avgörs i samtal med SD. Jimmie Åkessons invändningar mot havsbaserad vindkraft handlar enligt Zethraeus om att skaffa ett förhandlingsläge. Hon tror att SD vill pressa fram eftergifter i andra frågor. Widar Andersson framhåller att Kristersson är tydlig med att kärnkraften ska byggas ut. Gür betonar att orden i regeringsförklaringen är noga vägda och att löftena kommer att följas upp.",
-      "pubDate": "2026-12-07T14:00:00Z",
-      "source": "Kvartal",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "S",
-        "M",
-        "SD"
       ]
     }
   ]
