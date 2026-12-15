@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T21:46:59.994764Z",
+  "updated_at": "2026-12-15T15:50:05.919418Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,34 +79,23 @@
   ],
   "news": [
     {
-      "title": "Gabrielssons ilska mot S: ”Blir generad”",
-      "link": "https://www.expressen.se/nyheter/politik/gabrielssons-ilska-mot-s-blir-generad/",
-      "description": "S-profilen Nalin Baksi anklagar V-ledaren Nooshi Dadgostar för att ha prioriterat sin karriär framför politiska prioriteringar.&nbsp; Det får Ida Gabrielsson (V) att se rött. ”Jag blir faktiskt generad”, skriver hon på X.&nbsp;",
-      "pubDate": "2026-12-14T21:11:16Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "title": "Ökat skydd för våldsutsatta kvinnor hotas när S och SD inte möts",
+      "link": "https://www.sverigesradio.se/artikel/9365336",
+      "description": "Socialdemokraterna och Sverigedemokraterna vill skärpa lagen till stöd för våldsutsatta kvinnor, men förslaget ser ändå inte ut att få majoritet i riksdagen. Det är svårt att få till ett samtal mellan partierna ”Vi förhandlar inte med SD”, säger Teresa Carvalho (S), partiets rättspolitiska talesperson. ”Om S inte kan tala med oss blir det svårt att göra bra saker för Sverige”, säger Alexander Christiansson (SD), rättspolitisk talesperson.",
+      "pubDate": "2026-12-15T15:42:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
       "sourceType": "news",
       "topics": [
-        "V"
+        "S",
+        "SD"
       ]
     },
     {
-      "title": "Det här är SD:s egentliga plan",
-      "link": "https://www.expressen.se/kronikorer/viktor-barth-kron/det-har-ar-sds-egentliga-plan/",
-      "description": "SD försöker fresta Socialdemokraterna till att riva brandväggen mot samarbete. Sakpolitiska skäl talar för – men argumenten mot är existentiella.",
-      "pubDate": "2026-12-14T20:47:23Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S"
-      ]
-    },
-    {
-      "title": "Dadgostar möter energiministern – kräver elprisändring",
-      "link": "https://www.sverigesradio.se/artikel/9364572",
-      "description": "Vänsterpartiets ledare Nooshi Dadgostar ska träffa energiminister Carl-Oskar Bohlin (M) på hans inbjudan för att diskutera höga elpriser. Dadgostar vill ha ett spotpristak på 75 öre per kilowattimme och förespråkar så kallade Sverigepriser, frikopplade från den europeiska marknaden. Det har Svenska kraftnät tidigare bedömt som ogenomförbart. Förslaget om Sverigepriser har också avfärdats av en rad experter men Vänsterpartiet fortsätter att driva frågan.",
-      "pubDate": "2026-12-14T20:06:00Z",
+      "title": "Bohlin om mötet med Dadgostar: ”Bollen ligger hos V”",
+      "link": "https://www.sverigesradio.se/artikel/9365251",
+      "description": "Idag möttes energiminister Carl Oskar Bohlin (M) och V-ledaren Nooshi Dadgostar för att diskutera Vänsterpartiets recept för att få ner elpriserna. Bohlin säger att V:s förslag är värt att fortsätta undersökas. Nooshi Dadgostar och Vänsterpartiet ska återkomma med mer information hur deras idé om ”Sverigepriser” skulle kunna genomföras. Även Nooshi Dadgostar är nöjd med dagens möte.",
+      "pubDate": "2026-12-15T13:24:00Z",
       "source": "Sveriges Radio",
       "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
       "sourceType": "news",
@@ -115,19 +104,90 @@
       ]
     },
     {
-      "title": "SD:s motkrav för S-initiativ: ”Får vara vuxen och prata”",
-      "link": "https://www.expressen.se/nyheter/politik/sds-motkrav-for-s-initiativ-far-vara-vuxen-och-prata/",
-      "description": "Nu svarar Sverigedemokraterna på Teresa Carvalhos uppmaning om att stötta S utskottsinitiativ. SD kan vara med – om S accepterar att prata ihop sig. –&nbsp;Jag skulle vilja träffa Teresa innan utskottet så vi kan samköra det här, säger Alexander Christiansson (SD).",
-      "pubDate": "2026-12-14T18:20:51Z",
+      "title": "Tomas Ramberg: Nu är Bohlin elkrisens ansikte",
+      "link": "https://www.dn.se/sverige/tomas-ramberg-nu-ar-bohlin-elkrisens-ansikte/",
+      "description": "Regeringens första heta potatis blev elpriserna. Just den fråga som hjälpte Tidöpartierna att ta över regeringsmakten 2022 landar återigen i deras eget knä. Och energiministerns försök till krishantering har bara retat upp kritikerna ännu mer.",
+      "pubDate": "2026-12-15T12:56:29Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": []
+    },
+    {
+      "title": "Dadgostar och Bohlin: ”Bra och konstruktivt möte”",
+      "link": "https://www.dn.se/sverige/dadgostar-och-bohlin-bra-och-konstruktivt-mote/",
+      "description": "Det blev inga besked om nya åtgärder mot de höga elpriserna efter mötet mellan energiminister Carl-Oskar Bohlin (M) och Nooshi Dadgostar (V). Dadgostar ska återkomma med mer konkreta förslag och senare i veckan träffar Bohlin Socialdemokraterna.",
+      "pubDate": "2026-12-15T12:42:41Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S",
+        "V"
+      ]
+    },
+    {
+      "title": "Bohlin efter elmötet med V: Värt köra i botten",
+      "link": "https://www.expressen.se/nyheter/politik/bohlin-efter-elmotet-med-v-vart-kora-i-botten/",
+      "description": "Energiminister Carl-Oskar Bohlin (M) beskriver elmötet med V-ledaren Nooshi Dadgostar som ”konstruktivt”.",
+      "pubDate": "2026-12-15T11:39:32Z",
       "source": "Expressen",
       "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
       "sourceType": "news",
       "topics": [
-        "SD"
+        "V"
       ]
     },
     {
-      "title": "Hultqvist (S)lämnar: ”Släppa fram någon ny”",
+      "title": "Efter elprismötet mellan Dadgostar (V) och Bohlin (M): ”Konstruktiva idéer”",
+      "link": "https://www.svt.se/nyheter/inrikes/efter-elprismotet-mellan-dadgostar-v-och-bohlin-m-konstruktiva-forslag",
+      "description": "V har ställt tre krav på regeringen för att sänka elpriserna. Nu ska regeringen titta närmare på ett, enligt energiminister Carl-Oskar Bohlin (M). – Jag tycker att det är värt att köra alla konstruktiva idéer i botten, säger han efter ett möte med V-ledaren Nooshi Dadgostar på tisdagen.",
+      "pubDate": "2026-12-15T10:34:22Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "V"
+      ]
+    },
+    {
+      "title": "C rasar i ny mätning – varannan väljare har lämnat",
+      "link": "https://www.sverigesradio.se/artikel/9364702",
+      "description": "Sedan valet har Centerpartiet tappat varannan väljare, visar en ny opinionsundersökning från SVT/Verian. C backar 2,1 procentenheter sedan SVT/Verians mätning i november och partiet landar nu på 3,6 procent av väljarstödet. Vilket innebär att partiet hamnar under riksdagsspärren. I övrigt avancerar M och SD med var sin dryg procentenhet medan S är största parti med oförändrade 26,1 procent. L hamnar under spärren och når 3,3 procent.",
+      "pubDate": "2026-12-15T06:31:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C"
+      ]
+    },
+    {
+      "title": "SVT/Verian: Ny skräcksiffra för Centerpartiet",
+      "link": "https://www.svt.se/nyheter/inrikes/svtverian-ny-skracksiffra-for-centerpartiet",
+      "description": "Sedan valet i september har varannan C-väljare lämnat partiet visar Verians decembermätning. Stödet för Centerpartiet är nu ett av de lägsta som någonsin uppmätts av opinionsinstitutet. – Centerpartiet tappar väljare åt både vänster och höger, säger Per Söderpalm.",
+      "pubDate": "2026-12-15T04:59:07Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C"
+      ]
+    },
+    {
+      "title": "”Simona Mohamsson är ansiktet utåt för politisk hybris”",
+      "link": "https://www.dn.se/podd/armstrong-sokolnicki/simona-mohamsson-ar-ansiktet-utat-for-politisk-hybris/",
+      "description": "Kirsty och Amanda frågar sig vad som egentligen pågår i Liberalerna efter att den tidigare partiledaren Maria Leissner nu uteslutits. Dessutom: vad kan vi lära oss av Nicky Hiltons senaste skandal? Och hur ska vi se till att alla har råd att värma upp sina hus under jul och nyår? Ansvarig utgivare: Peter Wolodarski, Dagens Nyheter AB.",
+      "pubDate": "2026-12-15T00:00:00Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "L"
+      ]
+    },
+    {
+      "title": "Hultqvist (S) lämnar: ”Släppa fram någon ny”",
       "link": "https://www.svt.se/nyheter/inrikes/hultqvist-s-bor-gora-nagot-annat-eller-slappa-fram-nagon-ny",
       "description": "S-toppen Peter Hultqvist lämnar sitt uppdrag som försvarspolitisk talesperson för Socialdemokraterna. Han lämnar även sin post som vice ordförande i försvarsutskottet. – Jag har hållit på med det här i nästan 16 år och då kan det finnas synpunkter på att man kanske bör göra något annat eller släppa fram någon ny, säger han.",
       "pubDate": "2026-12-14T16:26:34Z",
@@ -136,19 +196,6 @@
       "sourceType": "news",
       "topics": [
         "S"
-      ]
-    },
-    {
-      "title": "Lars Calmfors: Jag önskar mig en tuff finanspolitisk antitomte till julen",
-      "link": "https://www.dn.se/ledare/lars-calmfors-jag-onskar-mig-en-tuff-finanspolitisk-antitomte-till-julen/",
-      "description": "Elisabeth Svantessons trovärdighet som finansminister är ordentligt skadad efter en expansiv valbudget och populistiska kampanjutspel. Nu ska hon dessutom jämka samman övriga regeringspartiers och Sverigedemokraternas löften om stora skattesänkningar. KOLUMNEN. Lars Calmfors är professor emeritus i internationell ekonomi, forskare vid IFN och fristående kolumnist på Dagens Nyheters ledarsida.",
-      "pubDate": "2026-12-14T16:14:22Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "SD"
       ]
     },
     {
@@ -164,30 +211,6 @@
       ]
     },
     {
-      "title": "S hoppas på SD-stöd för åtgärd mot våldsamma män",
-      "link": "https://www.expressen.se/nyheter/politik/s-hoppas-pa-sd-stod-for-atgard-mot-valdsamma-man/",
-      "description": "Socialdemokraterna vill tvinga regeringen att införa ”omvänd områdesarrest” för att skydda hotade kvinnor. Partiet lägger nu fram ett utskottsinitiativ – och hoppas på stöd av SD. –&nbsp;Det är vår förbannade skyldighet som opposition, säger Teresa Carvalho (S), justitieutskottets ordförande.",
-      "pubDate": "2026-12-14T15:06:39Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S"
-      ]
-    },
-    {
-      "title": "Hårda kritiken – mot S-ledningen",
-      "link": "https://www.expressen.se/podcast/politikrummet-1/harda-kritiken-mot-s-ledningen/",
-      "description": "Carl-Oskar Bohlin blev inte petad – han blev i&nbsp;stället Ulf Kristerssons mest synliga minister. Är elpriskrisen ett hot eller en möjlighet för regeringen?&nbsp; Vad säger SSU:s valanalys? Och vad innebär det att så många riksdagsledamöter låter AI skriva sina motioner? Lyssna på ”Politikrummet”.",
-      "pubDate": "2026-12-14T15:02:27Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M"
-      ]
-    },
-    {
       "title": "Peter Hultqvist (S): Därför lämnar jag mitt uppdrag",
       "link": "https://www.dn.se/sverige/peter-hultqvist-s-darfor-lamnar-jag-mitt-uppdrag/",
       "description": "Peter Hultqvist lämnar sitt uppdrag som försvarspolitisk talesperson för Socialdemokraterna. – Vi har kommit överens om att jag nu går vidare till andra uppdrag, säger han.",
@@ -197,19 +220,6 @@
       "sourceType": "news",
       "topics": [
         "S"
-      ]
-    },
-    {
-      "title": "Talmannens fru Helena Norlén är död",
-      "link": "https://www.sverigesradio.se/artikel/9362233",
-      "description": "Talmannen Andreas Norléns fru Helena Norlén är död efter en tids sjukdom, meddelar Riksdagen i ett pressmeddelande. Talman Andreas Norlén kommer under den närmaste tiden inte att företräda riksdagen och leda riksdagens arbete. Istället ersätter förste vice talman Johanna Haraldsson (S). ”Regeringens tankar är med talman Andreas Norlén och hans familj i denna svåra tid”, skriver statsminister Ulf Kristersson i ett mail till Ekot.",
-      "pubDate": "2026-12-14T11:54:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "Regeringsbildning"
       ]
     },
     {
@@ -245,18 +255,6 @@
       "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
       "sourceType": "news",
       "topics": []
-    },
-    {
-      "title": "Så ska katastrofer undvikas i Sveriges längsta vägtunnel",
-      "link": "https://www.dn.se/sverige/sa-ska-katastrofer-undvikas-i-sveriges-langsta-vagtunnel/",
-      "description": "Nu rullar trafiken genom Förbifart Stockholms först invigda, 1,8 kilometer långa tunnlar, Akallatunneln och Hästatunneln. Om olyckan är framme? Då kickar ett avancerat, förprogrammerat system i gång. – Mitt bästa tips – kör som vanligt. Om det händer något kommer du att få tydliga instruktioner, säger Peter Lindblad, teknisk chef på Trafikverket.",
-      "pubDate": "2026-12-13T10:13:28Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "MP"
-      ]
     }
   ],
   "blogs": [
@@ -374,14 +372,53 @@
   "podcasts": [
     {
       "title": "Moula: ”S befinner sig i en djup kris” | Veckopanelen",
-      "link": "https://pod.space/kvartal/moula-s-befinner-sig-i-en-djup-kris-veckopanelen",
+      "link": "https://pod.space/kvartal/moula-s-befinner-sig-i-en-djup-kris-veckopanelen-9bd99971-bf8a-4dad-a426-c36eaabb5dc9",
       "description": "Vem ska leda Socialdemokraterna efter Magdalena Andersson? Payam Moula ger inget rakt besked om hon borde avgå. När han pressas på sin egen favorit pekar han ut Erik Nises i Borlänge. Moula beskriver honom som handlingskraftig och säger att varken Andersson eller Stefan Löfven är några stora visionärer. Dana Pourkmeylian tycker däremot att Andersson borde lämna och föreslår Aida Hadžialić. Lars Trägårdh lyfter Lawen Redar och vill se ett snabbt beslut om ledarskapet för att ge utrymme åt förnyelse. Moula framhåller att Andersson är omtyckt och att valet av S-ledare är ett pussel där stad, land och fack ska bli nöjda. Han skiljer mellan kandidater med erfarenhet som statsråd och namn som kan stå för förnyelse.",
-      "pubDate": "2026-12-14T17:00:00Z",
+      "pubDate": "2026-12-15T14:09:01Z",
       "source": "Kvartal",
       "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
       "sourceType": "podcast",
       "topics": [
         "S"
+      ]
+    },
+    {
+      "title": "Inläst: S är inte längre politikens mittpunkt",
+      "link": "https://pod.space/kvartal/inlast-s-ar-inte-langre-politikens-mittpunkt",
+      "description": "Payam Moula ser flera historiska skiften; med Centerpartiets besked har den sista spärren mot SD fallit i riksdagen. När folkrörelserna försvagas och idéerna tappar kraft segrar Näringslivets påverkansarbete. Resultatet är att Sverige nu står helt utan vänsterliberala partier. Samt att mytologin om S kan spricka, menar han. Inläsare: Nathalie Rothschild",
+      "pubDate": "2026-12-15T05:30:00Z",
+      "source": "Kvartal",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "C"
+      ]
+    },
+    {
+      "title": "Under all kritik: Är L verkligen på väg att bli liberaler?",
+      "link": "https://pod.space/kvartal/under-all-kritik-ar-l-verkligen-pa-vag-att-bli-liberaler",
+      "description": "En flicka ska få lära sig simma även om hennes föräldrar motsätter sig det. Så långt är Anna-Karin och Ivar helt överens med jämställdhetsminister Romina Pourmokhtari. Men så småningom blir flickan vuxen och får kanske egna barn. Hur mycket tycker Liberalerna att hon ska få bestämma själv då?",
+      "pubDate": "2026-12-15T05:00:00Z",
+      "source": "Kvartal",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "L"
+      ]
+    },
+    {
+      "title": "Ebba Busch fick själv mota bort inkräktaren | Veckopanelen",
+      "link": "https://pod.space/kvartal/moula-s-befinner-sig-i-en-djup-kris-veckopanelen",
+      "description": "En man tar sig in i utrikesminister Ebba Buschs hem, och hon får själv mota bort honom. Dana Pourkmeylian säger att Busch hade blivit ”vår andra Anna Lindh” om mannen haft en kniv. Hon vill att Säpocheferna kallas upp till Regeringskansliet med en plan. Payam Moula ifrågasätter hur mannen alls kan komma fram till bostaden. Lars Trägårdh lyfter risken för ett polissamhälle, medan Moula skiljer på tillgängliga politiker och skyddet av deras hem. Regeringens övergångsbudget väcker också frågan om Centerpartiets förhållande till Sverigedemokraterna. Moula anklagar C för att inte kunna tala sanning om samarbetet, och Pourkmeylian kritiserar partiets röda linjer. Trägårdh försvarar förhandlingar med alla partier.",
+      "pubDate": "2026-12-14T17:00:00Z",
+      "source": "Kvartal",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "SD",
+        "C",
+        "KD",
+        "MP"
       ]
     },
     {
@@ -521,45 +558,6 @@
         "V",
         "C",
         "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "”För tidigt för C att ertappas med fingrarna i SD-burken”",
-      "link": "https://pod.space/alskadepolitik/for-tidigt-for-c-att-ertappas-med-fingrarna-i-sd-burken",
-      "description": "Är budgetfajten sista striden om SD i Centerpartiet? Och varför svajar Elisabeth Thand Ringqvist? Programledare: Evelyn Jones. Med Annie Reuterskiöld och Tomas Ramberg. Producent: Sabina Marmullakaj. Ansvarig utgivare: Peter Wolodarski, Dagens Nyheter AB.",
-      "pubDate": "2026-12-08T15:52:13Z",
-      "source": "Älskade politik",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "C"
-      ]
-    },
-    {
-      "title": "Kvartal Idag: Jerneck: ”S var inte regeringsdugliga”",
-      "link": "https://pod.space/kvartal/kvartal-idag-jerneck-s-var-inte-regeringsdugliga",
-      "description": "Kritiken mot Socialdemokraternas partistyrelse växer. Bali: Ministrar förtjänar 24/7-skydd. SVT-profiler: S och C underskattade väljarna. Och därför gör få med utländsk bakgrund lumpen. Programledare: Cassandra Alm.",
-      "pubDate": "2026-12-08T14:43:27Z",
-      "source": "Kvartal",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "S"
-      ]
-    },
-    {
-      "title": "Ska Martin Ådahl få stanna i C:s riksdagsgrupp? | Veckopanelen",
-      "link": "https://pod.space/kvartal/ska-martin-adahl-fa-stanna-i-cs-riksdagsgrupp-veckopanelen",
-      "description": "Elisabeth Thand Ringqvist anklagas för att ljuga när Centerpartiet går in i Ulf Kristerssons regering. Pernilla Zethraeus pekar på kabinettsfrågan, beroendet av Sverigedemokraterna och de påstådda löftena om att följa partilinjen. Widar Andersson avvisar lögnanklagelserna och manar till försiktighet med ordet. Han säger att ”det är ingen lögn att en politiker ändrar sig”. Thomas Gür framhåller att Martin Ådahls vägran att samarbeta med Sverigedemokraterna inte är samma sak som att bryta mot partilinjen. Zethraeus tycker att det är hårklyverier. Andersson ifrågasätter de anonyma uppgifterna om ledamöternas löften. Är en kursändring en lögn? Vad innebär det att ställa kabinettsfråga?",
-      "pubDate": "2026-12-08T14:00:00Z",
-      "source": "Kvartal",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "S",
-        "M",
-        "SD",
-        "C"
       ]
     }
   ]
