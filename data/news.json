@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T15:50:05.919418Z",
+  "updated_at": "2026-12-16T07:33:14.281378Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,28 +79,88 @@
   ],
   "news": [
     {
-      "title": "Ökat skydd för våldsutsatta kvinnor hotas när S och SD inte möts",
-      "link": "https://www.sverigesradio.se/artikel/9365336",
-      "description": "Socialdemokraterna och Sverigedemokraterna vill skärpa lagen till stöd för våldsutsatta kvinnor, men förslaget ser ändå inte ut att få majoritet i riksdagen. Det är svårt att få till ett samtal mellan partierna ”Vi förhandlar inte med SD”, säger Teresa Carvalho (S), partiets rättspolitiska talesperson. ”Om S inte kan tala med oss blir det svårt att göra bra saker för Sverige”, säger Alexander Christiansson (SD), rättspolitisk talesperson.",
-      "pubDate": "2026-12-15T15:42:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "title": "Bengt Ohlsson: Fixeringen vid Sverigedemokraterna är typiskt svensk självgodhet",
+      "link": "https://www.dn.se/kultur/bengt-ohlsson-fixeringen-vid-sverigedemokraterna-ar-typiskt-svensk-sjalvgodhet/",
+      "description": "Det finns fortfarande politiker som försöker övertyga sig själva om att de kommer börja heila mitt i natten om de skakat hand med en sverigedemokrat. Men kanske är vänsterns besatthet av SD ett uttryck för en panisk skräck för SD:aren i dem själva, skriver Bengt Ohlsson.",
+      "pubDate": "2026-12-16T06:09:57Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
       "sourceType": "news",
       "topics": [
-        "S",
         "SD"
       ]
     },
     {
-      "title": "Bohlin om mötet med Dadgostar: ”Bollen ligger hos V”",
-      "link": "https://www.sverigesradio.se/artikel/9365251",
-      "description": "Idag möttes energiminister Carl Oskar Bohlin (M) och V-ledaren Nooshi Dadgostar för att diskutera Vänsterpartiets recept för att få ner elpriserna. Bohlin säger att V:s förslag är värt att fortsätta undersökas. Nooshi Dadgostar och Vänsterpartiet ska återkomma med mer information hur deras idé om ”Sverigepriser” skulle kunna genomföras. Även Nooshi Dadgostar är nöjd med dagens möte.",
-      "pubDate": "2026-12-15T13:24:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "title": "Ledare: Centern har inlett samma resa som Liberalerna",
+      "link": "https://www.dn.se/ledare/centern-har-inlett-samma-resa-som-liberalerna/",
+      "description": "Liberalernas öde var Centerpartiets mardröm. Nu håller mardrömmen på att förverkligas.",
+      "pubDate": "2026-12-16T04:23:59Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C",
+        "L"
+      ]
+    },
+    {
+      "title": "Insändare. Ministern bör läsa på om varför reaktorerna stängdes",
+      "link": "https://www.dn.se/insandare/ministern-bor-lasa-pa-om-varfor-reaktorerna-stangdes/",
+      "description": "INSÄNDARE. Avvecklingen av sex äldre kärnreaktorer hade olika motiv – men har lagt grund för modern kärnkraft. Energiministern bör känna till bakgrunden innan han reflexmässigt skyller på Socialdemokraterna, skriver Peter Hedlin, Beddingestrand.",
+      "pubDate": "2026-12-16T03:50:00Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S"
+      ]
+    },
+    {
+      "title": "DN/Ipsos: Centern rasar efter omsvängningen i regeringsfrågan",
+      "link": "https://www.dn.se/sverige/dn-ipsos-centern-rasar-efter-omsvangningen-i-regeringsfragan/",
+      "description": "Centerpartiet tappar stort i opinionen efter beslutet att ingå i en borgerlig regering. C balanserar nu på riksdagsspärren i DN/Ipsos senaste mätning. – De som har reagerat negativt på C:s vägval har gått till vänstersidan, säger Nicklas Källebring på Ipsos.",
+      "pubDate": "2026-12-15T18:29:18Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C"
+      ]
+    },
+    {
+      "title": "Slår det gnistor mellan Bohlin och Dadgostar?",
+      "link": "https://www.dn.se/podd/alskade-politik/slar-det-gnistor-mellan-bohlin-och-dadgostar/",
+      "description": "Elprischocken i Skåne blir regeringens första kris. Varför har Carl-Oskar Bohlin blivit ansiktet utåt för elilskan?",
+      "pubDate": "2026-12-15T17:07:59Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
       "sourceType": "news",
       "topics": [
         "V"
+      ]
+    },
+    {
+      "title": "”Svagt opinionsstöd kan vara räddningen för partiledningen i C”",
+      "link": "https://www.svt.se/nyheter/inrikes/svagt-opinionsstod-kan-vara-raddningen-for-partiledningen-i-c",
+      "description": "När vi nu summerar den politiska hösten är Centerpartiet den stora förloraren i opinionen. Med ett opinionsstöd under riksdagsspärren är ett extraval inget attraktivt alternativ för C. Därför kan nya svaga mätningar paradoxalt nog vara räddningen för partiledningen och Elisabeth Thand Ringqvist.",
+      "pubDate": "2026-12-15T16:18:29Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C"
+      ]
+    },
+    {
+      "title": "C vänder – går med på att bygga ut kärnkraft",
+      "link": "https://www.dn.se/sverige/c-vander-gar-med-pa-att-bygga-ut-karnkraft/",
+      "description": "Centerpartiet köper förra regeringens kärnkraftspolitik. Men vilket genomslag C får för sin egen energipolitik återstår att se. – Vi får återkomma till vad det innebär för exempelvis havsvinden och andra kraftslag, säger Rickard Nordin (C), energipolitisk talesperson.",
+      "pubDate": "2026-12-15T16:15:02Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C"
       ]
     },
     {
@@ -127,18 +187,6 @@
       ]
     },
     {
-      "title": "Bohlin efter elmötet med V: Värt köra i botten",
-      "link": "https://www.expressen.se/nyheter/politik/bohlin-efter-elmotet-med-v-vart-kora-i-botten/",
-      "description": "Energiminister Carl-Oskar Bohlin (M) beskriver elmötet med V-ledaren Nooshi Dadgostar som ”konstruktivt”.",
-      "pubDate": "2026-12-15T11:39:32Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "V"
-      ]
-    },
-    {
       "title": "Efter elprismötet mellan Dadgostar (V) och Bohlin (M): ”Konstruktiva idéer”",
       "link": "https://www.svt.se/nyheter/inrikes/efter-elprismotet-mellan-dadgostar-v-och-bohlin-m-konstruktiva-forslag",
       "description": "V har ställt tre krav på regeringen för att sänka elpriserna. Nu ska regeringen titta närmare på ett, enligt energiminister Carl-Oskar Bohlin (M). – Jag tycker att det är värt att köra alla konstruktiva idéer i botten, säger han efter ett möte med V-ledaren Nooshi Dadgostar på tisdagen.",
@@ -148,18 +196,6 @@
       "sourceType": "news",
       "topics": [
         "V"
-      ]
-    },
-    {
-      "title": "C rasar i ny mätning – varannan väljare har lämnat",
-      "link": "https://www.sverigesradio.se/artikel/9364702",
-      "description": "Sedan valet har Centerpartiet tappat varannan väljare, visar en ny opinionsundersökning från SVT/Verian. C backar 2,1 procentenheter sedan SVT/Verians mätning i november och partiet landar nu på 3,6 procent av väljarstödet. Vilket innebär att partiet hamnar under riksdagsspärren. I övrigt avancerar M och SD med var sin dryg procentenhet medan S är största parti med oförändrade 26,1 procent. L hamnar under spärren och når 3,3 procent.",
-      "pubDate": "2026-12-15T06:31:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C"
       ]
     },
     {
@@ -221,40 +257,6 @@
       "topics": [
         "S"
       ]
-    },
-    {
-      "title": "SSU:s valanalys klar: S ”fegade ur” i valrörelsen",
-      "link": "https://www.svt.se/nyheter/inrikes/ssus-valanalys-klar-s-fegade-ur-i-valrorelsen",
-      "description": "Socialdemokraterna misslyckades med sin valrörelse genom att fokusera för lite på den egna politiken. Det slår partiets ungdomsförbund SSU fast i sin valanalys. – Man fegade ur, säger SSU:s ordförande Moska Hassas.",
-      "pubDate": "2026-12-14T09:39:29Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S"
-      ]
-    },
-    {
-      "title": "Olle Svenning: Socialdemokraterna har försummat sina väljare och slutat tänka",
-      "link": "https://www.dn.se/kultur/olle-svenning-socialdemokraterna-har-forsummat-sina-valjare-och-slutat-tanka/",
-      "description": "Eftervalsdebatter är de ögonblick då partipolitiken befrias från dunkel och hyckleri. Men från dagens S-ledning har vi fått vänja oss vid helgarderade uttalanden och kommunikatörsspråk. Hotet från fascismen kräver mer än så, skriver Olle Svenning.",
-      "pubDate": "2026-12-14T07:44:35Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S"
-      ]
-    },
-    {
-      "title": "DN Debatt. ”Täpp till kryphålen i lagen som leder till marknadshyror”",
-      "link": "https://www.dn.se/debatt/tapp-till-kryphalen-i-lagen-som-leder-till-marknadshyror/",
-      "description": "DN DEBATT. Fastighetsägare fick grönt ljus av Tidöpartierna att med så kallad blockuthyrning ta ut rena marknadshyror. Nu riskerar fler vanliga hyresrätter att förvandlas till dyra och otrygga företagsbostäder. Den nya regeringen måste agera och täppa till kryphålen i lagen, skriver Hyresgästföreningens Ola Palmgren och Sebastian Ländin på juristbyrån Urban Rights.",
-      "pubDate": "2026-12-13T19:00:00Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": []
     }
   ],
   "blogs": [
@@ -292,18 +294,6 @@
       "sourceType": "blog",
       "topics": [
         "S"
-      ]
-    },
-    {
-      "title": "Var finns friheten i den ”frihetliga högern”",
-      "link": "https://www.dagensarena.se/opinion/var-finns-friheten-den-frihetliga-hogern/",
-      "description": "Mohamssons omstöpning visar att vi lever i en post-liberal tid. Inlägget Var finns friheten i den ”frihetliga högern” dök först upp på Dagens Arena .",
-      "pubDate": "2026-12-12T00:08:52Z",
-      "source": "Dagens Arena",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dagensarena.se&sz=64",
-      "sourceType": "blog",
-      "topics": [
-        "L"
       ]
     },
     {
@@ -370,6 +360,31 @@
     }
   ],
   "podcasts": [
+    {
+      "title": "Slår det gnistor mellan Bohlin och Dadgostar?",
+      "link": "https://pod.space/alskadepolitik/slar-det-gnistor-mellan-bohlin-och-dadgostar",
+      "description": "Elprischocken i Skåne blir regeringens första kris. Varför har Carl-Oskar Bohlin blivit ansiktet utåt för elilskan?",
+      "pubDate": "2026-12-15T17:07:59Z",
+      "source": "Älskade politik",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "V"
+      ]
+    },
+    {
+      "title": "”Vad ska SD hota med?” – Moula | Veckopanelen",
+      "link": "https://pod.space/kvartal/vad-ska-sd-hota-med-moula-veckopanelen",
+      "description": "Socialdemokraterna och Sverigedemokraterna kan hitta gemensamma förslag om tandvård och karensavdrag. Enligt Payam Moula beror ett närmande framför allt på hur SD agerar. Om SD vill driva igenom sina vallöften om välfärden tror han att S ställer upp: ”Då kommer sossarna säga ja.” Men Moula invänder att SD inte kan förhandla fram regeringens budget och sedan lägga femton miljarder på tandvård vid sidan av den. Dana Pourkmeylian ser utrymme för partiet att spela åt både höger och vänster. Hon ifrågasätter också varför S kan samarbeta med SD i opposition men inte i regering. Moula menar att beroendet av SD riskerar att göra ett regeringsparti till gisslan.",
+      "pubDate": "2026-12-15T17:00:00Z",
+      "source": "Kvartal",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "S",
+        "SD"
+      ]
+    },
     {
       "title": "Moula: ”S befinner sig i en djup kris” | Veckopanelen",
       "link": "https://pod.space/kvartal/moula-s-befinner-sig-i-en-djup-kris-veckopanelen-9bd99971-bf8a-4dad-a426-c36eaabb5dc9",
@@ -531,33 +546,6 @@
       "topics": [
         "SD",
         "C"
-      ]
-    },
-    {
-      "title": "Inläst: När Tidös framgångar blir ett problem",
-      "link": "https://pod.space/kvartal/inlast-nar-tidos-framgangar-blir-ett-problem",
-      "description": "Medan all uppmärksamhet riktades mot de rödgröna försöken att bilda regering har något annat pågått i skymundan: Ledande borgerliga politiker började låta påfallande lika. Det är knappast en tillfällighet och säger något viktigt om vart Sverige kan vara på väg politiskt. Av Jörgen Huitfeldt Inläsare: Jörgen Huitfeldt",
-      "pubDate": "2026-12-08T23:00:00Z",
-      "source": "Kvartal",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
-      "sourceType": "podcast",
-      "topics": []
-    },
-    {
-      "title": "Kan C och SD enas om budgeten? | Rak höger",
-      "link": "https://pod.space/kvartal/kan-c-och-sd-enas-om-budgeten-rak-hoger",
-      "description": "Vänsterpartiet säger nej till Magdalena Anderssons regeringsförslag trots erbjudanden om statssekreterare och ett eget kommunikationskontor i Statsrådsberedningen. PM Nilsson menar att Centerpartiet är seriöst i förhandlingarna och att V har möjlighet att släppa fram Andersson. ”V hade kunnat säga ja”, säger han. Då hade Andersson blivit statsminister, enligt Nilsson. Men Nilsson ser också andra orsaker till att Socialdemokraternas koalition mot SD faller. Sverigedemokraterna bygger enligt honom förtroende genom att hålla fast vid inflationsbekämpningen, trots att prisökningarna slår hårt mot de egna väljarna. Moderaterna ser ett parti att lita på. Vilken roll spelar erfarenheterna av Tidösamarbetet för regeringsbildningen?",
-      "pubDate": "2026-12-08T19:00:00Z",
-      "source": "Kvartal",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "S",
-        "M",
-        "SD",
-        "V",
-        "C",
-        "Regeringsbildning"
       ]
     }
   ]
