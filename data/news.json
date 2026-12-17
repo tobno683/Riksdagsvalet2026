@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T18:44:10.678891Z",
+  "updated_at": "2026-12-17T22:36:44.937334Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -78,6 +78,19 @@
     }
   ],
   "news": [
+    {
+      "title": "Jenny Andersson: Jag är så sjukt trött på jakten på Magdamoderater",
+      "link": "https://www.dn.se/kultur/jenny-andersson-jag-ar-sa-sjukt-trott-pa-jakten-pa-magdamoderater/",
+      "description": "Socialdemokraterna har ältat sina förlorade visioner i 30 år. Det är dags att släppa drömmen om det gamla masspartiet – framtiden är en räcka problem som kräver sossepolitik. Men kanske är det inte längre S som är svaret, skriver Jenny Andersson.",
+      "pubDate": "2026-12-17T19:19:39Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S",
+        "M"
+      ]
+    },
     {
       "title": "Ministern: Skolan ska vara del av vaccinet – inte rekryteringen",
       "link": "https://www.dn.se/sverige/ministern-skolan-ska-vara-del-av-vaccinet-inte-rekryteringen/",
@@ -176,30 +189,6 @@
       ]
     },
     {
-      "title": "Stoppade ytterhögern – kan bli SPD:s nya partiledare",
-      "link": "https://www.sverigesradio.se/artikel/9366534",
-      "description": "I går kväll stod det klart vilka som föreslås bli det nya partiledarparet för regeringspartiet Socialdemokraterna, SPD, i Tyskland. Det är förre arbetsmarknadsministern Hubertus Heil och Manuela Schwesig, som förde SPD till seger i delstatsvalet i Meckelnburg Vorpommern. Då lyckades hon stoppa ytterhögerpartiet AFD:s framfart i delstaten, och i dag är hon enligt vissa mätningar Tysklands näst mest populära politiker.",
-      "pubDate": "2026-12-17T11:36:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S"
-      ]
-    },
-    {
-      "title": "C-kvinnorna om ministerns utspel: ”Satte kaffet i halsen”",
-      "link": "https://www.sverigesradio.se/artikel/9366909",
-      "description": "Gör sexköp lagligt och tillåt månggifte. Det tycker nya centerpartistiska landsbygsministern Hanna Matsson Wagenius. Men utspelet möter starka reaktioner inom Centern. Centerpartiets kvinnoförbunds ordförande Mari-Louise Wernersson är starkt kritisk. Partiledaren Elisabeth Thand Ringqvist håller inte heller med.",
-      "pubDate": "2026-12-17T11:35:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C"
-      ]
-    },
-    {
       "title": "Kristersson: De kidnappar Ukraina",
       "link": "https://www.dn.se/varlden/kristersson-de-kidnappar-ukraina/",
       "description": "Den svenska irritationen är stor över de EU-länder – främst Ungern – som inte vill vara med och stötta ett nytt lån till Ukraina. – De kidnappar oss och de kidnappar Ukraina, säger statsminister Ulf Kristersson (M).",
@@ -259,6 +248,20 @@
       "sourceType": "news",
       "topics": [
         "S"
+      ]
+    },
+    {
+      "title": "Spelare vann 300 000 kronor efter att ha satsat på Kristersson som statsminister",
+      "link": "https://www.dn.se/sverige/spelare-vann-300-000-kronor-efter-att-ha-satsat-pa-kristersson-som-statsminister/",
+      "description": "Flera personer tjänade stora summor pengar på att Ulf Kristersson återvaldes som statsminister. En anonym vinnare kammade hem 300 000 kronor på bettingsajten Polymarket. Kontot var helt nystartat och började satsa pengar bara timmarna innan Jimmie Åkessons dramatiska besked om att släppa fram en Kristersson-regering.",
+      "pubDate": "2026-12-16T10:50:34Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M",
+        "SD",
+        "Regeringsbildning"
       ]
     }
   ],
