@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T06:22:12.581817Z",
+  "updated_at": "2026-12-17T13:33:44.164087Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,10 +79,94 @@
   ],
   "news": [
     {
-      "title": "Strömmer: Regeringen har lyssnat om områdesarrest",
-      "link": "https://www.expressen.se/nyheter/politik/strommer-regeringen-har-lyssnat-om-omradesarrest/",
-      "description": "Gunnar Strömmer har lyssnat på S och SD i den heta debatten om områdesarrest. Nu är regeringspartierna överens om att skyndsamt utreda frågan. – Jag vill ta fasta på den breda uppslutningen, säger Strömmer.",
-      "pubDate": "2026-12-17T04:41:41Z",
+      "title": "Kristina Lindquist: Tidö räddar julen – genom att göra barnfamiljer fattigare",
+      "link": "https://www.dn.se/kultur/kristina-lindquist-tido-raddar-julen-genom-att-gora-barnfamiljer-fattigare/",
+      "description": "Kanske är den symboliska fattigdomen en avgörande ingrediens i den sekulära jultraditionen? I så fall har Tidöregeringens sänkning av socialbidraget gjort sitt för att bevara julens själ, skriver Kristina Lindquist.",
+      "pubDate": "2026-12-17T13:30:11Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "MP"
+      ]
+    },
+    {
+      "title": "Bohlin (M) vill återbetala elmiljarder till hushåll och företag",
+      "link": "https://www.sverigesradio.se/artikel/9367055",
+      "description": "Efter ett möte med Socialdemokraternas energipolitiske talesperson Fredrik Olovsson säger energiminister Carl-Oskar Bohlin (M) att en del av flaskhalsintäkterna som finns hos Svenska kraftnät sannolikt kan återbetalas. Det handlar om substantiella belopp, enligt ministern. Han kan dock inte ge mer exakta besked om när och hur, eller efter vilka kriterier, en del av avgifterna kan återbetalas.",
+      "pubDate": "2026-12-17T12:55:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S"
+      ]
+    },
+    {
+      "title": "Därför petade S Peter Hultqvist",
+      "link": "https://www.expressen.se/podcast/politikrummet-1/darfor-petade-s-peter-hultqvist/",
+      "description": "Socialdemokraterna har en ny linje mot SD. Vart är partiet på väg? Och vad innebär petningen av Peter Hultqvist? Lyssna på ”Politikrummet”.",
+      "pubDate": "2026-12-17T12:53:31Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S"
+      ]
+    },
+    {
+      "title": "Stoppade ytterhögern – kan bli SPD:s nya partiledare",
+      "link": "https://www.sverigesradio.se/artikel/9366534",
+      "description": "I går kväll stod det klart vilka som föreslås bli det nya partiledarparet för regeringspartiet Socialdemokraterna, SPD, i Tyskland. Det är förre arbetsmarknadsministern Hubertus Heil och Manuela Schwesig, som förde SPD till seger i delstatsvalet i Meckelnburg Vorpommern. Då lyckades hon stoppa ytterhögerpartiet AFD:s framfart i delstaten, och i dag är hon enligt vissa mätningar Tysklands näst mest populära politiker.",
+      "pubDate": "2026-12-17T11:36:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S"
+      ]
+    },
+    {
+      "title": "C-kvinnorna om ministerns utspel: ”Satte kaffet i halsen”",
+      "link": "https://www.sverigesradio.se/artikel/9366909",
+      "description": "Gör sexköp lagligt och tillåt månggifte. Det tycker nya centerpartistiska landsbygsministern Hanna Matsson Wagenius. Men utspelet möter starka reaktioner inom Centern. Centerpartiets kvinnoförbunds ordförande Mari-Louise Wernersson är starkt kritisk. Partiledaren Elisabeth Thand Ringqvist håller inte heller med.",
+      "pubDate": "2026-12-17T11:35:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C"
+      ]
+    },
+    {
+      "title": "Thand Ringqvist (C): ”Vi ska vara ett av världens främsta AI-länder”",
+      "link": "https://www.sverigesradio.se/artikel/9366861",
+      "description": "Under G20 mötet varnade Finlands president Alexander Stubb världens ledare för att en AI-katastrof väntar inom ett halvår. Elisabeth Thand Ringqvist (C) ansvarar för AI-frågor i Sverige och även om hon ser flera risker med AI vill hon inte att regleringen inom EU blir för hård. ”I EU har vi bra reglering, och ibland har vi för tajt reglering. Vi måste ha en bra reglering som gör att vi kan utveckla modeller som är lika skarpa som de som finns i USA och Kina”, säger hon. Hör hela intervjun i P1 Morgon.",
+      "pubDate": "2026-12-17T10:28:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C"
+      ]
+    },
+    {
+      "title": "Thand Ringqvist om väljarflykten: Det var väntat",
+      "link": "https://www.expressen.se/nyheter/politik/thand-ringqvist-om-valjarflykten-det-var-vantat/",
+      "description": "Att hälften av väljarna ser ut att ha övergett Centerpartiet kom inte som någon överraskning, säger partiledaren Elisabeth Thand Ringqvist i en intervju med P1 Morgon .",
+      "pubDate": "2026-12-17T10:11:14Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C"
+      ]
+    },
+    {
+      "title": "M störst i ny mätning – två partier under spärren",
+      "link": "https://www.expressen.se/nyheter/politik/m-storst-i-ny-matning-tva-partier-under-sparren/",
+      "description": "Moderaterna rusar i opinionen – och är nu det största partiet. Det visar en ny mätning från SvD/Demoskop . Samtidigt är två partier under riksdagsspärren.",
+      "pubDate": "2026-12-17T07:46:00Z",
       "source": "Expressen",
       "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
       "sourceType": "news",
@@ -91,29 +175,15 @@
       ]
     },
     {
-      "title": "Zelenskyj dök upp på EU-mötet – åker hem tomhänt",
-      "link": "https://www.sverigesradio.se/artikel/9366540",
-      "description": "EU:s beslut om 45 miljarder euro i långsiktigt lån till Ukraina nästa år skjuts upp när förhandlingarna om långtidsbudgeten flyttas fram. Slovakien, Tjeckien och Ungern vägrar bidra till stödet, vilket väcker kritik från statsminister Ulf Kristersson. ”Jag kommer inte stå här och säga; om andra inte gör sitt, så kommer vi att kompensera det. Den vägen är farlig att gå”, säger Kristersson.",
-      "pubDate": "2026-12-16T21:43:00Z",
+      "title": "Nya landsbygdsministern: Legalisera cannabis",
+      "link": "https://www.sverigesradio.se/artikel/9366610",
+      "description": "Hanna Mattsson Wagenius, ny centerpartistisk landsbygdsminister, säger i P1 morgon att hon tycker att Sverige bör legalisera cannabis. Hon vill också avkriminalisera sexköp. Det tror hon skulle kunna stärka den utsatta gruppen kvinnor som säljer sex. Hon vill även tillåta polygami, alltså månggifte. Men ingen av dessa frågor drivs av regering.",
+      "pubDate": "2026-12-17T07:09:00Z",
       "source": "Sveriges Radio",
       "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
       "sourceType": "news",
       "topics": [
-        "M",
-        "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "SKR varnar för urholkade statsbidrag: ”Sluta smygförstatliga”",
-      "link": "https://www.sverigesradio.se/artikel/9366005",
-      "description": "Sveriges kommuner och regioner väntas få mer skattepengar nästa. Men enligt SKR hänger inte de statliga bidragen med när priser och löner stiger, och den utdragna regeringsbildningen och sena budgetbesked gör läget osäkert. I en ny rapport, som presenterades under onsdagen, räknar SKR med att de generella statsbidragen har urholkats med motsvarande 24 miljarder kronor sedan 2022. Anders Henriksson, socialdemokrat och SKR:s ordförande, vill se mer långsiktiga pengar från staten, men samtidigt mindre inblandning: ”Det skulle skapa en jätteviktig stabilitet för oss”, säger han.",
-      "pubDate": "2026-12-16T21:09:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S",
-        "Regeringsbildning"
+        "C"
       ]
     },
     {
@@ -123,19 +193,6 @@
       "pubDate": "2026-12-16T20:09:23Z",
       "source": "Dagens Nyheter",
       "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "Kristersson: De kidnappar Ukraina",
-      "link": "https://www.expressen.se/nyheter/sverige/kristersson-de-kidnappar-ukraina/",
-      "description": "Den svenska irritationen är stor över de EU-länder – främst Ungern – som inte vill vara med och stötta ett nytt lån till Ukraina. – De kidnappar oss och de kidnappar Ukraina, säger statsminister Ulf Kristersson (M).",
-      "pubDate": "2026-12-16T20:09:09Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
       "sourceType": "news",
       "topics": [
         "M",
@@ -165,18 +222,6 @@
       "sourceType": "news",
       "topics": [
         "V"
-      ]
-    },
-    {
-      "title": "Kristerssons ilska mot Lavrov: ”Stötande”",
-      "link": "https://www.expressen.se/nyheter/sverige/kristerssons-ilska-mot-lavrov-stotande/",
-      "description": "Rysslands utrikesminister Sergej Lavrov kallade Ukraina för ”nazistregim”. Sen gick han på galamiddag och festade ihop med Marco Rubio och Elon Musk. – Jag tycker att det är stötande, säger Ulf Kristersson (M).",
-      "pubDate": "2026-12-16T18:30:38Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M"
       ]
     },
     {
@@ -215,54 +260,6 @@
         "M",
         "SD",
         "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "M i Stockholm rasar: ”Skolan vägen in i kriminalitet”",
-      "link": "https://www.dn.se/sverige/m-i-stockholm-rasar-skolan-vagen-in-i-kriminalitet/",
-      "description": "Moderaterna i Stockholm rasar över att sex barn på en skola i Älvsjö har dragits in i gängkriminalitet. – Skolan ska vara den viktigaste skyddsfaktorn mot kriminalitet. Nu är det i stället tvärtom, säger Christofer Fjellner (M).",
-      "pubDate": "2026-12-16T08:55:58Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M"
-      ]
-    },
-    {
-      "title": "Bengt Ohlsson: Fixeringen vid Sverigedemokraterna är typiskt svensk självgodhet",
-      "link": "https://www.dn.se/kultur/bengt-ohlsson-fixeringen-vid-sverigedemokraterna-ar-typiskt-svensk-sjalvgodhet/",
-      "description": "Det finns fortfarande politiker som försöker övertyga sig själva om att de kommer börja heila mitt i natten om de skakat hand med en sverigedemokrat. Men kanske är vänsterns besatthet av SD ett uttryck för en panisk skräck för SD:aren i dem själva, skriver Bengt Ohlsson.",
-      "pubDate": "2026-12-16T06:09:57Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "SD"
-      ]
-    },
-    {
-      "title": "Insändare. Ministern bör läsa på om varför reaktorerna stängdes",
-      "link": "https://www.dn.se/insandare/ministern-bor-lasa-pa-om-varfor-reaktorerna-stangdes/",
-      "description": "INSÄNDARE. Avvecklingen av sex äldre kärnreaktorer hade olika motiv – men har lagt grund för modern kärnkraft. Energiministern bör känna till bakgrunden innan han reflexmässigt skyller på Socialdemokraterna, skriver Peter Hedlin, Beddingestrand.",
-      "pubDate": "2026-12-16T03:50:00Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S"
-      ]
-    },
-    {
-      "title": "DN/Ipsos: Centern rasar efter omsvängningen i regeringsfrågan",
-      "link": "https://www.dn.se/sverige/dn-ipsos-centern-rasar-efter-omsvangningen-i-regeringsfragan/",
-      "description": "Centerpartiet tappar stort i opinionen efter beslutet att ingå i en borgerlig regering. C balanserar nu på riksdagsspärren i DN/Ipsos senaste mätning. – De som har reagerat negativt på C:s vägval har gått till vänstersidan, säger Nicklas Källebring på Ipsos.",
-      "pubDate": "2026-12-15T18:29:18Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C"
       ]
     }
   ],
@@ -379,6 +376,18 @@
     }
   ],
   "podcasts": [
+    {
+      "title": "346. S öppnar för SD",
+      "link": "https://pod.space/politikrummet/346-s-oppnar-for-sd",
+      "description": "Socialdemokraterna har en ny linje mot SD. Vart är partiet på väg? I studion: Filippa Rogvall, Max V Karlsson, Anette Holmqvist och Viktor Barth-Kron. Producent: Anna Westman Swantesson. Ansvarig utgivare: Klas Granström, Expressen AB.",
+      "pubDate": "2026-12-17T12:43:53Z",
+      "source": "Politikrummet",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "S"
+      ]
+    },
     {
       "title": "Slår det gnistor mellan Bohlin och Dadgostar?",
       "link": "https://pod.space/alskadepolitik/slar-det-gnistor-mellan-bohlin-och-dadgostar",
@@ -552,19 +561,6 @@
       "topics": [
         "M",
         "SD"
-      ]
-    },
-    {
-      "title": "PM Nilsson kritiserar fackets SD-bojkott | Rak höger",
-      "link": "https://pod.space/kvartal/pm-nilsson-kritiserar-fackets-sd-bojkott-rak-hoger",
-      "description": "Fackföreningsrörelsens avståndstagande från Sverigedemokraterna är ”ett enormt misstag”, enligt PM Nilsson. Han kritiserar både oviljan att ha kvalificerade kontakter med partiet och uteslutningen av sverigedemokrater ur fackförbund. Timbro väljer i stället dialog och bjuder in SD:s företrädare. Nilsson menar att det är viktigt för näringslivet att SD hamnar på rätt sida i politiska frågor. Även Centerpartiets plats i den borgerliga gemenskapen diskuteras. Nilsson tror att samarbetet kan gå smärtfritt om partiet tar fasta på företagarintresset, men ser möjliga konflikter om fler kvotflyktingar och ökat bistånd. Ivar Arpi pekar på avståndet mellan partiets borgerliga företrädare och väljare som också står till vänster eller i mitten. Nilsson föreslår att Centerpartiet kan omdefiniera vad mitten betyder.",
-      "pubDate": "2026-12-10T09:00:00Z",
-      "source": "Kvartal",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "SD",
-        "C"
       ]
     }
   ]
