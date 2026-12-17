@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T00:29:56.194563Z",
+  "updated_at": "2026-12-17T06:22:12.581817Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -78,6 +78,18 @@
     }
   ],
   "news": [
+    {
+      "title": "Strömmer: Regeringen har lyssnat om områdesarrest",
+      "link": "https://www.expressen.se/nyheter/politik/strommer-regeringen-har-lyssnat-om-omradesarrest/",
+      "description": "Gunnar Strömmer har lyssnat på S och SD i den heta debatten om områdesarrest. Nu är regeringspartierna överens om att skyndsamt utreda frågan. – Jag vill ta fasta på den breda uppslutningen, säger Strömmer.",
+      "pubDate": "2026-12-17T04:41:41Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M"
+      ]
+    },
     {
       "title": "Zelenskyj dök upp på EU-mötet – åker hem tomhänt",
       "link": "https://www.sverigesradio.se/artikel/9366540",
@@ -168,45 +180,6 @@
       ]
     },
     {
-      "title": "Handelsavtal mellan Indien och EU: ”23 000 svenska jobb”",
-      "link": "https://www.sverigesradio.se/artikel/9366400",
-      "description": "EU och Indien har undertecknat ett omfattande handelsavtal som av båda parter beskrivs som historiskt. Avtalet, som förhandlades klart i januari, ska enligt EU årligen spara in minst 40 miljarder kronor när europeiska företag slipper 97 procent av alla tidigare tullar. ”Indien är extra intressant för ett industriland som Sverige. Kommissionen skissar på runt 23 000 svenska jobb”, säger statsminister Ulf Kristersson (M).",
-      "pubDate": "2026-12-16T16:44:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "Kristersson: Kan bli nytt elstöd i januari",
-      "link": "https://www.sverigesradio.se/artikel/9366414",
-      "description": "Statsminister Ulf Kristersson säger nu att det är klarlagt att flaskhalspengarna får användas till elstöd. Enligt statsministern ska både hushåll och företag få pengar tillbaka, och redan i mitten av januari väntar han besked från Svenska kraftnät om hur det ska gå till i praktiken. Svenska kraftnät har närmare 100 miljarder kronor i outnyttjade flaskhalsintäkter.",
-      "pubDate": "2026-12-16T16:15:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "Kristersson: ”Stora belopp” ska betalas ut",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=96d63ecc-8348-4384-b569-71c8679baa65",
-      "description": "Statsministern om flaskhalsintäkterna",
-      "pubDate": "2026-12-16T15:08:27Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "Regeringsbildning"
-      ]
-    },
-    {
       "title": "S besked: Kan rösta på förslag från SD",
       "link": "https://www.dn.se/sverige/s-besked-kan-rosta-pa-forslag-fran-sd/",
       "description": "Socialdemokraterna ger ett nytt besked om sin oppositionsroll. Om SD lägger förslag som S gillar kan man rösta på dem. – Då är det klart att våra väljare förväntar sig att vi röstar på socialdemokratisk politik, säger gruppledaren Lena Hallengren.",
@@ -267,9 +240,46 @@
       "topics": [
         "SD"
       ]
+    },
+    {
+      "title": "Insändare. Ministern bör läsa på om varför reaktorerna stängdes",
+      "link": "https://www.dn.se/insandare/ministern-bor-lasa-pa-om-varfor-reaktorerna-stangdes/",
+      "description": "INSÄNDARE. Avvecklingen av sex äldre kärnreaktorer hade olika motiv – men har lagt grund för modern kärnkraft. Energiministern bör känna till bakgrunden innan han reflexmässigt skyller på Socialdemokraterna, skriver Peter Hedlin, Beddingestrand.",
+      "pubDate": "2026-12-16T03:50:00Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S"
+      ]
+    },
+    {
+      "title": "DN/Ipsos: Centern rasar efter omsvängningen i regeringsfrågan",
+      "link": "https://www.dn.se/sverige/dn-ipsos-centern-rasar-efter-omsvangningen-i-regeringsfragan/",
+      "description": "Centerpartiet tappar stort i opinionen efter beslutet att ingå i en borgerlig regering. C balanserar nu på riksdagsspärren i DN/Ipsos senaste mätning. – De som har reagerat negativt på C:s vägval har gått till vänstersidan, säger Nicklas Källebring på Ipsos.",
+      "pubDate": "2026-12-15T18:29:18Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C"
+      ]
     }
   ],
   "blogs": [
+    {
+      "title": "Katalys blandar ihop moral med strategi",
+      "link": "https://ledarsidorna.se/katalys-blandar-ihop-moral-med-strategi/",
+      "description": "Tankesmedjan Katalys chefsekonom Max Jerneck förslag att t Socialdemokraterna i opposition bör kunna förhandla med Sverigedemokraterna i enskilda sakfrågor förkastades av flera ledande socialdemokrater åtföljt av hårda ord. Den linje som gäller, där moral sätts före sakpolitiska framgångar, menar bland annat Daniel Suhonen tjänar arbetarväljare bäst. S riskerar att framstå som det parti som prioriterar [&#8230;]",
+      "pubDate": "2026-12-17T04:27:28Z",
+      "source": "Ledarsidorna",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=ledarsidorna.se&sz=64",
+      "sourceType": "blog",
+      "topics": [
+        "S",
+        "SD"
+      ]
+    },
     {
       "title": "Lägg av med testballonger om SD",
       "link": "https://www.dagensarena.se/opinion/lagg-av-med-testballonger-om-sd/",
@@ -341,19 +351,6 @@
       "sourceType": "blog",
       "topics": [
         "KD"
-      ]
-    },
-    {
-      "title": "Konsumentskydd som princip i svensk spelpolitik",
-      "link": "https://ledarsidorna.se/konsumentskydd-som-princip-i-svensk-spelpolitik/",
-      "description": "Få idéer återkommer så ofta i den svenska politiska debatten som tanken att staten har ett ansvar att skydda medborgaren från sig själv. Den dyker upp i diskussionerna om Systembolagets monopol, i reglerna kring tobak och i varje nytt förslag om hur nöjesindustrier ska hållas i schack. När Socialdemokraterna talar om folkhälsa och Centerpartiet om [&#8230;]",
-      "pubDate": "2026-12-07T10:26:44Z",
-      "source": "Ledarsidorna",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=ledarsidorna.se&sz=64",
-      "sourceType": "blog",
-      "topics": [
-        "S",
-        "C"
       ]
     },
     {
