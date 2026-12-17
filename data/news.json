@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T13:33:44.164087Z",
+  "updated_at": "2026-12-17T18:44:10.678891Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,6 +79,67 @@
   ],
   "news": [
     {
+      "title": "Ministern: Skolan ska vara del av vaccinet – inte rekryteringen",
+      "link": "https://www.dn.se/sverige/ministern-skolan-ska-vara-del-av-vaccinet-inte-rekryteringen/",
+      "description": "Utbildningsminister Simona Mohamsson (L) rasar mot hur flera elever i Älvsjö kunde hamna i klorna på Foxtrotnätverket. Nu öppnar hon för nya åtgärder för att stärka tryggheten inom skolan. – Skolan ska vara en del av vaccinet, inte en plattform för rekryteringen.",
+      "pubDate": "2026-12-17T16:53:08Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "L"
+      ]
+    },
+    {
+      "title": "Höga elpriser kan hota Sveriges tillväxt: ”Mycket dåligt”",
+      "link": "https://www.sverigesradio.se/artikel/9367392",
+      "description": "Lågkonjunkturen är över och utsikterna för den svenska ekonomin är goda, enligt en ny prognos från finansdepartementet. Men de höga elpriserna skulle kunna hota tillväxten, enligt finansminister Elisabeth Svantesson (M). ”En långvarig tid med höga elpriser vore mycket, mycket dåligt”, säger Svantesson.",
+      "pubDate": "2026-12-17T16:50:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M"
+      ]
+    },
+    {
+      "title": "Polisen slår till mot kryptorånare: 60-tal gripna",
+      "link": "https://www.sverigesradio.se/artikel/9367385",
+      "description": "Polisen slår till mot misstänkta kryptorån i hela Sverige – ett 60-tal personer har gripits misstänkta för grovt rån eller rånförsök. Enligt polisen är flera av de misstänkta unga människor som ska ha rekryterats via sociala medier. ”Den enda röda tråden är att de är väldigt våldsamma”, säger poliskommissarie Micael Andersson.",
+      "pubDate": "2026-12-17T16:36:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S"
+      ]
+    },
+    {
+      "title": "Intern kritik efter Mattson Wagenius (C) sexköpsutspel",
+      "link": "https://www.sverigesradio.se/artikel/9367370",
+      "description": "Gör sexköp lagligt och tillåt månggifte. Det tycker nya centerpartistiska landsbygsministern Hanna Mattson Wagenius. Hanna Mattson Wagenius vill också legalisera cannabis för att ta bort inkomster för den organiserade brottsligheten, en åsikt som hon drivit i många år. Men kommentarerna möter starka reaktioner inom Centern och från Socialdemokraterna.",
+      "pubDate": "2026-12-17T16:35:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S",
+        "C"
+      ]
+    },
+    {
+      "title": "Svantesson: Sverige lämnar lågkonjunkturen bakom sig",
+      "link": "https://www.svt.se/nyheter/inrikes/svantesson-sverige-lamnar-lagkonjunkturen-bakom-sig",
+      "description": "Sverige har lämnat den långvariga lågkonjunkturen bakom sig, enligt finansminister Elisabeth Svantesson (M).",
+      "pubDate": "2026-12-17T13:47:43Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M"
+      ]
+    },
+    {
       "title": "Kristina Lindquist: Tidö räddar julen – genom att göra barnfamiljer fattigare",
       "link": "https://www.dn.se/kultur/kristina-lindquist-tido-raddar-julen-genom-att-gora-barnfamiljer-fattigare/",
       "description": "Kanske är den symboliska fattigdomen en avgörande ingrediens i den sekulära jultraditionen? I så fall har Tidöregeringens sänkning av socialbidraget gjort sitt för att bevara julens själ, skriver Kristina Lindquist.",
@@ -131,54 +192,6 @@
       "link": "https://www.sverigesradio.se/artikel/9366909",
       "description": "Gör sexköp lagligt och tillåt månggifte. Det tycker nya centerpartistiska landsbygsministern Hanna Matsson Wagenius. Men utspelet möter starka reaktioner inom Centern. Centerpartiets kvinnoförbunds ordförande Mari-Louise Wernersson är starkt kritisk. Partiledaren Elisabeth Thand Ringqvist håller inte heller med.",
       "pubDate": "2026-12-17T11:35:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C"
-      ]
-    },
-    {
-      "title": "Thand Ringqvist (C): ”Vi ska vara ett av världens främsta AI-länder”",
-      "link": "https://www.sverigesradio.se/artikel/9366861",
-      "description": "Under G20 mötet varnade Finlands president Alexander Stubb världens ledare för att en AI-katastrof väntar inom ett halvår. Elisabeth Thand Ringqvist (C) ansvarar för AI-frågor i Sverige och även om hon ser flera risker med AI vill hon inte att regleringen inom EU blir för hård. ”I EU har vi bra reglering, och ibland har vi för tajt reglering. Vi måste ha en bra reglering som gör att vi kan utveckla modeller som är lika skarpa som de som finns i USA och Kina”, säger hon. Hör hela intervjun i P1 Morgon.",
-      "pubDate": "2026-12-17T10:28:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C"
-      ]
-    },
-    {
-      "title": "Thand Ringqvist om väljarflykten: Det var väntat",
-      "link": "https://www.expressen.se/nyheter/politik/thand-ringqvist-om-valjarflykten-det-var-vantat/",
-      "description": "Att hälften av väljarna ser ut att ha övergett Centerpartiet kom inte som någon överraskning, säger partiledaren Elisabeth Thand Ringqvist i en intervju med P1 Morgon .",
-      "pubDate": "2026-12-17T10:11:14Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C"
-      ]
-    },
-    {
-      "title": "M störst i ny mätning – två partier under spärren",
-      "link": "https://www.expressen.se/nyheter/politik/m-storst-i-ny-matning-tva-partier-under-sparren/",
-      "description": "Moderaterna rusar i opinionen – och är nu det största partiet. Det visar en ny mätning från SvD/Demoskop . Samtidigt är två partier under riksdagsspärren.",
-      "pubDate": "2026-12-17T07:46:00Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M"
-      ]
-    },
-    {
-      "title": "Nya landsbygdsministern: Legalisera cannabis",
-      "link": "https://www.sverigesradio.se/artikel/9366610",
-      "description": "Hanna Mattsson Wagenius, ny centerpartistisk landsbygdsminister, säger i P1 morgon att hon tycker att Sverige bör legalisera cannabis. Hon vill också avkriminalisera sexköp. Det tror hon skulle kunna stärka den utsatta gruppen kvinnor som säljer sex. Hon vill även tillåta polygami, alltså månggifte. Men ingen av dessa frågor drivs av regering.",
-      "pubDate": "2026-12-17T07:09:00Z",
       "source": "Sveriges Radio",
       "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
       "sourceType": "news",
@@ -246,20 +259,6 @@
       "sourceType": "news",
       "topics": [
         "S"
-      ]
-    },
-    {
-      "title": "Spelare vann 300 000 kronor efter att ha satsat på Kristersson som statsminister",
-      "link": "https://www.dn.se/sverige/spelare-vann-300-000-kronor-efter-att-ha-satsat-pa-kristersson-som-statsminister/",
-      "description": "Flera personer tjänade stora summor pengar på att Ulf Kristersson återvaldes som statsminister. En anonym vinnare kammade hem 300 000 kronor på bettingsajten Polymarket. Kontot var helt nystartat och började satsa pengar bara timmarna innan Jimmie Åkessons dramatiska besked om att släppa fram en Kristersson-regering.",
-      "pubDate": "2026-12-16T10:50:34Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "SD",
-        "Regeringsbildning"
       ]
     }
   ],
@@ -376,6 +375,18 @@
     }
   ],
   "podcasts": [
+    {
+      "title": "Kvartal Idag: M-analytiker: Bara inbördeskrig kan stoppa S",
+      "link": "https://pod.space/kvartal/kvartal-idag-m-analytiker-bara-inbordeskrig-kan-stoppa-s",
+      "description": "Moderaterna kan ha nått toppen. Nytt elstöd –&nbsp;då betalas det ut. Minister är för månggifte –&nbsp;kritiseras. Och Ozempic efterfrågas i Gaza. Programledare: Nathalie Rothschild.",
+      "pubDate": "2026-12-17T14:49:40Z",
+      "source": "Kvartal",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "M"
+      ]
+    },
     {
       "title": "346. S öppnar för SD",
       "link": "https://pod.space/politikrummet/346-s-oppnar-for-sd",
@@ -548,19 +559,6 @@
       "sourceType": "podcast",
       "topics": [
         "M"
-      ]
-    },
-    {
-      "title": "344. Då kan S och SD göra upp",
-      "link": "https://pod.space/politikrummet/344-da-kan-s-och-sd-gora-upp",
-      "description": "Sverigedemokraterna sträcker ut en hand till de rödgröna – hur säkert sitter Ulf Kristersson? I riksdagsstudion: Filippa Rogvall, Max V Karlsson och Viktor Barth-Kron. Producent: Anna Westman Swantesson. Ansvarig utgivare: Karin Olsson, Expressen AB",
-      "pubDate": "2026-12-10T13:04:39Z",
-      "source": "Politikrummet",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "M",
-        "SD"
       ]
     }
   ]
