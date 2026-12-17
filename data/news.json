@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T18:29:47.487641Z",
+  "updated_at": "2026-12-17T00:29:56.194563Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,6 +79,95 @@
   ],
   "news": [
     {
+      "title": "Zelenskyj dök upp på EU-mötet – åker hem tomhänt",
+      "link": "https://www.sverigesradio.se/artikel/9366540",
+      "description": "EU:s beslut om 45 miljarder euro i långsiktigt lån till Ukraina nästa år skjuts upp när förhandlingarna om långtidsbudgeten flyttas fram. Slovakien, Tjeckien och Ungern vägrar bidra till stödet, vilket väcker kritik från statsminister Ulf Kristersson. ”Jag kommer inte stå här och säga; om andra inte gör sitt, så kommer vi att kompensera det. Den vägen är farlig att gå”, säger Kristersson.",
+      "pubDate": "2026-12-16T21:43:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M",
+        "Regeringsbildning"
+      ]
+    },
+    {
+      "title": "SKR varnar för urholkade statsbidrag: ”Sluta smygförstatliga”",
+      "link": "https://www.sverigesradio.se/artikel/9366005",
+      "description": "Sveriges kommuner och regioner väntas få mer skattepengar nästa. Men enligt SKR hänger inte de statliga bidragen med när priser och löner stiger, och den utdragna regeringsbildningen och sena budgetbesked gör läget osäkert. I en ny rapport, som presenterades under onsdagen, räknar SKR med att de generella statsbidragen har urholkats med motsvarande 24 miljarder kronor sedan 2022. Anders Henriksson, socialdemokrat och SKR:s ordförande, vill se mer långsiktiga pengar från staten, men samtidigt mindre inblandning: ”Det skulle skapa en jätteviktig stabilitet för oss”, säger han.",
+      "pubDate": "2026-12-16T21:09:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S",
+        "Regeringsbildning"
+      ]
+    },
+    {
+      "title": "Kristersson: De kidnappar Ukraina",
+      "link": "https://www.dn.se/varlden/kristersson-de-kidnappar-ukraina/",
+      "description": "Den svenska irritationen är stor över de EU-länder – främst Ungern – som inte vill vara med och stötta ett nytt lån till Ukraina. – De kidnappar oss och de kidnappar Ukraina, säger statsminister Ulf Kristersson (M).",
+      "pubDate": "2026-12-16T20:09:23Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M",
+        "Regeringsbildning"
+      ]
+    },
+    {
+      "title": "Kristersson: De kidnappar Ukraina",
+      "link": "https://www.expressen.se/nyheter/sverige/kristersson-de-kidnappar-ukraina/",
+      "description": "Den svenska irritationen är stor över de EU-länder – främst Ungern – som inte vill vara med och stötta ett nytt lån till Ukraina. – De kidnappar oss och de kidnappar Ukraina, säger statsminister Ulf Kristersson (M).",
+      "pubDate": "2026-12-16T20:09:09Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M",
+        "Regeringsbildning"
+      ]
+    },
+    {
+      "title": "Majoritet i riksdagen vill sänka elskatten – SD vill ”gå hela vägen”",
+      "link": "https://www.svt.se/nyheter/inrikes/majoritet-i-riksdagen-vill-sanka-elskatten-sd-vill-ga-hela-vagen",
+      "description": "Sex av åtta riksdagspartier vill sänka elskatten, uppger de i SVT:s enkät. Men Socialdemokraterna och Centerpartiet tvekar. – Vi vill ta bort elskatten. Vi tycker inte att man ska behöva betala skatt för att värma upp sitt hus, säger Henrik Vinge (SD).",
+      "pubDate": "2026-12-16T18:42:53Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S",
+        "C"
+      ]
+    },
+    {
+      "title": "Dadgostar: ”Det mest bedrägliga jag upplevt”",
+      "link": "https://www.dn.se/sverige/dadgostar-det-mest-bedragliga-jag-upplevt/",
+      "description": "Vänsterpartiet höll vad man lovat sina egna väljare. Så försvarar Nooshi Dadgostar sitt orubbliga krav på ministerposter och hon ser ingen anledning att ompröva den strategin till nästa val. Hennes dom över Centern är hård. – Ett oerhört svek, säger V-ledaren.",
+      "pubDate": "2026-12-16T18:34:53Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "V"
+      ]
+    },
+    {
+      "title": "Kristerssons ilska mot Lavrov: ”Stötande”",
+      "link": "https://www.expressen.se/nyheter/sverige/kristerssons-ilska-mot-lavrov-stotande/",
+      "description": "Rysslands utrikesminister Sergej Lavrov kallade Ukraina för ”nazistregim”. Sen gick han på galamiddag och festade ihop med Marco Rubio och Elon Musk. – Jag tycker att det är stötande, säger Ulf Kristersson (M).",
+      "pubDate": "2026-12-16T18:30:38Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M"
+      ]
+    },
+    {
       "title": "Handelsavtal mellan Indien och EU: ”23 000 svenska jobb”",
       "link": "https://www.sverigesradio.se/artikel/9366400",
       "description": "EU och Indien har undertecknat ett omfattande handelsavtal som av båda parter beskrivs som historiskt. Avtalet, som förhandlades klart i januari, ska enligt EU årligen spara in minst 40 miljarder kronor när europeiska företag slipper 97 procent av alla tidigare tullar. ”Indien är extra intressant för ett industriland som Sverige. Kommissionen skissar på runt 23 000 svenska jobb”, säger statsminister Ulf Kristersson (M).",
@@ -115,30 +204,6 @@
       "topics": [
         "M",
         "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "Carvalho (S) nobbar SD:s deadline: ”Politisk teater”",
-      "link": "https://www.expressen.se/nyheter/politik/carvalho-s-nobbar-sds-deadline-politisk-teater/",
-      "description": "Sverigedemokraterna har satt upp en deadline för S om att göra upp för att öka tryggheten för hotade kvinnor. Teresa Carvalho (S) ifrågasätter om SD har förstått hur riksdagen fungerar, och säger: –&nbsp;Det här är bara politisk teater.",
-      "pubDate": "2026-12-16T13:43:29Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "SD"
-      ]
-    },
-    {
-      "title": "S besked: Kan rösta på förslag från SD",
-      "link": "https://www.expressen.se/nyheter/politik/s-besked-kan-rosta-pa-forslag-fran-sd/",
-      "description": "Socialdemokraterna ger ett nytt besked om sin oppositionsroll. Om SD lägger förslag som S gillar kan man rösta på dem. – Då är det klart att våra väljare förväntar sig att vi röstar på socialdemokratisk politik, säger gruppledaren Lena Hallengren.",
-      "pubDate": "2026-12-16T13:41:26Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S"
       ]
     },
     {
@@ -192,18 +257,6 @@
       ]
     },
     {
-      "title": "Kokalari (M): Europa måste vara i framkant med AI",
-      "link": "https://www.sverigesradio.se/artikel/9365747",
-      "description": "Arba Kokalari, EU-parlamentariker för Moderaterna som varit chefsförhandlare för parlamentets arbete med AI-lagstiftning , välkomnar samtalen som nu förs på global nivå. Europa har enligt Kokolari fokuserat väldigt mycket på reglering och riskhantering. Hon menar att det är en utmaning att samtidigt vara med och leda inom AI. ”För ska vi vara en stor spelare globalt så måste vi också kunna vara i framkant när det gäller den nya tekniken. Det är ingen i världen som kommer lyssna på Europa om inte vi också är i teknisk framkant” säger hon.",
-      "pubDate": "2026-12-16T07:48:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M"
-      ]
-    },
-    {
       "title": "Bengt Ohlsson: Fixeringen vid Sverigedemokraterna är typiskt svensk självgodhet",
       "link": "https://www.dn.se/kultur/bengt-ohlsson-fixeringen-vid-sverigedemokraterna-ar-typiskt-svensk-sjalvgodhet/",
       "description": "Det finns fortfarande politiker som försöker övertyga sig själva om att de kommer börja heila mitt i natten om de skakat hand med en sverigedemokrat. Men kanske är vänsterns besatthet av SD ett uttryck för en panisk skräck för SD:aren i dem själva, skriver Bengt Ohlsson.",
@@ -214,57 +267,21 @@
       "topics": [
         "SD"
       ]
-    },
+    }
+  ],
+  "blogs": [
     {
-      "title": "Insändare. Ministern bör läsa på om varför reaktorerna stängdes",
-      "link": "https://www.dn.se/insandare/ministern-bor-lasa-pa-om-varfor-reaktorerna-stangdes/",
-      "description": "INSÄNDARE. Avvecklingen av sex äldre kärnreaktorer hade olika motiv – men har lagt grund för modern kärnkraft. Energiministern bör känna till bakgrunden innan han reflexmässigt skyller på Socialdemokraterna, skriver Peter Hedlin, Beddingestrand.",
-      "pubDate": "2026-12-16T03:50:00Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
+      "title": "Lägg av med testballonger om SD",
+      "link": "https://www.dagensarena.se/opinion/lagg-av-med-testballonger-om-sd/",
+      "description": "Inga skäl att samarbeta med parti som vill både Socialdemokratin och Sverige illa. Inlägget Lägg av med testballonger om SD dök först upp på Dagens Arena .",
+      "pubDate": "2026-12-17T00:28:04Z",
+      "source": "Dagens Arena",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dagensarena.se&sz=64",
+      "sourceType": "blog",
       "topics": [
         "S"
       ]
     },
-    {
-      "title": "DN/Ipsos: Centern rasar efter omsvängningen i regeringsfrågan",
-      "link": "https://www.dn.se/sverige/dn-ipsos-centern-rasar-efter-omsvangningen-i-regeringsfragan/",
-      "description": "Centerpartiet tappar stort i opinionen efter beslutet att ingå i en borgerlig regering. C balanserar nu på riksdagsspärren i DN/Ipsos senaste mätning. – De som har reagerat negativt på C:s vägval har gått till vänstersidan, säger Nicklas Källebring på Ipsos.",
-      "pubDate": "2026-12-15T18:29:18Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C"
-      ]
-    },
-    {
-      "title": "”Svagt opinionsstöd kan vara räddningen för partiledningen i C”",
-      "link": "https://www.svt.se/nyheter/inrikes/svagt-opinionsstod-kan-vara-raddningen-for-partiledningen-i-c",
-      "description": "När vi nu summerar den politiska hösten är Centerpartiet den stora förloraren i opinionen. Med ett opinionsstöd under riksdagsspärren är ett extraval inget attraktivt alternativ för C. Därför kan nya svaga mätningar paradoxalt nog vara räddningen för partiledningen och Elisabeth Thand Ringqvist.",
-      "pubDate": "2026-12-15T16:18:29Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C"
-      ]
-    },
-    {
-      "title": "C vänder – går med på att bygga ut kärnkraft",
-      "link": "https://www.dn.se/sverige/c-vander-gar-med-pa-att-bygga-ut-karnkraft/",
-      "description": "Centerpartiet köper förra regeringens kärnkraftspolitik. Men vilket genomslag C får för sin egen energipolitik återstår att se. – Vi får återkomma till vad det innebär för exempelvis havsvinden och andra kraftslag, säger Rickard Nordin (C), energipolitisk talesperson.",
-      "pubDate": "2026-12-15T16:15:02Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C"
-      ]
-    }
-  ],
-  "blogs": [
     {
       "title": "Tyska högerextremister tar makten",
       "link": "https://www.dagensarena.se/innehall/tyska-hogerextremister-tar-makten/",
@@ -275,18 +292,6 @@
       "sourceType": "blog",
       "topics": [
         "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "Jag glömmer aldrig Thand Ringqvists svar om arbetarklassen",
-      "link": "https://www.dagensarena.se/opinion/jag-glommer-aldrig-thand-ringqvists-svar-om-arbetarklassen/",
-      "description": "Att backa från saker man sagt tidigare tycks vara en centerpartistisk paradgren. Inlägget Jag glömmer aldrig Thand Ringqvists svar om arbetarklassen dök först upp på Dagens Arena .",
-      "pubDate": "2026-12-14T00:55:50Z",
-      "source": "Dagens Arena",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dagensarena.se&sz=64",
-      "sourceType": "blog",
-      "topics": [
-        "C"
       ]
     },
     {
