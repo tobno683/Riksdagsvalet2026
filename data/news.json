@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T01:50:47.529806Z",
+  "updated_at": "2026-12-18T07:26:26.826238Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,6 +79,71 @@
   ],
   "news": [
     {
+      "title": "Thand Ringqvist: Lyckats hålla SD borta från regering",
+      "link": "https://www.expressen.se/nyheter/politik/thand-ringqvist-lyckats-halla-sd-borta-fran-regering/",
+      "description": "I regeringskampen gick C så långt att erbjuda V statssekreterarroller.&nbsp; Det säger Elisabeth Thand Ringqvist till DN –&nbsp;och menar att det viktigaste var att hålla SD utanför regeringen. –&nbsp;Det har vi lyckats med.",
+      "pubDate": "2026-12-18T06:25:26Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C"
+      ]
+    },
+    {
+      "title": "C-ledaren: ”Jag sålde tydligen min själ på Tradera”",
+      "link": "https://www.dn.se/sverige/c-ledaren-jag-salde-tydligen-min-sjal-pa-tradera/",
+      "description": "Centerpartiet rasar i opinionen efter en uppslitande höst. Men nytillträdda vice statsministern Elisabeth Thand Ringqvist tycker att hon hela tiden har varit öppen med att hon kunde tänka sig Ulf Kristersson som statsminister. – Alla lyssnade inte på mig när jag sa att vi kunde sitta i regering med allting från MP till M, säger hon.",
+      "pubDate": "2026-12-18T05:01:36Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M",
+        "C",
+        "Regeringsbildning"
+      ]
+    },
+    {
+      "title": "Johannes Klenell: Simona Mohamsson är drottning av en rökruta där ingen vill vara",
+      "link": "https://www.dn.se/kultur/johannes-klenell-simona-mohamsson-ar-drottning-av-en-rokruta-dar-ingen-vill-vara/",
+      "description": "Mindre snack om skolan, mer om dansk populism och kylda drycker på Systemet. Efter valet fortsätter Liberalerna att sälja sina värderingar till reapris. Är det verkligen rimliga signaler till landets gymnasieelever, undrar Johannes Klenell.",
+      "pubDate": "2026-12-18T04:41:01Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "L"
+      ]
+    },
+    {
+      "title": "Ledare: S-utspelet kan förändra svensk politik i grunden",
+      "link": "https://www.dn.se/ledare/s-utspelet-kan-forandra-svensk-politik-i-grunden/",
+      "description": "Socialdemokraternas gruppledare Lena Hallengren sa att hennes parti kan rösta på SD:s förslag – och möttes av en gäspning.",
+      "pubDate": "2026-12-18T04:35:33Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S"
+      ]
+    },
+    {
+      "title": "Centerns kvinnoförbund växer i protest mot egna partiet",
+      "link": "https://www.sverigesradio.se/artikel/9366201",
+      "description": "Flera lokala toppolitiker har gått ur Centerpartiet men är kvar i partiets kvinnoförbund. Det i protest mot att partiet sitter i en regering med stöd av Sverigedemokraterna. Kvinnoförbundet växer och har fått ett 50-tal nya medlemmar. Förbundet vill ha mer socialliberal politik och samarbete med Socialdemokraterna och Miljöpartiet. ”Vi har ju blivit en lunga för dem som vill vara kvar i centerrörelsen men markera mot partiet”, säger kvinnoförbundets ordförande Mari-Louise Wernersson.",
+      "pubDate": "2026-12-18T03:11:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S",
+        "SD",
+        "C",
+        "MP"
+      ]
+    },
+    {
       "title": "Jenny Andersson: Jag är så sjukt trött på jakten på Magdamoderater",
       "link": "https://www.dn.se/kultur/jenny-andersson-jag-ar-sa-sjukt-trott-pa-jakten-pa-magdamoderater/",
       "description": "Socialdemokraterna har ältat sina förlorade visioner i 30 år. Det är dags att släppa drömmen om det gamla masspartiet – framtiden är en räcka problem som kräver sossepolitik. Men kanske är det inte längre S som är svaret, skriver Jenny Andersson.",
@@ -116,31 +181,6 @@
       ]
     },
     {
-      "title": "Polisen slår till mot kryptorånare: 60-tal gripna",
-      "link": "https://www.sverigesradio.se/artikel/9367385",
-      "description": "Polisen slår till mot misstänkta kryptorån i hela Sverige – ett 60-tal personer har gripits misstänkta för grovt rån eller rånförsök. Enligt polisen är flera av de misstänkta unga människor som ska ha rekryterats via sociala medier. ”Den enda röda tråden är att de är väldigt våldsamma”, säger poliskommissarie Micael Andersson.",
-      "pubDate": "2026-12-17T16:36:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S"
-      ]
-    },
-    {
-      "title": "Intern kritik efter Mattson Wagenius (C) sexköpsutspel",
-      "link": "https://www.sverigesradio.se/artikel/9367370",
-      "description": "Gör sexköp lagligt och tillåt månggifte. Det tycker nya centerpartistiska landsbygsministern Hanna Mattson Wagenius. Hanna Mattson Wagenius vill också legalisera cannabis för att ta bort inkomster för den organiserade brottsligheten, en åsikt som hon drivit i många år. Men kommentarerna möter starka reaktioner inom Centern och från Socialdemokraterna.",
-      "pubDate": "2026-12-17T16:35:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S",
-        "C"
-      ]
-    },
-    {
       "title": "Svantesson: Sverige lämnar lågkonjunkturen bakom sig",
       "link": "https://www.svt.se/nyheter/inrikes/svantesson-sverige-lamnar-lagkonjunkturen-bakom-sig",
       "description": "Sverige har lämnat den långvariga lågkonjunkturen bakom sig, enligt finansminister Elisabeth Svantesson (M).",
@@ -162,30 +202,6 @@
       "sourceType": "news",
       "topics": [
         "MP"
-      ]
-    },
-    {
-      "title": "Bohlin (M) vill återbetala elmiljarder till hushåll och företag",
-      "link": "https://www.sverigesradio.se/artikel/9367055",
-      "description": "Efter ett möte med Socialdemokraternas energipolitiske talesperson Fredrik Olovsson säger energiminister Carl-Oskar Bohlin (M) att en del av flaskhalsintäkterna som finns hos Svenska kraftnät sannolikt kan återbetalas. Det handlar om substantiella belopp, enligt ministern. Han kan dock inte ge mer exakta besked om när och hur, eller efter vilka kriterier, en del av avgifterna kan återbetalas.",
-      "pubDate": "2026-12-17T12:55:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S"
-      ]
-    },
-    {
-      "title": "Därför petade S Peter Hultqvist",
-      "link": "https://www.expressen.se/podcast/politikrummet-1/darfor-petade-s-peter-hultqvist/",
-      "description": "Socialdemokraterna har en ny linje mot SD. Vart är partiet på väg? Och vad innebär petningen av Peter Hultqvist? Lyssna på ”Politikrummet”.",
-      "pubDate": "2026-12-17T12:53:31Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S"
       ]
     },
     {
@@ -248,20 +264,6 @@
       "sourceType": "news",
       "topics": [
         "S"
-      ]
-    },
-    {
-      "title": "Spelare vann 300 000 kronor efter att ha satsat på Kristersson som statsminister",
-      "link": "https://www.dn.se/sverige/spelare-vann-300-000-kronor-efter-att-ha-satsat-pa-kristersson-som-statsminister/",
-      "description": "Flera personer tjänade stora summor pengar på att Ulf Kristersson återvaldes som statsminister. En anonym vinnare kammade hem 300 000 kronor på bettingsajten Polymarket. Kontot var helt nystartat och började satsa pengar bara timmarna innan Jimmie Åkessons dramatiska besked om att släppa fram en Kristersson-regering.",
-      "pubDate": "2026-12-16T10:50:34Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "SD",
-        "Regeringsbildning"
       ]
     }
   ],
