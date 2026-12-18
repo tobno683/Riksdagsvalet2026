@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T07:26:26.826238Z",
+  "updated_at": "2026-12-18T14:10:27.214597Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,15 +79,42 @@
   ],
   "news": [
     {
-      "title": "Thand Ringqvist: Lyckats hålla SD borta från regering",
-      "link": "https://www.expressen.se/nyheter/politik/thand-ringqvist-lyckats-halla-sd-borta-fran-regering/",
-      "description": "I regeringskampen gick C så långt att erbjuda V statssekreterarroller.&nbsp; Det säger Elisabeth Thand Ringqvist till DN –&nbsp;och menar att det viktigaste var att hålla SD utanför regeringen. –&nbsp;Det har vi lyckats med.",
-      "pubDate": "2026-12-18T06:25:26Z",
+      "title": "L-toppen: Staten ska inte äga Stegra",
+      "link": "https://www.expressen.se/nyheter/politik/l-toppen-staten-ska-inte-aga-stegra/",
+      "description": "Staten är på väg att gå in i det krisande stålbolaget Stegra, uppger källor för DI. Men regeringen är oense och Liberalerna ställer sig helt emot ett statligt ägande. – Det vore ett misstag, säger L-toppen Johan Britz (L).",
+      "pubDate": "2026-12-18T13:13:41Z",
       "source": "Expressen",
       "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
       "sourceType": "news",
       "topics": [
-        "C"
+        "L"
+      ]
+    },
+    {
+      "title": "SD och L står inte bakom statlig investering i Stegra",
+      "link": "https://www.sverigesradio.se/artikel/9368038",
+      "description": "Staten kan komma att gå in som storägare i det krisande stålbolaget Stegra, skriver tidningen Dagens Industri . Enligt tidningen visar en extern utvärdering att staten riskerar att förlora mer pengar på en konkurs än om de stöttar bolaget ekonomiskt. Socialdemokraterna är positiva till ett utökat statligt stöd medan både Sverigedemokraterna och Liberalerna är kritiska till att stötta Stegra. ”De uppgifterna som förekommer i media om det är felaktiga. Det bästa hade varit att staten inte hade något engagemang alls. Men inget ökat engagemang i Stegra kan vi okeja så som det ser ut idag” säger Martin Kinnunen, näringspolitisk talesperson för Sverigedemokraterna.",
+      "pubDate": "2026-12-18T12:33:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S",
+        "SD",
+        "L"
+      ]
+    },
+    {
+      "title": "Magdalena Andersson: V-ledningens krav gjorde att förhandlingarna kraschade",
+      "link": "https://www.dn.se/sverige/magdalena-andersson-v-ledningens-krav-gjorde-att-forhandlingarna-kraschade/",
+      "description": "Magdalena Andersson lägger stor skuld på Vänsterpartiet för att hon inte lyckades bilda en regering. – Jag kan konstatera att Vänsterpartiets ultimativa krav ledde till en högerregering. Och det är inte aktuellt att ompröva relationen till SD, enligt S-ledaren.",
+      "pubDate": "2026-12-18T11:29:21Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S",
+        "V"
       ]
     },
     {
@@ -169,18 +196,6 @@
       ]
     },
     {
-      "title": "Höga elpriser kan hota Sveriges tillväxt: ”Mycket dåligt”",
-      "link": "https://www.sverigesradio.se/artikel/9367392",
-      "description": "Lågkonjunkturen är över och utsikterna för den svenska ekonomin är goda, enligt en ny prognos från finansdepartementet. Men de höga elpriserna skulle kunna hota tillväxten, enligt finansminister Elisabeth Svantesson (M). ”En långvarig tid med höga elpriser vore mycket, mycket dåligt”, säger Svantesson.",
-      "pubDate": "2026-12-17T16:50:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M"
-      ]
-    },
-    {
       "title": "Svantesson: Sverige lämnar lågkonjunkturen bakom sig",
       "link": "https://www.svt.se/nyheter/inrikes/svantesson-sverige-lamnar-lagkonjunkturen-bakom-sig",
       "description": "Sverige har lämnat den långvariga lågkonjunkturen bakom sig, enligt finansminister Elisabeth Svantesson (M).",
@@ -243,27 +258,15 @@
       ]
     },
     {
-      "title": "S besked: Kan rösta på förslag från SD",
-      "link": "https://www.dn.se/sverige/s-besked-kan-rosta-pa-forslag-fran-sd/",
-      "description": "Socialdemokraterna ger ett nytt besked om sin oppositionsroll. Om SD lägger förslag som S gillar kan man rösta på dem. – Då är det klart att våra väljare förväntar sig att vi röstar på socialdemokratisk politik, säger gruppledaren Lena Hallengren.",
-      "pubDate": "2026-12-16T12:58:07Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "title": "”Svagt opinionsstöd kan vara räddningen för partiledningen i C”",
+      "link": "https://www.svt.se/nyheter/inrikes/svagt-opinionsstod-kan-vara-raddningen-for-partiledningen-i-c",
+      "description": "När vi nu summerar den politiska hösten är Centerpartiet den stora förloraren i opinionen. Med ett opinionsstöd under riksdagsspärren är ett extraval inget attraktivt alternativ för C. Därför kan nya svaga mätningar paradoxalt nog vara räddningen för partiledningen och Elisabeth Thand Ringqvist.",
+      "pubDate": "2026-12-15T16:18:29Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
       "sourceType": "news",
       "topics": [
-        "S"
-      ]
-    },
-    {
-      "title": "Kanotisten hyllas efter rekordåret: ”Viktigt att få komma in och synas”",
-      "link": "https://www.dn.se/sport/kanotisten-hyllas-efter-rekordaret-viktigt-att-fa-komma-in-och-synas/",
-      "description": "Efter en rekordsäsong är Melina Andersson den mest meriterade svenska kanotisten i VM-sammanhang. Nu kan hon bli den första att vinna titeln Årets kvinnliga idrottare på Idrottsgalan 18 januari. – Det visar att en prestation inom kanot faktiskt också betyder någonting, säger hon.",
-      "pubDate": "2026-12-16T12:05:40Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S"
+        "C"
       ]
     }
   ],
@@ -392,6 +395,48 @@
     }
   ],
   "podcasts": [
+    {
+      "title": "C-ministern vill legalisera cannabis | Ivar Arpi och Jörgen Huitfeldt",
+      "link": "https://pod.space/kvartal/c-ministern-vill-legalisera-cannabis-ivar-arpi-och-jorgen-huitfeldt",
+      "description": "En minister från Centerpartiet vill se en legalisering av cannabis. Utspelet aktualiserar frågan om den svenska narkotikapolitikens framtid. Vad skulle en legalisering innebära för Sverige? Vilka är de politiska förutsättningarna och vilka argument finns för och emot en förändring? Ivar Arpi och Jörgen Huitfeldt diskuterar ministerns utspel och debatten om svensk narkotikapolitik.",
+      "pubDate": "2026-12-18T14:00:00Z",
+      "source": "Kvartal",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "C"
+      ]
+    },
+    {
+      "title": "Fredagsintervjun: C måste öppna för budgetsamarbete med SD",
+      "link": "https://pod.space/kvartal/fredagsintervjun-c-maste-oppna-for-budgetsamarbete-med-sd",
+      "description": "Anders Borg, tidigare finansminister och ordförande i LKAB, intervjuas av Magnus Thorén. Centerpartiet måste acceptera ett mer ordnat budgetsamarbete Sverigedemokraterna. Annars kan ett extra val vara att föredra, menar Anders Borg. Varför det? När han själv lämnade politiken 2014 var han “tom i alla delarna”. Men nu säger Borg att han skulle ta en rak fråga från statsministern om en återkomst i topp-politiken “på väldigt stort allvar”. Vilka reformer skulle han i så fall vilja driva? På vilket sätt är tillverkning av europeiska standardbilar redan “en död idé” och varför är han inte oroad för en AI-apokalyps?",
+      "pubDate": "2026-12-18T11:50:00Z",
+      "source": "Kvartal",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "SD",
+        "C",
+        "Regeringsbildning"
+      ]
+    },
+    {
+      "title": "Moderaterna är störst i ny mätning – vad har hänt? | Ivar Arpi och Jörgen Huitfeldt",
+      "link": "https://pod.space/kvartal/moderaterna-ar-storst-i-ny-matning-vad-har-hant-ivar-arpi-och-jorgen-huitfeldt",
+      "description": "Moderaterna fortsätter att växa i opinionen efter regeringsbildningen. I Aftonbladet/Demoskops senaste opinionsmätning får partiet 27 procent, medan Socialdemokraterna backar till 25,9 procent. Även i Novus två senaste mätningar är Moderaterna större än Socialdemokraterna – något som inte hänt sedan årsskiftet 2011/2012. Vad ligger bakom Moderaternas framgångar? Vilken betydelse har missnöjet med Magdalena Andersson och Moderaternas ökade avstånd till Sverigedemokraterna? Ivar Arpi och Jörgen Huitfeldt diskuterar det nya opinionsläget och vad det kan betyda för svensk politik framöver.",
+      "pubDate": "2026-12-18T08:09:14Z",
+      "source": "Kvartal",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "S",
+        "M",
+        "SD",
+        "Opinion",
+        "Regeringsbildning"
+      ]
+    },
     {
       "title": "Kvartal Idag: M-analytiker: Bara inbördeskrig kan stoppa S",
       "link": "https://pod.space/kvartal/kvartal-idag-m-analytiker-bara-inbordeskrig-kan-stoppa-s",
@@ -540,41 +585,6 @@
       "sourceType": "podcast",
       "topics": [
         "S",
-        "M"
-      ]
-    },
-    {
-      "title": "Fredagsintervjun: Då försvinner saker som är fundamentalt svenska",
-      "link": "https://pod.space/kvartal/fredagsintervjun-da-forsvinner-saker-som-ar-fundamentalt-svenska",
-      "description": "Integrations- och jämställdhetsminister Romina Pourmokhtari intervjuas av Jörgen Huitfeldt. Hon har hunnit bli 31 år och är redan inne på sin andra mandatperiod som minister. Som klimatminister fick hon ofta utstå hård kritik men är själv nöjd med sin insats. Frågan är om hon nu går ur askan i elden när hon får ansvar för integration och jämställdhet? Samtidigt är manöverutrymmet i en sådan position begränsat. Så hur ska hon bli mer än en \"pratminister\" och faktiskt göra konkret skillnad?",
-      "pubDate": "2026-12-11T11:50:00Z",
-      "source": "Kvartal",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
-      "sourceType": "podcast",
-      "topics": []
-    },
-    {
-      "title": "Måste liberaler vara emot SD? | Rak höger",
-      "link": "https://pod.space/kvartal/maste-liberaler-vara-emot-sd-rak-hoger",
-      "description": "Invandringen får definiera svensk liberalism, invänder PM Nilsson. Han pekar också på Dagens Nyheters motstånd mot Sverigedemokraterna. Synen på SD tycks avgöra vem tidningen räknar som liberal, menar han. Den som tycker annorlunda får i hans beskrivning beskedet: ”då är du inte liberal”. Samtidigt ser Nilsson ”starka liberala inslag i SD”, särskilt i de ekonomiska frågorna. Han lyfter fram fritt företagande, äganderätt och friheten att disponera sin lön. Ivar Arpi menar att SD närmar sig borgerligheten utan att vara ett borgerligt parti. Nilsson återger också Jimmie Åkessons invändning: SD är för likt Moderaterna.",
-      "pubDate": "2026-12-10T17:00:00Z",
-      "source": "Kvartal",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "M",
-        "SD"
-      ]
-    },
-    {
-      "title": "Är det här regeringen som inte kan misslyckas?",
-      "link": "https://pod.space/alskadepolitik/ar-det-har-regeringen-som-inte-kan-misslyckas",
-      "description": "I valrörelsen fanns inte dagens regeringskvartett som alternativ. Betyder det att Ulf Kristerssons lag har fått ett frikort att överraska?",
-      "pubDate": "2026-12-10T15:44:21Z",
-      "source": "Älskade politik",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
         "M"
       ]
     }
