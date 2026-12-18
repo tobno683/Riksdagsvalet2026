@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T22:36:44.937334Z",
+  "updated_at": "2026-12-18T01:50:47.529806Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -266,6 +266,18 @@
     }
   ],
   "blogs": [
+    {
+      "title": "Sverigedemokraternas kluvna tunga",
+      "link": "https://www.dagensarena.se/opinion/sverigedemokraternas-kluvna-tunga/",
+      "description": "Är det bara snack om ökat stöd till folkbildningen? Inlägget Sverigedemokraternas kluvna tunga dök först upp på Dagens Arena .",
+      "pubDate": "2026-12-18T00:29:44Z",
+      "source": "Dagens Arena",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dagensarena.se&sz=64",
+      "sourceType": "blog",
+      "topics": [
+        "SD"
+      ]
+    },
     {
       "title": "Katalys blandar ihop moral med strategi",
       "link": "https://ledarsidorna.se/katalys-blandar-ihop-moral-med-strategi/",
