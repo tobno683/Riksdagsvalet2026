@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T14:10:27.214597Z",
+  "updated_at": "2026-12-18T19:05:28.476611Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,15 +79,64 @@
   ],
   "news": [
     {
-      "title": "L-toppen: Staten ska inte äga Stegra",
-      "link": "https://www.expressen.se/nyheter/politik/l-toppen-staten-ska-inte-aga-stegra/",
-      "description": "Staten är på väg att gå in i det krisande stålbolaget Stegra, uppger källor för DI. Men regeringen är oense och Liberalerna ställer sig helt emot ett statligt ägande. – Det vore ett misstag, säger L-toppen Johan Britz (L).",
-      "pubDate": "2026-12-18T13:13:41Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "title": "Politikreportern om regeringens oenighet kring Stegra",
+      "link": "https://www.sverigesradio.se/artikel/9368459",
+      "description": "Inom regeringen råder det en viss oenighet kring frågan om statens ska gå in som storägare i det krisande stålbolaget Stegra, Liberalerna säger nej till statligt ägande. Sverigedemokraterna hävdar att man inte har kommit överens med regeringen om pengar till Stegra. Skulle det handla om att gå in som ägare så är det miljardutgifter för staten som måste tas via en budget. S har varit mer positiva än SD men många har sett SD som det sannolika långsiktiga stödet för regeringens ekonomiska politik, säger politikreporter Mats Eriksson.",
+      "pubDate": "2026-12-18T17:36:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
       "sourceType": "news",
       "topics": [
+        "SD",
         "L"
+      ]
+    },
+    {
+      "title": "Tomas Ramberg: Ingen självrannsakan hos Andersson",
+      "link": "https://www.dn.se/sverige/tomas-ramberg-ingen-sjalvrannsakan-hos-andersson/",
+      "description": "S-ledaren Magdalena Andersson har redan ruskat av sig höstens historiska misslyckande. Allt var Vänsterpartiets fel och själv har hon inget att ångra. Samtidigt utmanas Andersson av en debatt om partiets strategi mot Sverigedemokraterna.",
+      "pubDate": "2026-12-18T17:10:18Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S",
+        "SD",
+        "V"
+      ]
+    },
+    {
+      "title": "Elskatten sänktes med 20 procent – därför ligger den på samma summa",
+      "link": "https://www.svt.se/nyheter/inrikes/elskatten-sanktes-med-20-procent-darfor-ligger-den-pa-samma-summa",
+      "description": "Tidöregeringen sänkte elskatten med 20 procent under förra mandatperioden. Det har energiminister Carl-Oskar Bohlin (M) framhållit i flera intervjuer den senaste tiden. Trots det gick skatten från 36 öre till 36 öre under mandatperioden. Hur har det blivit så?",
+      "pubDate": "2026-12-18T17:02:13Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": []
+    },
+    {
+      "title": "Bråk om utskottsplats: V fick nobben när SD gick ihop med regeringen",
+      "link": "https://www.dn.se/sverige/brak-om-utskottsplats-v-fick-nobben-nar-sd-gick-ihop-med-regeringen/",
+      "description": "Ren formalia, trodde Vänsterpartiet. Gruppledaren Samuel Gonzalez Westling skulle ta posten som vice ordförande i civilutskottet och vikariera för en sjukskriven kollega. Men regeringen och SD satte stopp. Som enda utskott i riksdagen saknar nu civilutskottet vice ordförande.",
+      "pubDate": "2026-12-18T16:05:38Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "V"
+      ]
+    },
+    {
+      "title": "Håller S på att öppna upp mot SD?",
+      "link": "https://www.dn.se/podd/alskade-politik/haller-s-pa-att-oppna-upp-mot-sd/",
+      "description": "Vad innebär det om Socialdemokraterna öppnar för att prata med SD – och varför är frågan så känslig?",
+      "pubDate": "2026-12-18T14:18:34Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S"
       ]
     },
     {
@@ -141,33 +190,6 @@
       "sourceType": "news",
       "topics": [
         "L"
-      ]
-    },
-    {
-      "title": "Ledare: S-utspelet kan förändra svensk politik i grunden",
-      "link": "https://www.dn.se/ledare/s-utspelet-kan-forandra-svensk-politik-i-grunden/",
-      "description": "Socialdemokraternas gruppledare Lena Hallengren sa att hennes parti kan rösta på SD:s förslag – och möttes av en gäspning.",
-      "pubDate": "2026-12-18T04:35:33Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S"
-      ]
-    },
-    {
-      "title": "Centerns kvinnoförbund växer i protest mot egna partiet",
-      "link": "https://www.sverigesradio.se/artikel/9366201",
-      "description": "Flera lokala toppolitiker har gått ur Centerpartiet men är kvar i partiets kvinnoförbund. Det i protest mot att partiet sitter i en regering med stöd av Sverigedemokraterna. Kvinnoförbundet växer och har fått ett 50-tal nya medlemmar. Förbundet vill ha mer socialliberal politik och samarbete med Socialdemokraterna och Miljöpartiet. ”Vi har ju blivit en lunga för dem som vill vara kvar i centerrörelsen men markera mot partiet”, säger kvinnoförbundets ordförande Mari-Louise Wernersson.",
-      "pubDate": "2026-12-18T03:11:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S",
-        "SD",
-        "C",
-        "MP"
       ]
     },
     {
@@ -242,30 +264,6 @@
       "sourceType": "news",
       "topics": [
         "S",
-        "C"
-      ]
-    },
-    {
-      "title": "Dadgostar: ”Det mest bedrägliga jag upplevt”",
-      "link": "https://www.dn.se/sverige/dadgostar-det-mest-bedragliga-jag-upplevt/",
-      "description": "Vänsterpartiet höll vad man lovat sina egna väljare. Så försvarar Nooshi Dadgostar sitt orubbliga krav på ministerposter och hon ser ingen anledning att ompröva den strategin till nästa val. Hennes dom över Centern är hård. – Ett oerhört svek, säger V-ledaren.",
-      "pubDate": "2026-12-16T18:34:53Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "V"
-      ]
-    },
-    {
-      "title": "”Svagt opinionsstöd kan vara räddningen för partiledningen i C”",
-      "link": "https://www.svt.se/nyheter/inrikes/svagt-opinionsstod-kan-vara-raddningen-for-partiledningen-i-c",
-      "description": "När vi nu summerar den politiska hösten är Centerpartiet den stora förloraren i opinionen. Med ett opinionsstöd under riksdagsspärren är ett extraval inget attraktivt alternativ för C. Därför kan nya svaga mätningar paradoxalt nog vara räddningen för partiledningen och Elisabeth Thand Ringqvist.",
-      "pubDate": "2026-12-15T16:18:29Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
         "C"
       ]
     }
@@ -395,6 +393,18 @@
     }
   ],
   "podcasts": [
+    {
+      "title": "Håller S på att öppna upp mot SD?",
+      "link": "https://pod.space/alskadepolitik/haller-s-pa-att-oppna-upp-mot-sd",
+      "description": "Vad innebär det om Socialdemokraterna öppnar för att prata med SD – och varför är frågan så känslig?",
+      "pubDate": "2026-12-18T14:18:34Z",
+      "source": "Älskade politik",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "S"
+      ]
+    },
     {
       "title": "C-ministern vill legalisera cannabis | Ivar Arpi och Jörgen Huitfeldt",
       "link": "https://pod.space/kvartal/c-ministern-vill-legalisera-cannabis-ivar-arpi-och-jorgen-huitfeldt",
@@ -573,19 +583,6 @@
         "S",
         "SD",
         "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "Veckopanelen: Anderssons dagar borde vara räknade",
-      "link": "https://pod.space/kvartal/veckopanelen-anderssons-dagar-borde-vara-raknade",
-      "description": "Veckopanelen med Payam Moula, Lars Trägårdh och Dana Pourkomeylian under ledning av Magnus Thorén. En budget finns på plats, men var veckans alla turer bara lugnet före stormen för Kristerssons regering? Gör Sd skäl för beteckningen full opposition, och hur jobbiga är avgångskraven för Magdalena Andersson? Är franska avpolletteringen av aktivisten och akademikern Andreas Malm rimlig, eller ett oroande tecken i tiden? Och hur dyra kilowattimmar tål södra Sverige?&nbsp;",
-      "pubDate": "2026-12-12T04:50:00Z",
-      "source": "Kvartal",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "S",
-        "M"
       ]
     }
   ]
