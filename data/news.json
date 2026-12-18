@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T19:05:28.476611Z",
+  "updated_at": "2026-12-18T22:56:02.970829Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -78,6 +78,18 @@
     }
   ],
   "news": [
+    {
+      "title": "C om avhoppen till Centerkvinnorna: ”Går utmärkt”",
+      "link": "https://www.sverigesradio.se/artikel/9368479",
+      "description": "Att Centerpartister som är kritiska till partiets vägval har gått med i Centerkvinnorna – men gått ur Centerpartiet, behöver inte vara ett problem, anser Ulrika Heie, 2:a vice partiledare för Centerpartiet. Inte heller hon är medlem i Centerpartiet, något som är möjligt enligt partireglerna. ”Man kan vara med i olika delar och ändå ha sin rösträtt och fulla rättigheter”, säger Ulrika Heie.",
+      "pubDate": "2026-12-18T19:23:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C"
+      ]
+    },
     {
       "title": "Politikreportern om regeringens oenighet kring Stegra",
       "link": "https://www.sverigesradio.se/artikel/9368459",
@@ -253,19 +265,6 @@
         "M",
         "Regeringsbildning"
       ]
-    },
-    {
-      "title": "Majoritet i riksdagen vill sänka elskatten – SD vill ”gå hela vägen”",
-      "link": "https://www.svt.se/nyheter/inrikes/majoritet-i-riksdagen-vill-sanka-elskatten-sd-vill-ga-hela-vagen",
-      "description": "Sex av åtta riksdagspartier vill sänka elskatten, uppger de i SVT:s enkät. Men Socialdemokraterna och Centerpartiet tvekar. – Vi vill ta bort elskatten. Vi tycker inte att man ska behöva betala skatt för att värma upp sitt hus, säger Henrik Vinge (SD).",
-      "pubDate": "2026-12-16T18:42:53Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S",
-        "C"
-      ]
     }
   ],
   "blogs": [
@@ -393,6 +392,20 @@
     }
   ],
   "podcasts": [
+    {
+      "title": "Jerneck vill öppna för SD – Suhonen säger nej | Ivar Arpi och Jörgen Huitfeldt",
+      "link": "https://pod.space/kvartal/jerneck-vill-oppna-for-sd-suhonen-sager-nej-ivar-arpi-och-jorgen-huitfeldt",
+      "description": "En minister från Centerpartiet vill se en legalisering av cannabis. Utspelet aktualiserar frågan om den svenska narkotikapolitikens framtid. Vad skulle en legalisering innebära för Sverige? Vilka är de politiska förutsättningarna och vilka argument fSka Socialdemokraterna börja samarbeta med Sverigedemokraterna i frågor där partierna är överens? Katalys chefsekonom Max Jerneck vill att Socialdemokraterna öppnar för förhandlingar med SD i enskilda sakfrågor. Utspelet har väckt starka reaktioner inom arbetarrörelsen, inte minst från hans egen chef Daniel Suhonen, som beskriver ett sådant samarbete som en politisk självmordsstrategi. Ivar Arpi och Jörgen Huitfeldt diskuterar konflikten, Socialdemokraternas förhållande till Sverigedemokraterna och vilken politisk väg partiet ska ta framöver.",
+      "pubDate": "2026-12-18T19:30:00Z",
+      "source": "Kvartal",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "S",
+        "SD",
+        "C"
+      ]
+    },
     {
       "title": "Håller S på att öppna upp mot SD?",
       "link": "https://pod.space/alskadepolitik/haller-s-pa-att-oppna-upp-mot-sd",
@@ -569,20 +582,6 @@
       "sourceType": "podcast",
       "topics": [
         "V"
-      ]
-    },
-    {
-      "title": "PM Nilsson: ”Det blir ett helt annat land” | Rak höger",
-      "link": "https://pod.space/kvartal/pm-nilsson-det-blir-ett-helt-annat-land-rak-hoger",
-      "description": "Sverigedemokraternas mål att bli störst ställs mot möjligheten till varaktigt inflytande. PM Nilsson ser ”två visioner som konkurrerar mot varandra” inom SD. Den ena är kampanjartad och vill göra partiet störst. Han nämner ungdomsförbundet och Tobias Andersson som exempel på hur den kan låta. Den andra söker en beständig konservativ roll, liknande CSU:s i tysk regeringsbildning. Nilsson ser en möjlig väg från protestparti till något mer långsiktigt. Han kritiserar stora politiska förändringar utan respekt för varför samhällets institutioner ser ut som de gör. Migrationspolitiken är ett exempel. Ivar Arpi invänder mot formuleringen att svenskarna driver förändringen och pekar i stället på svenska politiker.",
-      "pubDate": "2026-12-13T19:30:00Z",
-      "source": "Kvartal",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "S",
-        "SD",
-        "Regeringsbildning"
       ]
     }
   ]
