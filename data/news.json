@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T13:25:45.734280Z",
+  "updated_at": "2026-12-19T17:44:42.153158Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,6 +79,28 @@
   ],
   "news": [
     {
+      "title": "Dousa: Ingen ny riktning i migrationspolitiken",
+      "link": "https://www.dn.se/sverige/dousa-ingen-ny-riktning-i-migrationspolitiken/",
+      "description": "SD-ledaren Jimmie Åkesson anklagar migrationsminister Benjamin Dousa (M) för att vilja driva en mjukare migrationspolitik. Men Dousa har inga sådana planer. – Det blir ingen ny riktning, säger han till Aftonbladet.",
+      "pubDate": "2026-12-19T16:12:36Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "SD"
+      ]
+    },
+    {
+      "title": "Oppositionen i Estland vill riva upp fängelseavtalet med Sverige",
+      "link": "https://www.sverigesradio.se/artikel/9366475",
+      "description": "Avtalet mellan Estland och Sverige om att låta den svenska kriminalvården hyra hundratals fängelseplatser i den estniska staden Tartu får skarp kritik från landets opposition. Riskerna överväger fördelarna, sa den tidigare justitieministern Andres Anvelt när frågan togs upp i en het debatt i estnisk public service. Även den konservativa oppositionspolitikern Loone Ots var kritisk. Hennes parti har lovat att helt riva upp avtalet om deras koalition vinner valet i mars 2027. Något som i nuläget ser högst troligt ut enligt opinionssiffrorna. Men den sittande estniska justitieministern Liisa Pakosta försvarar avtalet. Enligt henne är riskerna små och de ekonomiska vinsterna stora.",
+      "pubDate": "2026-12-19T15:34:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": []
+    },
+    {
       "title": "Kristersson: C kommer ”utan tvekan” förhandla med SD",
       "link": "https://www.expressen.se/nyheter/politik/kristersson-c-kommer-utan-tvekan-forhandla-med-sd/",
       "description": "Den långa valhösten slutade med att C klev in i en borgerlig regering.&nbsp; Nu får partiet vara redo att samarbeta med SD, enligt Kristersson.&nbsp; – Självklart. Utan tvekan, säger han till Aftonbladet.",
@@ -100,18 +122,6 @@
       "sourceType": "news",
       "topics": [
         "C"
-      ]
-    },
-    {
-      "title": "Mohamsson (L) vill se samarbete med SD",
-      "link": "https://www.expressen.se/nyheter/politik/mohamsson-l-vill-se-samarbete-med-sd/",
-      "description": "Den nya regeringen ska samarbeta med ”alla partier”. Enligt Simona Mohamsson (L) är det uppenbara valet att vända sig till SD. –&nbsp;Jag tycker att vi ska samarbeta med det parti som står oss närmast, säger hon i Ekots lördagsintervju .&nbsp;",
-      "pubDate": "2026-12-19T07:15:09Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "L"
       ]
     },
     {
@@ -149,31 +159,6 @@
       "sourceType": "news",
       "topics": [
         "M"
-      ]
-    },
-    {
-      "title": "C om avhoppen till Centerkvinnorna: ”Går utmärkt”",
-      "link": "https://www.sverigesradio.se/artikel/9368479",
-      "description": "Att Centerpartister som är kritiska till partiets vägval har gått med i Centerkvinnorna – men gått ur Centerpartiet, behöver inte vara ett problem, anser Ulrika Heie, 2:a vice partiledare för Centerpartiet. Inte heller hon är medlem i Centerpartiet, något som är möjligt enligt partireglerna. ”Man kan vara med i olika delar och ändå ha sin rösträtt och fulla rättigheter”, säger Ulrika Heie.",
-      "pubDate": "2026-12-18T19:23:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C"
-      ]
-    },
-    {
-      "title": "Politikreportern om regeringens oenighet kring Stegra",
-      "link": "https://www.sverigesradio.se/artikel/9368459",
-      "description": "Inom regeringen råder det en viss oenighet kring frågan om statens ska gå in som storägare i det krisande stålbolaget Stegra, Liberalerna säger nej till statligt ägande. Sverigedemokraterna hävdar att man inte har kommit överens med regeringen om pengar till Stegra. Skulle det handla om att gå in som ägare så är det miljardutgifter för staten som måste tas via en budget. S har varit mer positiva än SD men många har sett SD som det sannolika långsiktiga stödet för regeringens ekonomiska politik, säger politikreporter Mats Eriksson.",
-      "pubDate": "2026-12-18T17:36:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "SD",
-        "L"
       ]
     },
     {
@@ -262,6 +247,18 @@
       "topics": [
         "S",
         "M"
+      ]
+    },
+    {
+      "title": "Ministern: Skolan ska vara del av vaccinet – inte rekryteringen",
+      "link": "https://www.dn.se/sverige/ministern-skolan-ska-vara-del-av-vaccinet-inte-rekryteringen/",
+      "description": "Utbildningsminister Simona Mohamsson (L) rasar mot hur flera elever i Älvsjö kunde hamna i klorna på Foxtrotnätverket. Nu öppnar hon för nya åtgärder för att stärka tryggheten inom skolan. – Skolan ska vara en del av vaccinet, inte en plattform för rekryteringen.",
+      "pubDate": "2026-12-17T16:53:08Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "L"
       ]
     }
   ],
