@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T17:44:42.153158Z",
+  "updated_at": "2026-12-19T20:39:08.948984Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -99,30 +99,6 @@
       "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
       "sourceType": "news",
       "topics": []
-    },
-    {
-      "title": "Kristersson: C kommer ”utan tvekan” förhandla med SD",
-      "link": "https://www.expressen.se/nyheter/politik/kristersson-c-kommer-utan-tvekan-forhandla-med-sd/",
-      "description": "Den långa valhösten slutade med att C klev in i en borgerlig regering.&nbsp; Nu får partiet vara redo att samarbeta med SD, enligt Kristersson.&nbsp; – Självklart. Utan tvekan, säger han till Aftonbladet.",
-      "pubDate": "2026-12-19T08:46:16Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M"
-      ]
-    },
-    {
-      "title": "Mäktiga C-familjen  drev på högergir:  ”Konspirationsteorin”",
-      "link": "https://www.expressen.se/nyheter/sverige/maktiga-c-familjen--drev-pa-hogergir--konspirationsteorin/",
-      "description": "Den inflytelserika C-familjen Källström skämtar om att de tillhör ”von Papen-Centern”.&nbsp; Som opinionsbildare drev de på för den högergir som de tror att Elisabeth Thand Ringqvist var ute efter hela tiden.&nbsp; – Jag tror att konspirationsteorin är sann, säger ledarskribenten Karin Källström till DN . &nbsp;&nbsp;",
-      "pubDate": "2026-12-19T07:52:22Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C"
-      ]
     },
     {
       "title": "”Elisabeth Thand Ringqvist ville alltid gå högerut”",
@@ -250,15 +226,40 @@
       ]
     },
     {
-      "title": "Ministern: Skolan ska vara del av vaccinet – inte rekryteringen",
-      "link": "https://www.dn.se/sverige/ministern-skolan-ska-vara-del-av-vaccinet-inte-rekryteringen/",
-      "description": "Utbildningsminister Simona Mohamsson (L) rasar mot hur flera elever i Älvsjö kunde hamna i klorna på Foxtrotnätverket. Nu öppnar hon för nya åtgärder för att stärka tryggheten inom skolan. – Skolan ska vara en del av vaccinet, inte en plattform för rekryteringen.",
-      "pubDate": "2026-12-17T16:53:08Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "title": "Svantesson: Sverige lämnar lågkonjunkturen bakom sig",
+      "link": "https://www.svt.se/nyheter/inrikes/svantesson-sverige-lamnar-lagkonjunkturen-bakom-sig",
+      "description": "Sverige har lämnat den långvariga lågkonjunkturen bakom sig, enligt finansminister Elisabeth Svantesson (M).",
+      "pubDate": "2026-12-17T13:47:43Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
       "sourceType": "news",
       "topics": [
-        "L"
+        "M"
+      ]
+    },
+    {
+      "title": "Majoritet i riksdagen vill sänka elskatten – SD vill ”gå hela vägen”",
+      "link": "https://www.svt.se/nyheter/inrikes/majoritet-i-riksdagen-vill-sanka-elskatten-sd-vill-ga-hela-vagen",
+      "description": "Sex av åtta riksdagspartier vill sänka elskatten, uppger de i SVT:s enkät. Men Socialdemokraterna och Centerpartiet tvekar. – Vi vill ta bort elskatten. Vi tycker inte att man ska behöva betala skatt för att värma upp sitt hus, säger Henrik Vinge (SD).",
+      "pubDate": "2026-12-16T18:42:53Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S",
+        "C"
+      ]
+    },
+    {
+      "title": "”Svagt opinionsstöd kan vara räddningen för partiledningen i C”",
+      "link": "https://www.svt.se/nyheter/inrikes/svagt-opinionsstod-kan-vara-raddningen-for-partiledningen-i-c",
+      "description": "När vi nu summerar den politiska hösten är Centerpartiet den stora förloraren i opinionen. Med ett opinionsstöd under riksdagsspärren är ett extraval inget attraktivt alternativ för C. Därför kan nya svaga mätningar paradoxalt nog vara räddningen för partiledningen och Elisabeth Thand Ringqvist.",
+      "pubDate": "2026-12-15T16:18:29Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C"
       ]
     }
   ],
