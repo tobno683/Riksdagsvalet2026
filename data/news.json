@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T07:07:44.572219Z",
+  "updated_at": "2026-12-19T13:25:45.734280Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,10 +79,34 @@
   ],
   "news": [
     {
+      "title": "Kristersson: C kommer ”utan tvekan” förhandla med SD",
+      "link": "https://www.expressen.se/nyheter/politik/kristersson-c-kommer-utan-tvekan-forhandla-med-sd/",
+      "description": "Den långa valhösten slutade med att C klev in i en borgerlig regering.&nbsp; Nu får partiet vara redo att samarbeta med SD, enligt Kristersson.&nbsp; – Självklart. Utan tvekan, säger han till Aftonbladet.",
+      "pubDate": "2026-12-19T08:46:16Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M"
+      ]
+    },
+    {
+      "title": "Mäktiga C-familjen  drev på högergir:  ”Konspirationsteorin”",
+      "link": "https://www.expressen.se/nyheter/sverige/maktiga-c-familjen--drev-pa-hogergir--konspirationsteorin/",
+      "description": "Den inflytelserika C-familjen Källström skämtar om att de tillhör ”von Papen-Centern”.&nbsp; Som opinionsbildare drev de på för den högergir som de tror att Elisabeth Thand Ringqvist var ute efter hela tiden.&nbsp; – Jag tror att konspirationsteorin är sann, säger ledarskribenten Karin Källström till DN . &nbsp;&nbsp;",
+      "pubDate": "2026-12-19T07:52:22Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C"
+      ]
+    },
+    {
       "title": "Mohamsson (L) vill se samarbete med SD",
       "link": "https://www.expressen.se/nyheter/politik/mohamsson-l-vill-se-samarbete-med-sd/",
       "description": "Den nya regeringen ska samarbeta med ”alla partier”. Enligt Simona Mohamsson (L) är det uppenbara valet att vända sig till SD. –&nbsp;Jag tycker att vi ska samarbeta med det parti som står oss närmast, säger hon i Ekots lördagsintervju .&nbsp;",
-      "pubDate": "2026-12-19T06:13:30Z",
+      "pubDate": "2026-12-19T07:15:09Z",
       "source": "Expressen",
       "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
       "sourceType": "news",
@@ -186,32 +210,6 @@
       "sourceType": "news",
       "topics": [
         "V"
-      ]
-    },
-    {
-      "title": "Håller S på att öppna upp mot SD?",
-      "link": "https://www.dn.se/podd/alskade-politik/haller-s-pa-att-oppna-upp-mot-sd/",
-      "description": "Vad innebär det om Socialdemokraterna öppnar för att prata med SD – och varför är frågan så känslig?",
-      "pubDate": "2026-12-18T14:18:34Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S"
-      ]
-    },
-    {
-      "title": "SD och L står inte bakom statlig investering i Stegra",
-      "link": "https://www.sverigesradio.se/artikel/9368038",
-      "description": "Staten kan komma att gå in som storägare i det krisande stålbolaget Stegra, skriver tidningen Dagens Industri . Enligt tidningen visar en extern utvärdering att staten riskerar att förlora mer pengar på en konkurs än om de stöttar bolaget ekonomiskt. Socialdemokraterna är positiva till ett utökat statligt stöd medan både Sverigedemokraterna och Liberalerna är kritiska till att stötta Stegra. ”De uppgifterna som förekommer i media om det är felaktiga. Det bästa hade varit att staten inte hade något engagemang alls. Men inget ökat engagemang i Stegra kan vi okeja så som det ser ut idag” säger Martin Kinnunen, näringspolitisk talesperson för Sverigedemokraterna.",
-      "pubDate": "2026-12-18T12:33:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S",
-        "SD",
-        "L"
       ]
     },
     {
