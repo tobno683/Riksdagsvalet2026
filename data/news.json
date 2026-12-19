@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T01:46:24.496316Z",
+  "updated_at": "2026-12-19T07:07:44.572219Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -78,6 +78,55 @@
     }
   ],
   "news": [
+    {
+      "title": "Mohamsson (L) vill se samarbete med SD",
+      "link": "https://www.expressen.se/nyheter/politik/mohamsson-l-vill-se-samarbete-med-sd/",
+      "description": "Den nya regeringen ska samarbeta med ”alla partier”. Enligt Simona Mohamsson (L) är det uppenbara valet att vända sig till SD. –&nbsp;Jag tycker att vi ska samarbeta med det parti som står oss närmast, säger hon i Ekots lördagsintervju .&nbsp;",
+      "pubDate": "2026-12-19T06:13:30Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "L"
+      ]
+    },
+    {
+      "title": "”Elisabeth Thand Ringqvist ville alltid gå högerut”",
+      "link": "https://www.dn.se/sverige/elisabeth-thand-ringqvist-ville-alltid-ga-hogerut/",
+      "description": "ÖSTERSUND-ÖRNSKÖLDSVIK. I bräschen för Centerpartiets högergir gick en 37-årig politisk kolumnist från Örnsköldsvik. Karin Källström hävdar att Elisabeth Thand Ringqvist alltid ville att Centerpartiet skulle ta plats i en högerregering.",
+      "pubDate": "2026-12-19T05:22:13Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C"
+      ]
+    },
+    {
+      "title": "Mohamsson: Det blir organiserat samarbete med SD",
+      "link": "https://www.sverigesradio.se/artikel/9367972",
+      "description": "Liberalernas partiledare Simona Mohamsson pekar ut Sverigedemokraterna som den nya regeringens närmaste samarbetsparti. “Jag tycker att vi ska samarbeta med det parti som står oss närmast och förhandla med det partiet som står oss närmast. Det är ju rätt uppenbart att det är Sverigedemokraterna just nu”, säger Simona Mohamsson i Ekots lördagsintervju. Hon säger också att den strama migrationspolitiken ska ligga fast, med principen att migrationen ska gynna Sverige.",
+      "pubDate": "2026-12-19T05:00:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "SD",
+        "L"
+      ]
+    },
+    {
+      "title": "Insändare. Moderaterna vill göra Stockholm till en ohälsosam stad att leva i",
+      "link": "https://www.dn.se/insandare/moderaterna-vill-gora-stockholm-till-en-ohalsosam-stad-att-leva-i/",
+      "description": "INSÄNDARE. I diskussionen om Sveavägens ombyggnad visar Moderaterna att egenintresse går före allt. Fortsatt bilism i en stad som Stockholm gör det svårare att leva, skriver Anders Jonsson, Stockholm.",
+      "pubDate": "2026-12-19T04:00:00Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M"
+      ]
+    },
     {
       "title": "C om avhoppen till Centerkvinnorna: ”Går utmärkt”",
       "link": "https://www.sverigesradio.se/artikel/9368479",
@@ -216,55 +265,6 @@
         "S",
         "M"
       ]
-    },
-    {
-      "title": "Ministern: Skolan ska vara del av vaccinet – inte rekryteringen",
-      "link": "https://www.dn.se/sverige/ministern-skolan-ska-vara-del-av-vaccinet-inte-rekryteringen/",
-      "description": "Utbildningsminister Simona Mohamsson (L) rasar mot hur flera elever i Älvsjö kunde hamna i klorna på Foxtrotnätverket. Nu öppnar hon för nya åtgärder för att stärka tryggheten inom skolan. – Skolan ska vara en del av vaccinet, inte en plattform för rekryteringen.",
-      "pubDate": "2026-12-17T16:53:08Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "L"
-      ]
-    },
-    {
-      "title": "Svantesson: Sverige lämnar lågkonjunkturen bakom sig",
-      "link": "https://www.svt.se/nyheter/inrikes/svantesson-sverige-lamnar-lagkonjunkturen-bakom-sig",
-      "description": "Sverige har lämnat den långvariga lågkonjunkturen bakom sig, enligt finansminister Elisabeth Svantesson (M).",
-      "pubDate": "2026-12-17T13:47:43Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M"
-      ]
-    },
-    {
-      "title": "Kristina Lindquist: Tidö räddar julen – genom att göra barnfamiljer fattigare",
-      "link": "https://www.dn.se/kultur/kristina-lindquist-tido-raddar-julen-genom-att-gora-barnfamiljer-fattigare/",
-      "description": "Kanske är den symboliska fattigdomen en avgörande ingrediens i den sekulära jultraditionen? I så fall har Tidöregeringens sänkning av socialbidraget gjort sitt för att bevara julens själ, skriver Kristina Lindquist.",
-      "pubDate": "2026-12-17T13:30:11Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "MP"
-      ]
-    },
-    {
-      "title": "Kristersson: De kidnappar Ukraina",
-      "link": "https://www.dn.se/varlden/kristersson-de-kidnappar-ukraina/",
-      "description": "Den svenska irritationen är stor över de EU-länder – främst Ungern – som inte vill vara med och stötta ett nytt lån till Ukraina. – De kidnappar oss och de kidnappar Ukraina, säger statsminister Ulf Kristersson (M).",
-      "pubDate": "2026-12-16T20:09:23Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "Regeringsbildning"
-      ]
     }
   ],
   "blogs": [
@@ -380,6 +380,20 @@
     }
   ],
   "podcasts": [
+    {
+      "title": "Veckopanelen: Socialdemokraterna kommer att börja förhandla med SD",
+      "link": "https://pod.space/kvartal/veckopanelen-socialdemokraterna-kommer-att-borja-forhandla-med-sd",
+      "description": "Veckopanelen med Kent Persson, Linda Snecker och Stefan Stern under ledning av Staffan Dopping. Energiministern höjer tonläget och hotar att kasta handskarna mot EU om flaskhalsintäkterna. Vi är bortskämda med billig el, säger SVT-profilen. Katalyschefen Daniel Suhonen rättar sin chefsekonom om hållningen mot SD, Moderaterna är i en mätning just nu största parti, och hur trovärdig är Socialdemokraternas förnyelse?. Dagens Nyheter hånas för helgonskildringen av Martin Ådahl (C) och nya landsbygdsministern pressas av sitt eget parti när hon vittnar om att hon ännu skulle föredra legalisering av cannabis och avkriminalisering av sexköp.",
+      "pubDate": "2026-12-19T04:40:00Z",
+      "source": "Kvartal",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "S",
+        "M",
+        "MP"
+      ]
+    },
     {
       "title": "Jerneck vill öppna för SD – Suhonen säger nej | Ivar Arpi och Jörgen Huitfeldt",
       "link": "https://pod.space/kvartal/jerneck-vill-oppna-for-sd-suhonen-sager-nej-ivar-arpi-och-jorgen-huitfeldt",
@@ -558,18 +572,6 @@
       "sourceType": "podcast",
       "topics": [
         "M"
-      ]
-    },
-    {
-      "title": "Inläst: Jag påminns om varför jag hatar vänstern",
-      "link": "https://pod.space/kvartal/inlast-jag-paminns-om-varfor-jag-hatar-vanstern",
-      "description": "Det är kul med en kaxig attityd, men när de egna väljarna ska offras på det altaret så liknar det mer arrogans.&nbsp;Nu förstår jag min motvilja mot att rösta på Vänsterpartiet bättre, skriver Anna Axfors. Inläsare: Cassandra Alm",
-      "pubDate": "2026-12-14T05:30:00Z",
-      "source": "Kvartal",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "V"
       ]
     }
   ]
