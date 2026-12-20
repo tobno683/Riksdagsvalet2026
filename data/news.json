@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T23:37:34.860066Z",
+  "updated_at": "2026-12-20T02:36:01.181724Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -110,19 +110,6 @@
       "sourceType": "news",
       "topics": [
         "C"
-      ]
-    },
-    {
-      "title": "Mohamsson: Det blir organiserat samarbete med SD",
-      "link": "https://www.sverigesradio.se/artikel/9367972",
-      "description": "Liberalernas partiledare Simona Mohamsson pekar ut Sverigedemokraterna som den nya regeringens närmaste samarbetsparti. “Jag tycker att vi ska samarbeta med det parti som står oss närmast och förhandla med det partiet som står oss närmast. Det är ju rätt uppenbart att det är Sverigedemokraterna just nu”, säger Simona Mohamsson i Ekots lördagsintervju. Hon säger också att den strama migrationspolitiken ska ligga fast, med principen att migrationen ska gynna Sverige.",
-      "pubDate": "2026-12-19T05:00:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "SD",
-        "L"
       ]
     },
     {
@@ -260,6 +247,18 @@
       "sourceType": "news",
       "topics": [
         "C"
+      ]
+    },
+    {
+      "title": "Efter elprismötet mellan Dadgostar (V) och Bohlin (M): ”Konstruktiva idéer”",
+      "link": "https://www.svt.se/nyheter/inrikes/efter-elprismotet-mellan-dadgostar-v-och-bohlin-m-konstruktiva-forslag",
+      "description": "V har ställt tre krav på regeringen för att sänka elpriserna. Nu ska regeringen titta närmare på ett, enligt energiminister Carl-Oskar Bohlin (M). – Jag tycker att det är värt att köra alla konstruktiva idéer i botten, säger han efter ett möte med V-ledaren Nooshi Dadgostar på tisdagen.",
+      "pubDate": "2026-12-15T10:34:22Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "V"
       ]
     }
   ],
