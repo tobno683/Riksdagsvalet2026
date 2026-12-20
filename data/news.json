@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T08:48:48.551141Z",
+  "updated_at": "2026-12-20T14:55:58.461481Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,6 +79,44 @@
   ],
   "news": [
     {
+      "title": "Ulf Kristersson håller jultal: ”En svår tid”",
+      "link": "https://www.dn.se/sverige/ulf-kristersson-haller-jultal-en-svar-tid/",
+      "description": "Krig, hybridattacker och stigande elpriser. I sitt jultal beskriver statsminister Ulf Kristersson oroligheterna i världen och hur de påverkar svenskarna. – Internationellt är det en svår tid, säger han.",
+      "pubDate": "2026-12-20T10:06:47Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M",
+        "Regeringsbildning"
+      ]
+    },
+    {
+      "title": "Statsministern håller jultal",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=90f7692b-155f-44d5-926e-5f25027f0cc3",
+      "description": "Kristersson talar till nationen",
+      "pubDate": "2026-12-20T09:35:04Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M",
+        "Regeringsbildning"
+      ]
+    },
+    {
+      "title": "Strömmer laddar om – frisk aptit på nästa skit",
+      "link": "https://www.expressen.se/nyheter/sverige/strommer-laddar-om-frisk-aptit-pa-nasta-skit/",
+      "description": "Snabbare fängelseutbyggnad, bättre polisarbete för att stoppa mäns våld mot kvinnor och fler uppklarade brott. Det är några av Gunnar Strömmers besked om vägen framåt när vi sätter oss ned för hans första längre intervju efter valet. Han har också tankar om lagändringar efter Rönningemordet, Säpos brister i ministerskyddet och den fortsatta jakten på gängledare utomlands.",
+      "pubDate": "2026-12-20T09:05:22Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M"
+      ]
+    },
+    {
       "title": "”SD och V banade väg för Centerpartiets återkomst till borgerligheten”",
       "link": "https://www.svt.se/nyheter/inrikes/sd-och-v-banade-vag-for-centerpartiets-aterkomst-till-borgerligheten",
       "description": "Centerpartiet gick till val på att hålla de så kallade ytterkanterna borta från Rosenbad. Men ironiskt nog var det beskeden från SD och V som banade väg för partiets återkomst till borgerligheten. Två partier med motsatta agendor men med en sak gemensamt: Ett gott självförtroende och en ambition att växa på Socialdemokraternas bekostnad.",
@@ -141,16 +179,6 @@
       "topics": [
         "SD"
       ]
-    },
-    {
-      "title": "Oppositionen i Estland vill riva upp fängelseavtalet med Sverige",
-      "link": "https://www.sverigesradio.se/artikel/9366475",
-      "description": "Avtalet mellan Estland och Sverige om att låta den svenska kriminalvården hyra hundratals fängelseplatser i den estniska staden Tartu får skarp kritik från landets opposition. Riskerna överväger fördelarna, sa den tidigare justitieministern Andres Anvelt när frågan togs upp i en het debatt i estnisk public service. Även den konservativa oppositionspolitikern Loone Ots var kritisk. Hennes parti har lovat att helt riva upp avtalet om deras koalition vinner valet i mars 2027. Något som i nuläget ser högst troligt ut enligt opinionssiffrorna. Men den sittande estniska justitieministern Liisa Pakosta försvarar avtalet. Enligt henne är riskerna små och de ekonomiska vinsterna stora.",
-      "pubDate": "2026-12-19T15:34:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": []
     },
     {
       "title": "”Elisabeth Thand Ringqvist ville alltid gå högerut”",
@@ -223,32 +251,6 @@
       "topics": [
         "S",
         "V"
-      ]
-    },
-    {
-      "title": "C-ledaren: ”Jag sålde tydligen min själ på Tradera”",
-      "link": "https://www.dn.se/sverige/c-ledaren-jag-salde-tydligen-min-sjal-pa-tradera/",
-      "description": "Centerpartiet rasar i opinionen efter en uppslitande höst. Men nytillträdda vice statsministern Elisabeth Thand Ringqvist tycker att hon hela tiden har varit öppen med att hon kunde tänka sig Ulf Kristersson som statsminister. – Alla lyssnade inte på mig när jag sa att vi kunde sitta i regering med allting från MP till M, säger hon.",
-      "pubDate": "2026-12-18T05:01:36Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "C",
-        "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "Johannes Klenell: Simona Mohamsson är drottning av en rökruta där ingen vill vara",
-      "link": "https://www.dn.se/kultur/johannes-klenell-simona-mohamsson-ar-drottning-av-en-rokruta-dar-ingen-vill-vara/",
-      "description": "Mindre snack om skolan, mer om dansk populism och kylda drycker på Systemet. Efter valet fortsätter Liberalerna att sälja sina värderingar till reapris. Är det verkligen rimliga signaler till landets gymnasieelever, undrar Johannes Klenell.",
-      "pubDate": "2026-12-18T04:41:01Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "L"
       ]
     },
     {
