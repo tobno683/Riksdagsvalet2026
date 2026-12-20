@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T14:55:58.461481Z",
+  "updated_at": "2026-12-20T18:57:49.838140Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,6 +79,31 @@
   ],
   "news": [
     {
+      "title": "Henrik Vinge: Vi räknar med att SD får stort inflytande över regeringen",
+      "link": "https://www.dn.se/sverige/henrik-vinge-vi-raknar-med-att-sd-far-stort-inflytande-over-regeringen/",
+      "description": "Sverigedemokraterna räknar med att få stort inflytande över regeringens politik de kommande fyra åren. – Min ambition är att vi ska få ännu större inflytande den här mandatperioden än vi fick den förra, säger Henrik Vinge (SD).",
+      "pubDate": "2026-12-20T18:53:07Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "SD"
+      ]
+    },
+    {
+      "title": "Dadgostar i jultal: Vi krävde respekt av C",
+      "link": "https://www.expressen.se/nyheter/politik/dadgostar-i-jultal-vi-kravde-respekt-av-c/",
+      "description": "Vänsterledaren Nooshi Dadgostar ger en känga till Centerpartiet i sitt jultal. Hon upprepar också att partiet vill se ”Sverigepriser” på el och låta staten ta kontroll över elnäten.",
+      "pubDate": "2026-12-20T15:40:45Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "V",
+        "C"
+      ]
+    },
+    {
       "title": "Ulf Kristersson håller jultal: ”En svår tid”",
       "link": "https://www.dn.se/sverige/ulf-kristersson-haller-jultal-en-svar-tid/",
       "description": "Krig, hybridattacker och stigande elpriser. I sitt jultal beskriver statsminister Ulf Kristersson oroligheterna i världen och hur de påverkar svenskarna. – Internationellt är det en svår tid, säger han.",
@@ -102,18 +127,6 @@
       "topics": [
         "M",
         "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "Strömmer laddar om – frisk aptit på nästa skit",
-      "link": "https://www.expressen.se/nyheter/sverige/strommer-laddar-om-frisk-aptit-pa-nasta-skit/",
-      "description": "Snabbare fängelseutbyggnad, bättre polisarbete för att stoppa mäns våld mot kvinnor och fler uppklarade brott. Det är några av Gunnar Strömmers besked om vägen framåt när vi sätter oss ned för hans första längre intervju efter valet. Han har också tankar om lagändringar efter Rönningemordet, Säpos brister i ministerskyddet och den fortsatta jakten på gängledare utomlands.",
-      "pubDate": "2026-12-20T09:05:22Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M"
       ]
     },
     {
@@ -237,19 +250,6 @@
       "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
       "sourceType": "news",
       "topics": [
-        "V"
-      ]
-    },
-    {
-      "title": "Magdalena Andersson: V-ledningens krav gjorde att förhandlingarna kraschade",
-      "link": "https://www.dn.se/sverige/magdalena-andersson-v-ledningens-krav-gjorde-att-forhandlingarna-kraschade/",
-      "description": "Magdalena Andersson lägger stor skuld på Vänsterpartiet för att hon inte lyckades bilda en regering. – Jag kan konstatera att Vänsterpartiets ultimativa krav ledde till en högerregering. Och det är inte aktuellt att ompröva relationen till SD, enligt S-ledaren.",
-      "pubDate": "2026-12-18T11:29:21Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S",
         "V"
       ]
     },
