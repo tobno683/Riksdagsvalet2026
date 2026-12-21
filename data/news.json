@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T01:24:05.343030Z",
+  "updated_at": "2026-12-21T07:27:24.408224Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,6 +79,57 @@
   ],
   "news": [
     {
+      "title": "Elfva Barrio: Det finns en anledning till att förstagångsväljare skyr Socialdemokraterna",
+      "link": "https://www.dn.se/kultur/elfva-barrio-det-finns-en-anledning-till-att-forstagangsvaljare-skyr-socialdemokraterna/",
+      "description": "Äldre sossar minns välfärdsbygget – vi andra växte upp med utförsäljningarna. För min generation är Stefan Löfvens enande av partiet en serie hopplösa kompromisser, inget alternativ för framtiden, skriver Elfva Barrio.",
+      "pubDate": "2026-12-21T06:05:41Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S"
+      ]
+    },
+    {
+      "title": "Åkesson: Därför svängde SD om kravet på ministerposter",
+      "link": "https://www.svt.se/nyheter/inrikes/akesson-darfor-svangde-sd-om-kravet-pa-ministerposter",
+      "description": "Att Sverigedemokraterna släppte sitt krav på ministerposter var avgörande för regeringsbildningen. I SVT-dokumentären ”Jakten på makten” förklarar Jimmie Åkesson beslutet. – Jag upplevde i valet att man inte var Sverigedemokrat längre, man var Tidö eller blågul eller vad man nu valde att kalla sig, säger Åkesson.",
+      "pubDate": "2026-12-21T05:06:26Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "SD",
+        "Regeringsbildning"
+      ]
+    },
+    {
+      "title": "Chatta med reportern bakom ”Jakten på makten”",
+      "link": "https://www.svt.se/nyheter/inrikes/chatta-med-reportern-bakom-jakten-pa-makten",
+      "description": "SVT:s politikreporter Mari Forssblad och fotograf Mikael Eriksson följde partiledarna på nära håll under arbetet med dokumentären ”Jakten på makten”. Där skildras allt från Centerpartiets ödesmöte till Jimmie Åkessons hemliga planer.",
+      "pubDate": "2026-12-21T04:53:05Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "SD",
+        "C"
+      ]
+    },
+    {
+      "title": "MP-toppen Janine Alm Ericsons stora besvikelse: ”C sålde sig så billigt”",
+      "link": "https://www.svt.se/nyheter/inrikes/mp-toppen-janine-alm-ericsons-stora-besvikelse-c-salde-sig-sa-billigt",
+      "description": "Miljöpartiet stod länge på tröskeln till regeringsmakten – men efter att Centerpartiet svängt blev det inget. – Jag känner mig lite grundlurad, säger MP-toppen Janine Alm Ericson i dokumentären ”Jakten på makten”.",
+      "pubDate": "2026-12-21T04:47:57Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C",
+        "MP"
+      ]
+    },
+    {
       "title": "Kristersson: S och SD kommer hitta varandra",
       "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=92913017-efc4-48c1-a99a-53e70542da78",
       "description": "”De kommer hitta varandra”",
@@ -112,19 +163,6 @@
       "sourceType": "news",
       "topics": [
         "SD"
-      ]
-    },
-    {
-      "title": "Dadgostar i jultal: Vi krävde respekt av C",
-      "link": "https://www.expressen.se/nyheter/politik/dadgostar-i-jultal-vi-kravde-respekt-av-c/",
-      "description": "Vänsterledaren Nooshi Dadgostar ger en känga till Centerpartiet i sitt jultal. Hon upprepar också att partiet vill se ”Sverigepriser” på el och låta staten ta kontroll över elnäten.",
-      "pubDate": "2026-12-20T15:40:45Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "V",
-        "C"
       ]
     },
     {
@@ -227,42 +265,6 @@
       "topics": [
         "M"
       ]
-    },
-    {
-      "title": "Tomas Ramberg: Ingen självrannsakan hos Andersson",
-      "link": "https://www.dn.se/sverige/tomas-ramberg-ingen-sjalvrannsakan-hos-andersson/",
-      "description": "S-ledaren Magdalena Andersson har redan ruskat av sig höstens historiska misslyckande. Allt var Vänsterpartiets fel och själv har hon inget att ångra. Samtidigt utmanas Andersson av en debatt om partiets strategi mot Sverigedemokraterna.",
-      "pubDate": "2026-12-18T17:10:18Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S",
-        "SD",
-        "V"
-      ]
-    },
-    {
-      "title": "Elskatten sänktes med 20 procent – därför ligger den på samma summa",
-      "link": "https://www.svt.se/nyheter/inrikes/elskatten-sanktes-med-20-procent-darfor-ligger-den-pa-samma-summa",
-      "description": "Tidöregeringen sänkte elskatten med 20 procent under förra mandatperioden. Det har energiminister Carl-Oskar Bohlin (M) framhållit i flera intervjuer den senaste tiden. Trots det gick skatten från 36 öre till 36 öre under mandatperioden. Hur har det blivit så?",
-      "pubDate": "2026-12-18T17:02:13Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": []
-    },
-    {
-      "title": "Bråk om utskottsplats: V fick nobben när SD gick ihop med regeringen",
-      "link": "https://www.dn.se/sverige/brak-om-utskottsplats-v-fick-nobben-nar-sd-gick-ihop-med-regeringen/",
-      "description": "Ren formalia, trodde Vänsterpartiet. Gruppledaren Samuel Gonzalez Westling skulle ta posten som vice ordförande i civilutskottet och vikariera för en sjukskriven kollega. Men regeringen och SD satte stopp. Som enda utskott i riksdagen saknar nu civilutskottet vice ordförande.",
-      "pubDate": "2026-12-18T16:05:38Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "V"
-      ]
     }
   ],
   "blogs": [
@@ -316,19 +318,6 @@
       ]
     },
     {
-      "title": "Kan V och regeringen mötas om energin? Historien talar emot",
-      "link": "https://ledarsidorna.se/kan-v-och-regeringen-motas-om-energin-historien-talar-emot/",
-      "description": "Kan V och regeringen mötas om energin? Historien talar emot. Vänsterpartiet befinner sig i praktiken i en politisk extrem position och med socialdemokraternas erfarenheter från försöken att bilda regering med partiet ter sig varje påstående om vänsterpartiets deltagande i energiöverenskommelser som utopiska. I Aktuellt möttes under måndagen Vänsterpartiets partiledare Nooshi Dadgostar och energiminister Carl-Oskar Bohlin [&#8230;]",
-      "pubDate": "2026-12-10T03:40:42Z",
-      "source": "Ledarsidorna",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=ledarsidorna.se&sz=64",
-      "sourceType": "blog",
-      "topics": [
-        "S",
-        "V"
-      ]
-    },
-    {
       "title": "Tidö 2.0 är Vänsterpartiets fel",
       "link": "https://www.parabol.press/tido-2-0-ar-vansterpartiets-fel/",
       "description": "Hur kunde man sjabbla bort detta?",
@@ -351,94 +340,21 @@
       "topics": [
         "S"
       ]
-    },
-    {
-      "title": "BREV 536 – SVT:s nya dokumentär avslöjar något obarmhärtigt.",
-      "link": "https://jensganman.substack.com/p/brev-536-svts-nya-dokumentar-avslojar",
-      "description": "Hon har inte sagt en enda intressant sak i hela sitt liv / Vidriga &#246;knamn p&#229; Thand Ringqvist / Res en staty &#246;ver denne man / F&#246;rnumstiga tanter med handskrivna wellpappskyltar / M.m., m.fl.",
-      "pubDate": null,
-      "source": "Jens Ganman",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=jensganman.substack.com&sz=64",
-      "sourceType": "blog",
-      "topics": [
-        "C"
-      ]
-    },
-    {
-      "title": "BREV 532 – Camilla Kvartoft, glad amatör.",
-      "link": "https://jensganman.substack.com/p/brev-532-camilla-kvartoft-glad-amator",
-      "description": "SVT & SR gaslightar svenska folket om elkrisen / Varf&#246;r vet inte alla svenskar vem hon &#228;r? / G&#246;r misstag alltid, hela tiden &#8211; f&#229; m&#229;nadsl&#246;n p&#229; 1,4 miljoner / Specialpartiledardebatten vi vill se / M.m.",
-      "pubDate": null,
-      "source": "Jens Ganman",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=jensganman.substack.com&sz=64",
-      "sourceType": "blog",
-      "topics": [
-        "Debatt"
-      ]
-    },
-    {
-      "title": "BREV 530 – Sänd ut Hitlers tal över Växjö.",
-      "link": "https://jensganman.substack.com/p/brev-530-sand-ut-hitlers-tal-over",
-      "description": "Socialdemokraterna &#228;r j&#228;mst&#228;lldhetens d&#246;dgr&#228;vare / De h&#246;ga elpriserna &#8211; en naturlag? / Vi m&#229;ste hj&#228;lpas &#229;t att h&#229;lla ett &#246;ga p&#229; Fredrick Federley / Det strukturella missn&#246;jet / Negermagasinet / M.m.",
-      "pubDate": null,
-      "source": "Jens Ganman",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=jensganman.substack.com&sz=64",
-      "sourceType": "blog",
-      "topics": [
-        "S"
-      ]
-    },
-    {
-      "title": "BREV 529 – Därför vågar Damberg inte prata med Riks.",
-      "link": "https://jensganman.substack.com/p/brev-529-darfor-vagar-damberg-inte",
-      "description": "Palestinske hedersknyffeln i Torsby / De borde ha suttit vid honn&#246;rsbordet i Bl&#229; Hallen / C-kriget i &#214;stersund forts&#228;tter / Kulturministerns fru sinnebilden f&#246;r detta meme / Morgan J:s n&#228;rmste man /",
-      "pubDate": null,
-      "source": "Jens Ganman",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=jensganman.substack.com&sz=64",
-      "sourceType": "blog",
-      "topics": [
-        "S"
-      ]
-    },
-    {
-      "title": "BREV 522 – Vitt slödder.",
-      "link": "https://jensganman.substack.com/p/brev-522-vitt-slodder",
-      "description": "La Gabrielsson skulle ta honom i armbrytning / Dambergs m&#246;rka arv / En blunddocka i Aktuellt / Sveriges viktigaste politiska fr&#229;ga / Ygemans nya jobb / Vilket Europa ska vi ha Fredde? / M.m., m.fl.",
-      "pubDate": null,
-      "source": "Jens Ganman",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=jensganman.substack.com&sz=64",
-      "sourceType": "blog",
-      "topics": [
-        "S"
-      ]
-    },
-    {
-      "title": "BREV 521 – Formuleringen som sänkte sossarna.",
-      "link": "https://jensganman.substack.com/p/brev-521-formuleringen-som-sankte",
-      "description": "Den centerpartistiska varb&#246;lden spricker / Start-paket fullt av n&#246;tter / Har hon huvudet s&#229; l&#229;ngt uppe i sin egen r-v att hon inte ser hur dumt hon uttrycker sig? / Ett hj&#228;rnsl&#228;pp jag inte gl&#246;mmer /",
-      "pubDate": null,
-      "source": "Jens Ganman",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=jensganman.substack.com&sz=64",
-      "sourceType": "blog",
-      "topics": [
-        "C"
-      ]
-    },
-    {
-      "title": "BREV 517 – Socialdemokraterna vallade bort sig.",
-      "link": "https://jensganman.substack.com/p/brev-517-socialdemokraterna-vallade",
-      "description": "Detta ing&#229;r i moderaternas mutpaket till C / Hela ledningen m&#229;ste bort / N&#228;sta stora valfr&#229;ga / &#8220;I Can&#8217;t Believe It&#8217;s islam!&#8221; / Samerna &#228;r lika hemska som oss / F&#228;lldin g&#229;r igen / M.m., m.fl.",
-      "pubDate": null,
-      "source": "Jens Ganman",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=jensganman.substack.com&sz=64",
-      "sourceType": "blog",
-      "topics": [
-        "S",
-        "M"
-      ]
     }
   ],
   "podcasts": [
+    {
+      "title": "Inläst: När blir C:s värdegrund ett hot mot friheten?",
+      "link": "https://pod.space/kvartal/inlast-nar-blir-cs-vardegrund-ett-hot-mot-friheten",
+      "description": "En artikel av Johanna Denize SVT talar gråtande centerpartister om människosyn och värderingar som aldrig får förhandlas bort. Men deras inbillade monopol på humanism är ett självförhärligande av sällan skådat slag – och ett sätt att manipulera väljarna. Den goda sidan behöver inte smutsa ner sig med realpolitik och ta itu med mord, gängbråk, våldtäkter, hedersproblematik och fusk. Det överlåter man åt den andra, onda sidan, vars omsorg om offren det sedan talas tyst om, skriver Johanna Denize. Inläsare: Cassandra Alm",
+      "pubDate": "2026-12-21T05:30:00Z",
+      "source": "Kvartal",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "C"
+      ]
+    },
     {
       "title": "Inläst: Jag underskattade Ulf Kristersson",
       "link": "https://pod.space/kvartal/inlast-jag-underskattade-ulf-kristersson",
@@ -617,21 +533,6 @@
       "sourceType": "podcast",
       "topics": [
         "L"
-      ]
-    },
-    {
-      "title": "Ebba Busch fick själv mota bort inkräktaren | Veckopanelen",
-      "link": "https://pod.space/kvartal/moula-s-befinner-sig-i-en-djup-kris-veckopanelen",
-      "description": "En man tar sig in i utrikesminister Ebba Buschs hem, och hon får själv mota bort honom. Dana Pourkmeylian säger att Busch hade blivit ”vår andra Anna Lindh” om mannen haft en kniv. Hon vill att Säpocheferna kallas upp till Regeringskansliet med en plan. Payam Moula ifrågasätter hur mannen alls kan komma fram till bostaden. Lars Trägårdh lyfter risken för ett polissamhälle, medan Moula skiljer på tillgängliga politiker och skyddet av deras hem. Regeringens övergångsbudget väcker också frågan om Centerpartiets förhållande till Sverigedemokraterna. Moula anklagar C för att inte kunna tala sanning om samarbetet, och Pourkmeylian kritiserar partiets röda linjer. Trägårdh försvarar förhandlingar med alla partier.",
-      "pubDate": "2026-12-14T17:00:00Z",
-      "source": "Kvartal",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "SD",
-        "C",
-        "KD",
-        "MP"
       ]
     }
   ]
