@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T07:27:24.408224Z",
+  "updated_at": "2026-12-21T17:00:49.401785Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,6 +79,94 @@
   ],
   "news": [
     {
+      "title": "Tonåringar misstänks för terrorplaner mot partihögkvarter i Paris",
+      "link": "https://www.sverigesradio.se/artikel/9369431",
+      "description": "Två tonåringar har häktats i Frankrike misstänkta för terrorplaner mot bland annat vänsterpartiet Det okuvade Frankrikes högkvarter i Paris. Partiet kritiserar att det inte informerats om hotet utan läste om det först flera månader senare i tidningen Le Monde. De misstänktas digitala miljöer beskrivs som våldsbejakande utan tydlig ideologi och med inspiration från både jihadism och högerextremism.",
+      "pubDate": "2026-12-21T16:44:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "V"
+      ]
+    },
+    {
+      "title": "Nooshi Dadgostar kritiserar regeringen för höga elpriser",
+      "link": "https://www.expressen.se/nyheter/politik/nooshi-dadgostar-kritiserar-regeringen-for-hoga-elpriser/",
+      "description": "Ulf Kristersson säger att Sverige är orimligt påverkat av ”andra länders energipolitik”.&nbsp; Nooshi Dadgostar (V) lägger i stället skulden på statsministern själv. –&nbsp;Regeringen pratar tvärtomspråket och för svenskarna bakom ljuset, säger hon.",
+      "pubDate": "2026-12-21T14:56:12Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M",
+        "V",
+        "Regeringsbildning"
+      ]
+    },
+    {
+      "title": "Därför nobbade de SVT-dokumentären",
+      "link": "https://www.expressen.se/podcast/politikrummet-1/darfor-nobbade-de-svt-dokumentaren/",
+      "description": "Politikhösten 2026 slutade med en osannolik segrare. Var allt en konspiration av Centerpartiet – och vad har nästa år att bjuda på?&nbsp; Och vad visar egentligen SVT:s dokumentär om regeringsbildningen? Lyssna på ”Politikrummet”.",
+      "pubDate": "2026-12-21T14:39:57Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C",
+        "Regeringsbildning"
+      ]
+    },
+    {
+      "title": "Kristersson ger Stegra hopp: Avvisar inte statligt ägande",
+      "link": "https://www.sverigesradio.se/artikel/9369273",
+      "description": "Regeringen är oenig om huruvida staten ska hjälpa det krisande stålbolaget Stegra. Liberalerna och Sverigedemokraterna är skeptiska men statsminister Ulf Kristersson säger att beslutet är långt i från klart. Kristersson (M) är mindre kategorisk – först ska finansdepartementet göra en analys, men att partier är kritiska är inte avgörande för statsministern.",
+      "pubDate": "2026-12-21T12:47:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M",
+        "SD",
+        "L",
+        "Regeringsbildning"
+      ]
+    },
+    {
+      "title": "Granskning: Valmyndighetens stöd till kommunerna brister",
+      "link": "https://www.sverigesradio.se/artikel/9369155",
+      "description": "Valmyndighetens stöd till kommunerna inför valen har flera brister och behöver effektiviseras, enligt en ny granskning från Riksrevisionen. Kommunernas storlek och resurser varierar, men stödet är i stor utsträckning detsamma och ibland försenat, enligt granskningen. ”Risken är att det kan leda till att valen inte kan genomföras på ett så säkert sätt som är nödvändigt”, säger granskningens projektledare Hedvig Tängdén.",
+      "pubDate": "2026-12-21T11:12:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": []
+    },
+    {
+      "title": "Ekot frias i Granskningsnämnden – för Busch-utfrågning",
+      "link": "https://www.sverigesradio.se/artikel/9369170",
+      "description": "Ekot frias av en enig Granskningsnämnd när det gäller utfrågningen av KD-ledaren Ebba Bush inför valet. Kristdemokraterna anmälde programmet eftersom man ansåg att Ekot använde siffror om vårdköer på ett osakligt sätt och att det kunde påverka valet. Men Granskningsnämnden skriver i sitt beslut att Sveriges Radio gjort en tillräcklig saklighetskontroll och att programmet därför inte stred mot kravet på saklighet.",
+      "pubDate": "2026-12-21T11:05:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "KD"
+      ]
+    },
+    {
+      "title": "Bengt Westerberg: Nej, Bengt Ohlsson, vi är inte klara med Sverigedemokraterna",
+      "link": "https://www.dn.se/kultur/bengt-westerberg-nej-bengt-ohlsson-vi-ar-inte-klara-med-sverigedemokraterna/",
+      "description": "Bengt Ohlsson tycker att uppståndelsen kring Sverigedemokraterna är överdriven och vill mäta de andra partiernas avstånd till SD med enheten ”Westerberg”. Men hans kritik bygger på missförstånd, menar Bengt Westerberg, tidigare partiledare för Folkpartiet, i en replik.",
+      "pubDate": "2026-12-21T10:23:27Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "SD"
+      ]
+    },
+    {
       "title": "Elfva Barrio: Det finns en anledning till att förstagångsväljare skyr Socialdemokraterna",
       "link": "https://www.dn.se/kultur/elfva-barrio-det-finns-en-anledning-till-att-forstagangsvaljare-skyr-socialdemokraterna/",
       "description": "Äldre sossar minns välfärdsbygget – vi andra växte upp med utförsäljningarna. För min generation är Stefan Löfvens enande av partiet en serie hopplösa kompromisser, inget alternativ för framtiden, skriver Elfva Barrio.",
@@ -130,18 +218,6 @@
       ]
     },
     {
-      "title": "Kristersson: S och SD kommer hitta varandra",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=92913017-efc4-48c1-a99a-53e70542da78",
-      "description": "”De kommer hitta varandra”",
-      "pubDate": "2026-12-20T22:45:45Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M"
-      ]
-    },
-    {
       "title": "DN Debatt. ”Varför vägrar C-ledningen att svara på frågor från gräsrötterna?”",
       "link": "https://www.dn.se/debatt/varfor-vagrar-c-ledningen-att-svara-pa-fragor-fran-grasrotterna/",
       "description": "DN DEBATT. Centerpartiet gick framåt i valet och knep fem ministerposter. Vi borde vara ett parti som mår bra och dricker glögg tillsammans i jul. Så blir det inte. Centern har aldrig mått sämre i partiets långa historia. Och vi gräsrötter har en rad frågor som partiledningen inte vill besvara, skriver kyrko- och lokalpolitikern Olle Eriksson (C).",
@@ -189,81 +265,6 @@
       "topics": [
         "S",
         "C"
-      ]
-    },
-    {
-      "title": "Elisabeth Thand Ringqvist (C) om SD efter mötet: ”Då måste vi kunna lämna”",
-      "link": "https://www.svt.se/nyheter/inrikes/elisabeth-thand-ringqvist-c-om-sd-efter-motet-da-maste-vi-kunna-lamna",
-      "description": "Kort efter ödesmötet, där Centerpartiet meddelade att de skulle rösta ja till Ulf Kristersson, sa Elisabeth Thand Ringqvist att partiet skulle kunna lämna regeringen. Det om beroendet av SD skulle bli för stort. – Då måste man alltid vara beredd att utvärdera, och kunna lämna om det är så, säger C-ledaren i dokumentären ”Jakten på makten”.",
-      "pubDate": "2026-12-20T05:06:14Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "C"
-      ]
-    },
-    {
-      "title": "Åkesson inför valet av Kristersson: ”Det var lite tanken”",
-      "link": "https://www.svt.se/nyheter/inrikes/akesson-infor-valet-av-kristersson-det-var-lite-tanken",
-      "description": "Sverigedemokraterna var avgörande i spelet om att Ulf Kristersson (M) kunde väljas till statsminister på nytt. När SVT följde Jimmie Åkesson inför voteringen var han på mycket gott humör. – Glöm nu inte, vi sa att vi skulle trycka rött. Vi har bara lurat alla, skämtar han i dokumentären ”Jakten på makten”.",
-      "pubDate": "2026-12-20T05:05:34Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "SD",
-        "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "Insändare. Socialdemokraterna har utvisat människor i över hundra år",
-      "link": "https://www.dn.se/insandare/socialdemokraterna-har-utvisat-manniskor-i-over-hundra-ar/",
-      "description": "INSÄNDARE. Partiet vill framstå som det humana alternativet i svensk politik men historien visar något annat. Det är hårda ord om solidaritet i talen men utvisningar i praktiken, skriver Tomas Eriksson.",
-      "pubDate": "2026-12-20T04:00:00Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S"
-      ]
-    },
-    {
-      "title": "Dousa: Ingen ny riktning i migrationspolitiken",
-      "link": "https://www.dn.se/sverige/dousa-ingen-ny-riktning-i-migrationspolitiken/",
-      "description": "SD-ledaren Jimmie Åkesson anklagar migrationsminister Benjamin Dousa (M) för att vilja driva en mjukare migrationspolitik. Men Dousa har inga sådana planer. – Det blir ingen ny riktning, säger han till Aftonbladet.",
-      "pubDate": "2026-12-19T16:12:36Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "SD"
-      ]
-    },
-    {
-      "title": "”Elisabeth Thand Ringqvist ville alltid gå högerut”",
-      "link": "https://www.dn.se/sverige/elisabeth-thand-ringqvist-ville-alltid-ga-hogerut/",
-      "description": "ÖSTERSUND-ÖRNSKÖLDSVIK. I bräschen för Centerpartiets högergir gick en 37-årig politisk kolumnist från Örnsköldsvik. Karin Källström hävdar att Elisabeth Thand Ringqvist alltid ville att Centerpartiet skulle ta plats i en högerregering.",
-      "pubDate": "2026-12-19T05:22:13Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C"
-      ]
-    },
-    {
-      "title": "Insändare. Moderaterna vill göra Stockholm till en ohälsosam stad att leva i",
-      "link": "https://www.dn.se/insandare/moderaterna-vill-gora-stockholm-till-en-ohalsosam-stad-att-leva-i/",
-      "description": "INSÄNDARE. I diskussionen om Sveavägens ombyggnad visar Moderaterna att egenintresse går före allt. Fortsatt bilism i en stad som Stockholm gör det svårare att leva, skriver Anders Jonsson.",
-      "pubDate": "2026-12-19T04:00:00Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M"
       ]
     }
   ],
@@ -343,6 +344,46 @@
     }
   ],
   "podcasts": [
+    {
+      "title": "Bohlin vill ta strid med EU | Veckopanelen",
+      "link": "https://pod.space/kvartal/bohlin-vill-ta-strid-med-eu-veckopanelen",
+      "description": "Elpriserna pressar hushåll och företag, och Karl-Oskar Bohlin bjuder in oppositionen till samtal. Kent Persson välkomnar att han är beredd att ta strid med EU. Linda Snecker kallar läget ett marknadsmisslyckande och vill att staten ska äga elnätet. Hon invänder mot att låta marknaden lösa problemen: ”marknaden har misslyckats kapitalt”. Stefan Stern pekar i stället på politiska beslut om kärnkraft, elmarknaden och elskatten. Han vill se mer elproduktion i södra Sverige och anser att Vänsterpartiets Sverigepriser strider mot EU:s beslut. Han varnar också för att Socialdemokraternas folkhemsel gör ny elproduktion olönsam. Snecker tror att Vänsterpartiet kan se en uppgörelse som en vinst, särskilt som en markering mot Socialdemokraterna. Men hon pekar ut Sverigedemokraternas inställning till samarbeten som den stora utmaningen. Veckopanelen med Stefan Stern, Linda Snecker, Kent Persson. Programledare: Staffan Dopping",
+      "pubDate": "2026-12-21T17:00:00Z",
+      "source": "Kvartal",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "S",
+        "SD",
+        "V",
+        "MP"
+      ]
+    },
+    {
+      "title": "Panelen ryker ihop om SVT:s kommentar | Veckopanelen",
+      "link": "https://pod.space/kvartal/panelen-ryker-ihop-om-svts-kommentar-veckopanelen",
+      "description": "SVT:s kommentar om elpriserna får kritik. Stefan Stern menar att det är lätt att kalla svenska företag bortskämda från ett skattefinansierat elfenbenstorn. Kent Persson beskriver kommentaren som ”på gränsen till provocerande”. Linda Snecker vill inte recensera journalisten och menar att samtalet handlar om att ”basha SVT”. Snecker kopplar de höga elpriserna till privat ägande och energibolagens vinster. Stern invänder att även statliga Vattenfall och Svenska kraftnät tjänar pengar. Han vill bygga kraftvärmeverk i södra Sverige och kombinera dem med kärnkraft. Snecker vill ge de statliga aktörerna andra direktiv och frågar hur pengarna kan användas i stället för att ligga på hög. Veckopanelen med Stefan Stern, Linda Snecker, Kent Persson. Programledare: Staffan Dopping",
+      "pubDate": "2026-12-21T15:30:00Z",
+      "source": "Kvartal",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "MP"
+      ]
+    },
+    {
+      "title": "Kvartal Idag: Så ska Åkesson fixa SD:s identitetskris",
+      "link": "https://pod.space/kvartal/kvartal-idag-sa-ska-akesson-fixa-sds-identitetskris",
+      "description": "Pelle Zackrisson om strategin framåt. Jerneck sågar Anders Borgs bostadsförslag. Kristersson utesluter inte ägande i Stegra. Och böneutrop och kyrkklockor likställda? Programledare: Carmen Dickson.",
+      "pubDate": "2026-12-21T15:07:29Z",
+      "source": "Kvartal",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "M",
+        "SD"
+      ]
+    },
     {
       "title": "Inläst: När blir C:s värdegrund ett hot mot friheten?",
       "link": "https://pod.space/kvartal/inlast-nar-blir-cs-vardegrund-ett-hot-mot-friheten",
@@ -497,42 +538,6 @@
       "topics": [
         "S",
         "SD"
-      ]
-    },
-    {
-      "title": "Moula: ”S befinner sig i en djup kris” | Veckopanelen",
-      "link": "https://pod.space/kvartal/moula-s-befinner-sig-i-en-djup-kris-veckopanelen-9bd99971-bf8a-4dad-a426-c36eaabb5dc9",
-      "description": "Vem ska leda Socialdemokraterna efter Magdalena Andersson? Payam Moula ger inget rakt besked om hon borde avgå. När han pressas på sin egen favorit pekar han ut Erik Nises i Borlänge. Moula beskriver honom som handlingskraftig och säger att varken Andersson eller Stefan Löfven är några stora visionärer. Dana Pourkmeylian tycker däremot att Andersson borde lämna och föreslår Aida Hadžialić. Lars Trägårdh lyfter Lawen Redar och vill se ett snabbt beslut om ledarskapet för att ge utrymme åt förnyelse. Moula framhåller att Andersson är omtyckt och att valet av S-ledare är ett pussel där stad, land och fack ska bli nöjda. Han skiljer mellan kandidater med erfarenhet som statsråd och namn som kan stå för förnyelse.",
-      "pubDate": "2026-12-15T14:09:01Z",
-      "source": "Kvartal",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "S"
-      ]
-    },
-    {
-      "title": "Inläst: S är inte längre politikens mittpunkt",
-      "link": "https://pod.space/kvartal/inlast-s-ar-inte-langre-politikens-mittpunkt",
-      "description": "Payam Moula ser flera historiska skiften; med Centerpartiets besked har den sista spärren mot SD fallit i riksdagen. När folkrörelserna försvagas och idéerna tappar kraft segrar Näringslivets påverkansarbete. Resultatet är att Sverige nu står helt utan vänsterliberala partier. Samt att mytologin om S kan spricka, menar han. Inläsare: Nathalie Rothschild",
-      "pubDate": "2026-12-15T05:30:00Z",
-      "source": "Kvartal",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "C"
-      ]
-    },
-    {
-      "title": "Under all kritik: Är L verkligen på väg att bli liberaler?",
-      "link": "https://pod.space/kvartal/under-all-kritik-ar-l-verkligen-pa-vag-att-bli-liberaler",
-      "description": "En flicka ska få lära sig simma även om hennes föräldrar motsätter sig det. Så långt är Anna-Karin och Ivar helt överens med jämställdhetsminister Romina Pourmokhtari. Men så småningom blir flickan vuxen och får kanske egna barn. Hur mycket tycker Liberalerna att hon ska få bestämma själv då?",
-      "pubDate": "2026-12-15T05:00:00Z",
-      "source": "Kvartal",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "L"
       ]
     }
   ]
