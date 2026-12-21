@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T17:00:49.401785Z",
+  "updated_at": "2026-12-21T23:41:53.149455Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,6 +79,42 @@
   ],
   "news": [
     {
+      "title": "Suhonen döms för förtal: ”Ber om ursäkt”",
+      "link": "https://www.sverigesradio.se/artikel/9369656",
+      "description": "Den socialdemokratiskt kopplade debattören Daniel Suhonen döms till skadestånd för förtal mot SD-toppen Gustav Gellerbrandts sambo. Daniel Suhonen fälls i en så kallad tredskodom, vilket innebär att den som har stämts inte har svarat rätten. Suhonen hävdar att det handlar om ett missförstånd och har överklagat, samtidigt erkänner han förtal och går med på att betala halva skadeståndet.",
+      "pubDate": "2026-12-21T20:21:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S"
+      ]
+    },
+    {
+      "title": "Bohlin slår tillbaka efter Dadgostars elpriskritik",
+      "link": "https://www.expressen.se/nyheter/politik/bohlin-slar-tillbaka-efter-dadgostars-elpriskritik/",
+      "description": "Regeringen har sig själv att skylla för de höga elpriserna, enligt Nooshi Dadgostar. Nu slår energiminister Carl-Oskar Bohlin (M) tillbaka – och erbjuder sig att träffa V-ledaren på nytt. – Då kan hon komma hit på departementet dagen före julafton, säger han.",
+      "pubDate": "2026-12-21T19:56:50Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "V"
+      ]
+    },
+    {
+      "title": "S-profilen Daniel Suhonen måste betala för förtal",
+      "link": "https://www.expressen.se/nyheter/sverige/s-profilen-daniel-suhonen-maste-betala-for-fortal/",
+      "description": "Den socialdemokratiske debattören Daniel Suhonen pekade ut en kvinnlig SD-tjänsteman som ”förmodligen rysk agent”. Nu måste Suhonen betala skadestånd till SD-kvinnan. Det framgår av en dom i ett tvistemål som Riks rapporterar om.",
+      "pubDate": "2026-12-21T19:18:20Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S"
+      ]
+    },
+    {
       "title": "Tonåringar misstänks för terrorplaner mot partihögkvarter i Paris",
       "link": "https://www.sverigesradio.se/artikel/9369431",
       "description": "Två tonåringar har häktats i Frankrike misstänkta för terrorplaner mot bland annat vänsterpartiet Det okuvade Frankrikes högkvarter i Paris. Partiet kritiserar att det inte informerats om hotet utan läste om det först flera månader senare i tidningen Le Monde. De misstänktas digitala miljöer beskrivs som våldsbejakande utan tydlig ideologi och med inspiration från både jihadism och högerextremism.",
@@ -88,33 +124,6 @@
       "sourceType": "news",
       "topics": [
         "V"
-      ]
-    },
-    {
-      "title": "Nooshi Dadgostar kritiserar regeringen för höga elpriser",
-      "link": "https://www.expressen.se/nyheter/politik/nooshi-dadgostar-kritiserar-regeringen-for-hoga-elpriser/",
-      "description": "Ulf Kristersson säger att Sverige är orimligt påverkat av ”andra länders energipolitik”.&nbsp; Nooshi Dadgostar (V) lägger i stället skulden på statsministern själv. –&nbsp;Regeringen pratar tvärtomspråket och för svenskarna bakom ljuset, säger hon.",
-      "pubDate": "2026-12-21T14:56:12Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "V",
-        "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "Därför nobbade de SVT-dokumentären",
-      "link": "https://www.expressen.se/podcast/politikrummet-1/darfor-nobbade-de-svt-dokumentaren/",
-      "description": "Politikhösten 2026 slutade med en osannolik segrare. Var allt en konspiration av Centerpartiet – och vad har nästa år att bjuda på?&nbsp; Och vad visar egentligen SVT:s dokumentär om regeringsbildningen? Lyssna på ”Politikrummet”.",
-      "pubDate": "2026-12-21T14:39:57Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C",
-        "Regeringsbildning"
       ]
     },
     {
@@ -130,28 +139,6 @@
         "SD",
         "L",
         "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "Granskning: Valmyndighetens stöd till kommunerna brister",
-      "link": "https://www.sverigesradio.se/artikel/9369155",
-      "description": "Valmyndighetens stöd till kommunerna inför valen har flera brister och behöver effektiviseras, enligt en ny granskning från Riksrevisionen. Kommunernas storlek och resurser varierar, men stödet är i stor utsträckning detsamma och ibland försenat, enligt granskningen. ”Risken är att det kan leda till att valen inte kan genomföras på ett så säkert sätt som är nödvändigt”, säger granskningens projektledare Hedvig Tängdén.",
-      "pubDate": "2026-12-21T11:12:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": []
-    },
-    {
-      "title": "Ekot frias i Granskningsnämnden – för Busch-utfrågning",
-      "link": "https://www.sverigesradio.se/artikel/9369170",
-      "description": "Ekot frias av en enig Granskningsnämnd när det gäller utfrågningen av KD-ledaren Ebba Bush inför valet. Kristdemokraterna anmälde programmet eftersom man ansåg att Ekot använde siffror om vårdköer på ett osakligt sätt och att det kunde påverka valet. Men Granskningsnämnden skriver i sitt beslut att Sveriges Radio gjort en tillräcklig saklighetskontroll och att programmet därför inte stred mot kravet på saklighet.",
-      "pubDate": "2026-12-21T11:05:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "KD"
       ]
     },
     {
@@ -264,6 +251,19 @@
       "sourceType": "news",
       "topics": [
         "S",
+        "C"
+      ]
+    },
+    {
+      "title": "Elisabeth Thand Ringqvist (C) om SD efter mötet: ”Då måste vi kunna lämna”",
+      "link": "https://www.svt.se/nyheter/inrikes/elisabeth-thand-ringqvist-c-om-sd-efter-motet-da-maste-vi-kunna-lamna",
+      "description": "Kort efter ödesmötet, där Centerpartiet meddelade att de skulle rösta ja till Ulf Kristersson, sa Elisabeth Thand Ringqvist att partiet skulle kunna lämna regeringen. Det om beroendet av SD skulle bli för stort. – Då måste man alltid vara beredd att utvärdera, och kunna lämna om det är så, säger C-ledaren i dokumentären ”Jakten på makten”.",
+      "pubDate": "2026-12-20T05:06:14Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M",
         "C"
       ]
     }
