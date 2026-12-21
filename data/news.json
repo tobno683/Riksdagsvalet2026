@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T22:03:24.400148Z",
+  "updated_at": "2026-12-21T01:24:05.343030Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -82,7 +82,7 @@
       "title": "Kristersson: S och SD kommer hitta varandra",
       "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=92913017-efc4-48c1-a99a-53e70542da78",
       "description": "”De kommer hitta varandra”",
-      "pubDate": "2026-12-20T21:38:39Z",
+      "pubDate": "2026-12-20T22:45:45Z",
       "source": "Expressen",
       "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
       "sourceType": "news",
@@ -292,18 +292,6 @@
       ]
     },
     {
-      "title": "Lägg av med testballonger om SD",
-      "link": "https://www.dagensarena.se/opinion/lagg-av-med-testballonger-om-sd/",
-      "description": "Inga skäl att samarbeta med parti som vill både Socialdemokratin och Sverige illa. Inlägget Lägg av med testballonger om SD dök först upp på Dagens Arena .",
-      "pubDate": "2026-12-17T00:28:04Z",
-      "source": "Dagens Arena",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dagensarena.se&sz=64",
-      "sourceType": "blog",
-      "topics": [
-        "S"
-      ]
-    },
-    {
       "title": "Riksrevisionen pulvriserar S historierevisionism",
       "link": "https://ledarsidorna.se/riksrevisionen-pulvriserar-s-historierevisionism/",
       "description": "Socialdemokraternas partiledare Magdalena Andersson har på tio år gått från att vilja avveckla kärnkraften till att kalla den nödvändig. Omsvängningen har skett under galgen. Men de bärande delarna av hennes försvar, att nedläggningarna under hennes tid som finansminister var marknadens beslut och inte politikens, håller inte. Det visade Riksrevisionen i sin granskning av svensk energipolitik. [&#8230;]",
@@ -362,6 +350,91 @@
       "sourceType": "blog",
       "topics": [
         "S"
+      ]
+    },
+    {
+      "title": "BREV 536 – SVT:s nya dokumentär avslöjar något obarmhärtigt.",
+      "link": "https://jensganman.substack.com/p/brev-536-svts-nya-dokumentar-avslojar",
+      "description": "Hon har inte sagt en enda intressant sak i hela sitt liv / Vidriga &#246;knamn p&#229; Thand Ringqvist / Res en staty &#246;ver denne man / F&#246;rnumstiga tanter med handskrivna wellpappskyltar / M.m., m.fl.",
+      "pubDate": null,
+      "source": "Jens Ganman",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=jensganman.substack.com&sz=64",
+      "sourceType": "blog",
+      "topics": [
+        "C"
+      ]
+    },
+    {
+      "title": "BREV 532 – Camilla Kvartoft, glad amatör.",
+      "link": "https://jensganman.substack.com/p/brev-532-camilla-kvartoft-glad-amator",
+      "description": "SVT & SR gaslightar svenska folket om elkrisen / Varf&#246;r vet inte alla svenskar vem hon &#228;r? / G&#246;r misstag alltid, hela tiden &#8211; f&#229; m&#229;nadsl&#246;n p&#229; 1,4 miljoner / Specialpartiledardebatten vi vill se / M.m.",
+      "pubDate": null,
+      "source": "Jens Ganman",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=jensganman.substack.com&sz=64",
+      "sourceType": "blog",
+      "topics": [
+        "Debatt"
+      ]
+    },
+    {
+      "title": "BREV 530 – Sänd ut Hitlers tal över Växjö.",
+      "link": "https://jensganman.substack.com/p/brev-530-sand-ut-hitlers-tal-over",
+      "description": "Socialdemokraterna &#228;r j&#228;mst&#228;lldhetens d&#246;dgr&#228;vare / De h&#246;ga elpriserna &#8211; en naturlag? / Vi m&#229;ste hj&#228;lpas &#229;t att h&#229;lla ett &#246;ga p&#229; Fredrick Federley / Det strukturella missn&#246;jet / Negermagasinet / M.m.",
+      "pubDate": null,
+      "source": "Jens Ganman",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=jensganman.substack.com&sz=64",
+      "sourceType": "blog",
+      "topics": [
+        "S"
+      ]
+    },
+    {
+      "title": "BREV 529 – Därför vågar Damberg inte prata med Riks.",
+      "link": "https://jensganman.substack.com/p/brev-529-darfor-vagar-damberg-inte",
+      "description": "Palestinske hedersknyffeln i Torsby / De borde ha suttit vid honn&#246;rsbordet i Bl&#229; Hallen / C-kriget i &#214;stersund forts&#228;tter / Kulturministerns fru sinnebilden f&#246;r detta meme / Morgan J:s n&#228;rmste man /",
+      "pubDate": null,
+      "source": "Jens Ganman",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=jensganman.substack.com&sz=64",
+      "sourceType": "blog",
+      "topics": [
+        "S"
+      ]
+    },
+    {
+      "title": "BREV 522 – Vitt slödder.",
+      "link": "https://jensganman.substack.com/p/brev-522-vitt-slodder",
+      "description": "La Gabrielsson skulle ta honom i armbrytning / Dambergs m&#246;rka arv / En blunddocka i Aktuellt / Sveriges viktigaste politiska fr&#229;ga / Ygemans nya jobb / Vilket Europa ska vi ha Fredde? / M.m., m.fl.",
+      "pubDate": null,
+      "source": "Jens Ganman",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=jensganman.substack.com&sz=64",
+      "sourceType": "blog",
+      "topics": [
+        "S"
+      ]
+    },
+    {
+      "title": "BREV 521 – Formuleringen som sänkte sossarna.",
+      "link": "https://jensganman.substack.com/p/brev-521-formuleringen-som-sankte",
+      "description": "Den centerpartistiska varb&#246;lden spricker / Start-paket fullt av n&#246;tter / Har hon huvudet s&#229; l&#229;ngt uppe i sin egen r-v att hon inte ser hur dumt hon uttrycker sig? / Ett hj&#228;rnsl&#228;pp jag inte gl&#246;mmer /",
+      "pubDate": null,
+      "source": "Jens Ganman",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=jensganman.substack.com&sz=64",
+      "sourceType": "blog",
+      "topics": [
+        "C"
+      ]
+    },
+    {
+      "title": "BREV 517 – Socialdemokraterna vallade bort sig.",
+      "link": "https://jensganman.substack.com/p/brev-517-socialdemokraterna-vallade",
+      "description": "Detta ing&#229;r i moderaternas mutpaket till C / Hela ledningen m&#229;ste bort / N&#228;sta stora valfr&#229;ga / &#8220;I Can&#8217;t Believe It&#8217;s islam!&#8221; / Samerna &#228;r lika hemska som oss / F&#228;lldin g&#229;r igen / M.m., m.fl.",
+      "pubDate": null,
+      "source": "Jens Ganman",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=jensganman.substack.com&sz=64",
+      "sourceType": "blog",
+      "topics": [
+        "S",
+        "M"
       ]
     }
   ],
