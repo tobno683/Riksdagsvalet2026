@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T23:41:53.149455Z",
+  "updated_at": "2026-12-22T04:36:50.834684Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -127,21 +127,6 @@
       ]
     },
     {
-      "title": "Kristersson ger Stegra hopp: Avvisar inte statligt ägande",
-      "link": "https://www.sverigesradio.se/artikel/9369273",
-      "description": "Regeringen är oenig om huruvida staten ska hjälpa det krisande stålbolaget Stegra. Liberalerna och Sverigedemokraterna är skeptiska men statsminister Ulf Kristersson säger att beslutet är långt i från klart. Kristersson (M) är mindre kategorisk – först ska finansdepartementet göra en analys, men att partier är kritiska är inte avgörande för statsministern.",
-      "pubDate": "2026-12-21T12:47:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "SD",
-        "L",
-        "Regeringsbildning"
-      ]
-    },
-    {
       "title": "Bengt Westerberg: Nej, Bengt Ohlsson, vi är inte klara med Sverigedemokraterna",
       "link": "https://www.dn.se/kultur/bengt-westerberg-nej-bengt-ohlsson-vi-ar-inte-klara-med-sverigedemokraterna/",
       "description": "Bengt Ohlsson tycker att uppståndelsen kring Sverigedemokraterna är överdriven och vill mäta de andra partiernas avstånd till SD med enheten ”Westerberg”. Men hans kritik bygger på missförstånd, menar Bengt Westerberg, tidigare partiledare för Folkpartiet, i en replik.",
@@ -265,6 +250,20 @@
       "topics": [
         "M",
         "C"
+      ]
+    },
+    {
+      "title": "Åkesson inför valet av Kristersson: ”Det var lite tanken”",
+      "link": "https://www.svt.se/nyheter/inrikes/akesson-infor-valet-av-kristersson-det-var-lite-tanken",
+      "description": "Sverigedemokraterna var avgörande i spelet om att Ulf Kristersson (M) kunde väljas till statsminister på nytt. När SVT följde Jimmie Åkesson inför voteringen var han på mycket gott humör. – Glöm nu inte, vi sa att vi skulle trycka rött. Vi har bara lurat alla, skämtar han i dokumentären ”Jakten på makten”.",
+      "pubDate": "2026-12-20T05:05:34Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M",
+        "SD",
+        "Regeringsbildning"
       ]
     }
   ],
