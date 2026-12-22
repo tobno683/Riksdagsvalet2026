@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T04:36:50.834684Z",
+  "updated_at": "2026-12-22T12:14:52.708719Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,51 +79,78 @@
   ],
   "news": [
     {
-      "title": "Suhonen döms för förtal: ”Ber om ursäkt”",
-      "link": "https://www.sverigesradio.se/artikel/9369656",
-      "description": "Den socialdemokratiskt kopplade debattören Daniel Suhonen döms till skadestånd för förtal mot SD-toppen Gustav Gellerbrandts sambo. Daniel Suhonen fälls i en så kallad tredskodom, vilket innebär att den som har stämts inte har svarat rätten. Suhonen hävdar att det handlar om ett missförstånd och har överklagat, samtidigt erkänner han förtal och går med på att betala halva skadeståndet.",
-      "pubDate": "2026-12-21T20:21:00Z",
+      "title": "Insändare. Sverige måste få en rimligare migrationspolitik",
+      "link": "https://www.dn.se/insandare/sverige-maste-fa-en-rimligare-migrationspolitik/",
+      "description": "INSÄNDARE. Ingen liberal demokrati i Europa lär ha dylika hjärtlösa och skadliga lagar som Sverige. När statsminister Ulf Kristersson (M) från talarstolen säger att människor som sköter sig och försörjer sig ska få stanna i vårt land måste det få praktiska konsekvenser, skriver Maud Edgren Schori och Pierre Schori, som arbetat med flyktingar i Sverige och för FN i Afrika och Georgien.",
+      "pubDate": "2026-12-22T12:12:20Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M",
+        "Regeringsbildning"
+      ]
+    },
+    {
+      "title": "Insändare. Bilda ett nytt liberalt parti",
+      "link": "https://www.dn.se/insandare/bilda-ett-nytt-liberalt-parti/",
+      "description": "INSÄNDARE. Fyraprocentsspärren borde lätt kunna passeras med tanke på hur många väljare som svikits av Liberalerna och Centerpartiet. Det borde finnas tillräckligt många besvikna centerpartister och liberaler för att bilda ett nytt liberalt parti, skriver Hans Marklund.",
+      "pubDate": "2026-12-22T12:10:19Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C",
+        "L"
+      ]
+    },
+    {
+      "title": "Kritiserade Tidös jobbpolitik – ska nu lösa arbetslösheten i nya regeringen",
+      "link": "https://www.svt.se/nyheter/inrikes/kritiserade-tidos-jobbpolitik-ska-nu-losa-arbetslosheten-i-nya-regeringen",
+      "description": "Centerpartiet gick till val på 150 000 nya jobb genom skattefri grundlön och lägre arbetsgivaravgifter. Den nya arbetsmarknadsministern säger att ”väljarna kommer märka skillnad” med den nya regeringen. – Jag är övertygad om att vi kommer komma rätt långt i den riktningen, säger Magnus Demervall (C).",
+      "pubDate": "2026-12-22T09:22:18Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C"
+      ]
+    },
+    {
+      "title": "Johan Croneman: SVT avslöjar ännu ett av Socialdemokraternas taskiga missgrepp",
+      "link": "https://www.dn.se/kultur/johan-croneman-svt-avslojar-annu-ett-av-socialdemokraternas-taskiga-missgrepp/",
+      "description": "SVT:s Mari Forssblad skildrar höstens dramatiska regeringsbildning. Dokumentären visar hur Socialdemokraterna nu skvalpar runt i SD:s bakvatten, skriver Johan Croneman.",
+      "pubDate": "2026-12-22T05:47:35Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S",
+        "Regeringsbildning"
+      ]
+    },
+    {
+      "title": "Näringsministerns konkurser – över 20 skattemiljoner förlorade",
+      "link": "https://www.sverigesradio.se/artikel/9369429",
+      "description": "Den nyblivna näringsministern Elisabeth Thand Ringqvist (C) har profilerat sig som affärsängel och näringslivsproffs. Men Ekots och P4:s kartläggning visar att sju&nbsp;av de företag som hon själv investerat i på senare år&nbsp;har gått i konkurs. Sammanlagt har skattebetalarna förlorat över 20 miljoner kronor på konkurserna. Näringsministern säger att det är ”olyckligt” men också att hon räknat med konkurser i flera av sin satsningar som delägare.",
+      "pubDate": "2026-12-22T05:00:00Z",
       "source": "Sveriges Radio",
       "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
       "sourceType": "news",
       "topics": [
-        "S"
+        "C"
       ]
     },
     {
-      "title": "Bohlin slår tillbaka efter Dadgostars elpriskritik",
-      "link": "https://www.expressen.se/nyheter/politik/bohlin-slar-tillbaka-efter-dadgostars-elpriskritik/",
-      "description": "Regeringen har sig själv att skylla för de höga elpriserna, enligt Nooshi Dadgostar. Nu slår energiminister Carl-Oskar Bohlin (M) tillbaka – och erbjuder sig att träffa V-ledaren på nytt. – Då kan hon komma hit på departementet dagen före julafton, säger han.",
-      "pubDate": "2026-12-21T19:56:50Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "V"
-      ]
-    },
-    {
-      "title": "S-profilen Daniel Suhonen måste betala för förtal",
-      "link": "https://www.expressen.se/nyheter/sverige/s-profilen-daniel-suhonen-maste-betala-for-fortal/",
-      "description": "Den socialdemokratiske debattören Daniel Suhonen pekade ut en kvinnlig SD-tjänsteman som ”förmodligen rysk agent”. Nu måste Suhonen betala skadestånd till SD-kvinnan. Det framgår av en dom i ett tvistemål som Riks rapporterar om.",
-      "pubDate": "2026-12-21T19:18:20Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S"
-      ]
-    },
-    {
-      "title": "Tonåringar misstänks för terrorplaner mot partihögkvarter i Paris",
-      "link": "https://www.sverigesradio.se/artikel/9369431",
-      "description": "Två tonåringar har häktats i Frankrike misstänkta för terrorplaner mot bland annat vänsterpartiet Det okuvade Frankrikes högkvarter i Paris. Partiet kritiserar att det inte informerats om hotet utan läste om det först flera månader senare i tidningen Le Monde. De misstänktas digitala miljöer beskrivs som våldsbejakande utan tydlig ideologi och med inspiration från både jihadism och högerextremism.",
-      "pubDate": "2026-12-21T16:44:00Z",
+      "title": "SHL vässar klimatarbetet: ”En överlevnadsfråga”",
+      "link": "https://www.sverigesradio.se/artikel/9367728",
+      "description": "Svenska hockeyligan, SHL, satsar på att utveckla sitt klimatarbete, bland annat genom att samla in data över utsläpp från resor - en stor bov i miljöarbetet. Ligan siktar på att ta fram gemensamma klimatmål till 2030, enligt Johan Cahling, chef för hållbar utveckling på SHL. Brynäs IF i Gävle mäter bland annat matsvinn, återanvänder vatten till isen och har bytt till biodiesel i bussarna. Simon Lindberg jobbar med hållbarhetsfrågor: ”Det är ju en överlevnadsfråga.”",
+      "pubDate": "2026-12-22T04:55:00Z",
       "source": "Sveriges Radio",
       "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
       "sourceType": "news",
       "topics": [
-        "V"
+        "MP"
       ]
     },
     {
@@ -237,33 +264,6 @@
       "topics": [
         "S",
         "C"
-      ]
-    },
-    {
-      "title": "Elisabeth Thand Ringqvist (C) om SD efter mötet: ”Då måste vi kunna lämna”",
-      "link": "https://www.svt.se/nyheter/inrikes/elisabeth-thand-ringqvist-c-om-sd-efter-motet-da-maste-vi-kunna-lamna",
-      "description": "Kort efter ödesmötet, där Centerpartiet meddelade att de skulle rösta ja till Ulf Kristersson, sa Elisabeth Thand Ringqvist att partiet skulle kunna lämna regeringen. Det om beroendet av SD skulle bli för stort. – Då måste man alltid vara beredd att utvärdera, och kunna lämna om det är så, säger C-ledaren i dokumentären ”Jakten på makten”.",
-      "pubDate": "2026-12-20T05:06:14Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "C"
-      ]
-    },
-    {
-      "title": "Åkesson inför valet av Kristersson: ”Det var lite tanken”",
-      "link": "https://www.svt.se/nyheter/inrikes/akesson-infor-valet-av-kristersson-det-var-lite-tanken",
-      "description": "Sverigedemokraterna var avgörande i spelet om att Ulf Kristersson (M) kunde väljas till statsminister på nytt. När SVT följde Jimmie Åkesson inför voteringen var han på mycket gott humör. – Glöm nu inte, vi sa att vi skulle trycka rött. Vi har bara lurat alla, skämtar han i dokumentären ”Jakten på makten”.",
-      "pubDate": "2026-12-20T05:05:34Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "SD",
-        "Regeringsbildning"
       ]
     }
   ],
