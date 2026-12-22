@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T19:30:08.649915Z",
+  "updated_at": "2026-12-22T23:55:33.832429Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,6 +79,18 @@
   ],
   "news": [
     {
+      "title": "Polisen om kryptorånen: Anstiftarna sitter utomlands",
+      "link": "https://www.svt.se/nyheter/inrikes/polisen-om-kryptoranen-anstiftarna-sitter-utomlands",
+      "description": "25 fall av fullbordade kryptorån och rånförsök har skett i Sverige. Anstiftarna befinner sig i regel utomlands och det rör sig i flera fall om nätverk som kopplas till andra grova våldsbrott, enligt polisen. – De som anstiftar är väldigt hänsynslösa, säger poliskommissarien Micael Andersson i Aktuellt.",
+      "pubDate": "2026-12-22T20:09:12Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S"
+      ]
+    },
+    {
       "title": "Nya ministern: ”Kulturen ska kunna göra vad fan den vill”",
       "link": "https://www.dn.se/kultur/nya-ministern-kulturen-ska-kunna-gora-vad-fan-den-vill/",
       "description": "Svensk kulturpolitik har hittills antingen lagt sig i för mycket eller signalerat en viss typ av kulturellt uttryck. Och det Sverigedemokraterna gjorde med kvittningsreglerna i riksdagen var ett antidemokratiskt beteende. Det menar den nya kultur- och demokratiministern Niels Paarup-Petersen. – Det är en framgång att Sverige inte styrs av Tidö längre. Varsågod, säger han.",
@@ -112,42 +124,6 @@
       "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
       "sourceType": "news",
       "topics": []
-    },
-    {
-      "title": "C tonade ner regeringens beslut – får intern kritik",
-      "link": "https://www.expressen.se/nyheter/politik/c-tonade-ner-regeringens-beslut-far-intern-kritik/",
-      "description": "Fossilfritt Sverige fick förlängt regeringsuppdrag i sex månader.&nbsp; Centerpartiet lyfte fram det som en framgång – men sa inte hela sanningen. I själva verket är regeringspartierna överens om att lägga ner initiativet helt.",
-      "pubDate": "2026-12-22T15:11:36Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C"
-      ]
-    },
-    {
-      "title": "Fyra av tio C-väljare ångrar sig",
-      "link": "https://www.expressen.se/nyheter/politik/fyra-av-tio-c-valjare-angrar-sig/",
-      "description": "Fyra av tio väljare som röstade på Centerpartiet i valet ångrar sig. Det visar den senaste undersökningen av DN/Ipsos. – Det måste ses som en extrem siffra, säger Nicklas Källebring på Ipsos till Dagens Nyheter.",
-      "pubDate": "2026-12-22T15:04:21Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C"
-      ]
-    },
-    {
-      "title": "Ebba Busch om hemliga Legoland: ”Bistår – på olika sätt”",
-      "link": "https://www.expressen.se/nyheter/sverige/ebba-busch-om-hemliga-legoland-bistar-pa-olika-satt/",
-      "description": "Europeiska underrättelsetjänster har gått samman för att slå mot Ryssland under kodnamnet ”Legoland”. Utrikesminister Ebba Busch vill varken bekräfta eller dementera om Sverige är med. – Sverige bistår Ukraina på många olika sätt, både militärt och humanitärt, säger hon till Expressen.",
-      "pubDate": "2026-12-22T12:56:12Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "KD"
-      ]
     },
     {
       "title": "Ministern om miljonsatsningen: ”Ingen intressekonflikt”",
@@ -259,6 +235,31 @@
       "sourceType": "news",
       "topics": [
         "SD",
+        "C"
+      ]
+    },
+    {
+      "title": "MP-toppen Janine Alm Ericsons stora besvikelse: ”C sålde sig så billigt”",
+      "link": "https://www.svt.se/nyheter/inrikes/mp-toppen-janine-alm-ericsons-stora-besvikelse-c-salde-sig-sa-billigt",
+      "description": "Miljöpartiet stod länge på tröskeln till regeringsmakten – men efter att Centerpartiet svängt blev det inget. – Jag känner mig lite grundlurad, säger MP-toppen Janine Alm Ericson i dokumentären ”Jakten på makten”.",
+      "pubDate": "2026-12-21T04:47:57Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C",
+        "MP"
+      ]
+    },
+    {
+      "title": "DN Debatt. ”Varför vägrar C-ledningen att svara på frågor från gräsrötterna?”",
+      "link": "https://www.dn.se/debatt/varfor-vagrar-c-ledningen-att-svara-pa-fragor-fran-grasrotterna/",
+      "description": "DN DEBATT. Centerpartiet gick framåt i valet och knep fem ministerposter. Vi borde vara ett parti som mår bra och dricker glögg tillsammans i jul. Så blir det inte. Centern har aldrig mått sämre i partiets långa historia. Och vi gräsrötter har en rad frågor som partiledningen inte vill besvara, skriver kyrko- och lokalpolitikern Olle Eriksson (C).",
+      "pubDate": "2026-12-20T19:00:00Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
         "C"
       ]
     }
