@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T11:00:47.029192Z",
+  "updated_at": "2026-12-23T18:00:31.901494Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,6 +79,43 @@
   ],
   "news": [
     {
+      "title": "S till attack mot pausat bistånd: ”Får direkta effekter”",
+      "link": "https://www.sverigesradio.se/artikel/9371179",
+      "description": "Socialdemokraterna kritiserar regeringens beslut att pausa 4,4 miljarder i stöd till en rad biståndsorganisationer. ”Det innebär färre vaccindoser till barn. Det får direkta effekter”, säger ordföranden i utrikesutskottet Morgan Johansson (S). ”Ingen av organisationerna är beroende av just det svenska biståndet”, kontrar centerns biståndspolitiska talesperson Anna Lasses.",
+      "pubDate": "2026-12-23T15:48:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S"
+      ]
+    },
+    {
+      "title": "S anmäler Carl-Oskar Bohlin till KU",
+      "link": "https://www.svt.se/nyheter/inrikes/s-anmaler-carl-oskar-bohlin-till-ku",
+      "description": "Socialdemokraterna KU-anmäler energiminister Carl-Oskar Bohlin (M) efter hans uttalanden om elskatten. ”Det blir ett bedrägligt besked”, skriver partiets energipolitiske talesperson Fredrik Olovsson i anmälan.",
+      "pubDate": "2026-12-23T14:21:08Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S"
+      ]
+    },
+    {
+      "title": "Finska flygvapnet har skjutit ner drönare",
+      "link": "https://www.expressen.se/nyheter/varlden/finska-flygvapnet-har-skjutit-ner-dronare/",
+      "description": "Finska flygvapnet har skjutit ner en drönare. Drönaren tog sig olovligen in i finskt luftrum på onsdagen. Enligt källor till Iltalehti tros drönaren ha varit bestyckad med sprängmedel. ”Regeringen följer noggrant utvecklingen i Finland”, säger statsminister Ulf Kristersson i en kommentar.",
+      "pubDate": "2026-12-23T11:28:05Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M",
+        "Regeringsbildning"
+      ]
+    },
+    {
       "title": "Anna Hedenmo: Magdalena Andersson beter sig som en dominant man i ett toxiskt förhållande",
       "link": "https://www.dn.se/ledare/anna-hedenmo-magdalena-andersson-beter-sig-som-en-dominant-man-i-ett-toxiskt-forhallande/",
       "description": "Just nu är känslan att ingenting är bestående i svensk politik. Det utlöser förstås panik i Socialdemokraterna – och ett nytt samtal om Sverigedemokraterna. KOLUMNEN. Anna Hedenmo är journalist och fristående kolumnist på DN:s ledarsida.",
@@ -129,16 +166,6 @@
       ]
     },
     {
-      "title": "Alling om låsningen i FN: ”Stormaktssoppa”",
-      "link": "https://www.sverigesradio.se/artikel/9370422",
-      "description": "FN:s säkerhetsråd rekommenderar Catherine Pollard från Guyana som tillförordnad generalsekreterare till slutet av februari – hon skulle bli första kvinnan på posten. António Guterres mandat löper ut sista december. Säkerhetsrådets vetomakter har blockerat varandras kandidater i elva omröstningar, och generalförsamlingen måste godkänna Pollard. ”Valet av generalsekreterare har utvecklats till nån slags stormaktssoppa i säkerhetsrådet”, säger Sveriges Radios korrespondent Daniel Alling.",
-      "pubDate": "2026-12-22T16:24:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": []
-    },
-    {
       "title": "Insändare. Sverige måste få en rimligare migrationspolitik",
       "link": "https://www.dn.se/insandare/sverige-maste-fa-en-rimligare-migrationspolitik/",
       "description": "INSÄNDARE. Ingen liberal demokrati i Europa lär ha dylika hjärtlösa och skadliga lagar som Sverige. När statsminister Ulf Kristersson (M) från talarstolen säger att människor som sköter sig och försörjer sig ska få stanna i vårt land måste det få praktiska konsekvenser, skriver Maud Edgren Schori och Pierre Schori, som arbetat med flyktingar i Sverige och för FN i Afrika och Georgien.",
@@ -187,30 +214,6 @@
       "topics": [
         "S",
         "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "Bengt Westerberg: Nej, Bengt Ohlsson, vi är inte klara med Sverigedemokraterna",
-      "link": "https://www.dn.se/kultur/bengt-westerberg-nej-bengt-ohlsson-vi-ar-inte-klara-med-sverigedemokraterna/",
-      "description": "Bengt Ohlsson tycker att uppståndelsen kring Sverigedemokraterna är överdriven och vill mäta de andra partiernas avstånd till SD med enheten ”Westerberg”. Men hans kritik bygger på missförstånd, menar Bengt Westerberg, tidigare partiledare för Folkpartiet, i en replik.",
-      "pubDate": "2026-12-21T10:23:27Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "SD"
-      ]
-    },
-    {
-      "title": "Elfva Barrio: Det finns en anledning till att förstagångsväljare skyr Socialdemokraterna",
-      "link": "https://www.dn.se/kultur/elfva-barrio-det-finns-en-anledning-till-att-forstagangsvaljare-skyr-socialdemokraterna/",
-      "description": "Äldre sossar minns välfärdsbygget – vi andra växte upp med utförsäljningarna. För min generation är Stefan Löfvens enande av partiet en serie hopplösa kompromisser, inget alternativ för framtiden, skriver Elfva Barrio.",
-      "pubDate": "2026-12-21T06:05:41Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S"
       ]
     },
     {
