@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T18:00:31.901494Z",
+  "updated_at": "2026-12-23T22:38:12.329513Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,6 +79,18 @@
   ],
   "news": [
     {
+      "title": "Bohlins svar om elskatten:  Visar glasspriserna 1990",
+      "link": "https://www.expressen.se/nyheter/sverige/bohlins-svar-om-elskatten--visar-glasspriserna-1990/",
+      "description": "Socialdemokraterna KU-anmälde Carl-Oskar Bohlin för att han sagt att elskatten sänkts, fast den är på lika många öre nu som 2022. Nu kontrar Bohlin med att S missat inflationen – och illustrerar sin poäng med en GB-affisch från 1990, då en Magnum gick att köpa för nio kronor.",
+      "pubDate": "2026-12-23T19:37:03Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S"
+      ]
+    },
+    {
       "title": "S till attack mot pausat bistånd: ”Får direkta effekter”",
       "link": "https://www.sverigesradio.se/artikel/9371179",
       "description": "Socialdemokraterna kritiserar regeringens beslut att pausa 4,4 miljarder i stöd till en rad biståndsorganisationer. ”Det innebär färre vaccindoser till barn. Det får direkta effekter”, säger ordföranden i utrikesutskottet Morgan Johansson (S). ”Ingen av organisationerna är beroende av just det svenska biståndet”, kontrar centerns biståndspolitiska talesperson Anna Lasses.",
@@ -100,19 +112,6 @@
       "sourceType": "news",
       "topics": [
         "S"
-      ]
-    },
-    {
-      "title": "Finska flygvapnet har skjutit ner drönare",
-      "link": "https://www.expressen.se/nyheter/varlden/finska-flygvapnet-har-skjutit-ner-dronare/",
-      "description": "Finska flygvapnet har skjutit ner en drönare. Drönaren tog sig olovligen in i finskt luftrum på onsdagen. Enligt källor till Iltalehti tros drönaren ha varit bestyckad med sprängmedel. ”Regeringen följer noggrant utvecklingen i Finland”, säger statsminister Ulf Kristersson i en kommentar.",
-      "pubDate": "2026-12-23T11:28:05Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "Regeringsbildning"
       ]
     },
     {
@@ -150,45 +149,6 @@
       "sourceType": "news",
       "topics": [
         "SD"
-      ]
-    },
-    {
-      "title": "Insändare. Svar: Miljöpartiet är alternativet till L och C",
-      "link": "https://www.dn.se/insandare/svar-miljopartiet-ar-alternativet-till-l-och-c/",
-      "description": "SVAR PÅ INSÄNDARE. Nu har Centerpartiet bekänt färg som ett parti för företagare och ultraliberala, trots sin gröna logotyp. Då bör de liberaler som vill ha en politik som värnar om det goda samhället välja Miljöpartiet, skriver Göran Rumenius.",
-      "pubDate": "2026-12-22T17:39:06Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C",
-        "MP"
-      ]
-    },
-    {
-      "title": "Insändare. Sverige måste få en rimligare migrationspolitik",
-      "link": "https://www.dn.se/insandare/sverige-maste-fa-en-rimligare-migrationspolitik/",
-      "description": "INSÄNDARE. Ingen liberal demokrati i Europa lär ha dylika hjärtlösa och skadliga lagar som Sverige. När statsminister Ulf Kristersson (M) från talarstolen säger att människor som sköter sig och försörjer sig ska få stanna i vårt land måste det få praktiska konsekvenser, skriver Maud Edgren Schori och Pierre Schori, som arbetat med flyktingar i Sverige och för FN i Afrika och Georgien.",
-      "pubDate": "2026-12-22T12:12:20Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "Insändare. Bilda ett nytt liberalt parti",
-      "link": "https://www.dn.se/insandare/bilda-ett-nytt-liberalt-parti/",
-      "description": "INSÄNDARE. Fyraprocentsspärren borde lätt kunna passeras med tanke på hur många väljare som svikits av Liberalerna och Centerpartiet. Det borde finnas tillräckligt många besvikna centerpartister och liberaler för att bilda ett nytt liberalt parti, skriver Hans Marklund.",
-      "pubDate": "2026-12-22T12:10:19Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C",
-        "L"
       ]
     },
     {
@@ -267,6 +227,43 @@
         "S",
         "C"
       ]
+    },
+    {
+      "title": "Elisabeth Thand Ringqvist (C) om SD efter mötet: ”Då måste vi kunna lämna”",
+      "link": "https://www.svt.se/nyheter/inrikes/elisabeth-thand-ringqvist-c-om-sd-efter-motet-da-maste-vi-kunna-lamna",
+      "description": "Kort efter ödesmötet, där Centerpartiet meddelade att de skulle rösta ja till Ulf Kristersson, sa Elisabeth Thand Ringqvist att partiet skulle kunna lämna regeringen. Det om beroendet av SD skulle bli för stort. – Då måste man alltid vara beredd att utvärdera, och kunna lämna om det är så, säger C-ledaren i dokumentären ”Jakten på makten”.",
+      "pubDate": "2026-12-20T05:06:14Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M",
+        "C"
+      ]
+    },
+    {
+      "title": "Åkesson inför valet av Kristersson: ”Det var lite tanken”",
+      "link": "https://www.svt.se/nyheter/inrikes/akesson-infor-valet-av-kristersson-det-var-lite-tanken",
+      "description": "Sverigedemokraterna var avgörande i spelet om att Ulf Kristersson (M) kunde väljas till statsminister på nytt. När SVT följde Jimmie Åkesson inför voteringen var han på mycket gott humör. – Glöm nu inte, vi sa att vi skulle trycka rött. Vi har bara lurat alla, skämtar han i dokumentären ”Jakten på makten”.",
+      "pubDate": "2026-12-20T05:05:34Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M",
+        "SD",
+        "Regeringsbildning"
+      ]
+    },
+    {
+      "title": "Elskatten sänktes med 20 procent – därför ligger den på samma summa",
+      "link": "https://www.svt.se/nyheter/inrikes/elskatten-sanktes-med-20-procent-darfor-ligger-den-pa-samma-summa",
+      "description": "Tidöregeringen sänkte elskatten med 20 procent under förra mandatperioden. Det har energiminister Carl-Oskar Bohlin (M) framhållit i flera intervjuer den senaste tiden. Trots det gick skatten från 36 öre till 36 öre under mandatperioden. Hur har det blivit så?",
+      "pubDate": "2026-12-18T17:02:13Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": []
     }
   ],
   "blogs": [
@@ -317,6 +314,78 @@
       "sourceType": "blog",
       "topics": [
         "S"
+      ]
+    },
+    {
+      "title": "BREV 536 – SVT:s nya dokumentär avslöjar något obarmhärtigt.",
+      "link": "https://jensganman.substack.com/p/brev-536-svts-nya-dokumentar-avslojar",
+      "description": "Hon har inte sagt en enda intressant sak i hela sitt liv / Vidriga &#246;knamn p&#229; Thand Ringqvist / Res en staty &#246;ver denne man / F&#246;rnumstiga tanter med handskrivna wellpappskyltar / M.m., m.fl.",
+      "pubDate": null,
+      "source": "Jens Ganman",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=jensganman.substack.com&sz=64",
+      "sourceType": "blog",
+      "topics": [
+        "C"
+      ]
+    },
+    {
+      "title": "BREV 532 – Camilla Kvartoft, glad amatör.",
+      "link": "https://jensganman.substack.com/p/brev-532-camilla-kvartoft-glad-amator",
+      "description": "SVT & SR gaslightar svenska folket om elkrisen / Varf&#246;r vet inte alla svenskar vem hon &#228;r? / G&#246;r misstag alltid, hela tiden &#8211; f&#229; m&#229;nadsl&#246;n p&#229; 1,4 miljoner / Specialpartiledardebatten vi vill se / M.m.",
+      "pubDate": null,
+      "source": "Jens Ganman",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=jensganman.substack.com&sz=64",
+      "sourceType": "blog",
+      "topics": [
+        "Debatt"
+      ]
+    },
+    {
+      "title": "BREV 530 – Sänd ut Hitlers tal över Växjö.",
+      "link": "https://jensganman.substack.com/p/brev-530-sand-ut-hitlers-tal-over",
+      "description": "Socialdemokraterna &#228;r j&#228;mst&#228;lldhetens d&#246;dgr&#228;vare / De h&#246;ga elpriserna &#8211; en naturlag? / Vi m&#229;ste hj&#228;lpas &#229;t att h&#229;lla ett &#246;ga p&#229; Fredrick Federley / Det strukturella missn&#246;jet / Negermagasinet / M.m.",
+      "pubDate": null,
+      "source": "Jens Ganman",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=jensganman.substack.com&sz=64",
+      "sourceType": "blog",
+      "topics": [
+        "S"
+      ]
+    },
+    {
+      "title": "BREV 529 – Därför vågar Damberg inte prata med Riks.",
+      "link": "https://jensganman.substack.com/p/brev-529-darfor-vagar-damberg-inte",
+      "description": "Palestinske hedersknyffeln i Torsby / De borde ha suttit vid honn&#246;rsbordet i Bl&#229; Hallen / C-kriget i &#214;stersund forts&#228;tter / Kulturministerns fru sinnebilden f&#246;r detta meme / Morgan J:s n&#228;rmste man /",
+      "pubDate": null,
+      "source": "Jens Ganman",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=jensganman.substack.com&sz=64",
+      "sourceType": "blog",
+      "topics": [
+        "S"
+      ]
+    },
+    {
+      "title": "BREV 522 – Vitt slödder.",
+      "link": "https://jensganman.substack.com/p/brev-522-vitt-slodder",
+      "description": "La Gabrielsson skulle ta honom i armbrytning / Dambergs m&#246;rka arv / En blunddocka i Aktuellt / Sveriges viktigaste politiska fr&#229;ga / Ygemans nya jobb / Vilket Europa ska vi ha Fredde? / M.m., m.fl.",
+      "pubDate": null,
+      "source": "Jens Ganman",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=jensganman.substack.com&sz=64",
+      "sourceType": "blog",
+      "topics": [
+        "S"
+      ]
+    },
+    {
+      "title": "BREV 521 – Formuleringen som sänkte sossarna.",
+      "link": "https://jensganman.substack.com/p/brev-521-formuleringen-som-sankte",
+      "description": "Den centerpartistiska varb&#246;lden spricker / Start-paket fullt av n&#246;tter / Har hon huvudet s&#229; l&#229;ngt uppe i sin egen r-v att hon inte ser hur dumt hon uttrycker sig? / Ett hj&#228;rnsl&#228;pp jag inte gl&#246;mmer /",
+      "pubDate": null,
+      "source": "Jens Ganman",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=jensganman.substack.com&sz=64",
+      "sourceType": "blog",
+      "topics": [
+        "C"
       ]
     }
   ],
