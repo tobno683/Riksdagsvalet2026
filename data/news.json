@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T03:49:44.549886Z",
+  "updated_at": "2026-12-23T11:00:47.029192Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,9 +79,22 @@
   ],
   "news": [
     {
+      "title": "Anna Hedenmo: Magdalena Andersson beter sig som en dominant man i ett toxiskt förhållande",
+      "link": "https://www.dn.se/ledare/anna-hedenmo-magdalena-andersson-beter-sig-som-en-dominant-man-i-ett-toxiskt-forhallande/",
+      "description": "Just nu är känslan att ingenting är bestående i svensk politik. Det utlöser förstås panik i Socialdemokraterna – och ett nytt samtal om Sverigedemokraterna. KOLUMNEN. Anna Hedenmo är journalist och fristående kolumnist på DN:s ledarsida.",
+      "pubDate": "2026-12-23T04:50:13Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S",
+        "SD"
+      ]
+    },
+    {
       "title": "Polisen om kryptorånen: Anstiftarna sitter utomlands",
       "link": "https://www.svt.se/nyheter/inrikes/polisen-om-kryptoranen-anstiftarna-sitter-utomlands",
-      "description": "25 fall av fullbordade kryptorån och rånförsök har skett i Sverige. Anstiftarna befinner sig i regel utomlands och det rör sig i flera fall om nätverk som kopplas till andra grova våldsbrott, enligt polisen. – De som anstiftar är väldigt hänsynslösa, säger poliskommissarien Micael Andersson i Aktuellt.",
+      "description": "25 fall av fullbordade kryptorån och rånförsök har skett i Sverige – sedan augusti. Anstiftarna befinner sig i regel utomlands och det rör sig i flera fall om nätverk som kopplas till andra grova våldsbrott, enligt polisen. – De som anstiftar är väldigt hänsynslösa, säger poliskommissarien Micael Andersson i Aktuellt.",
       "pubDate": "2026-12-22T20:09:12Z",
       "source": "SVT Nyheter",
       "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
@@ -124,18 +137,6 @@
       "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
       "sourceType": "news",
       "topics": []
-    },
-    {
-      "title": "Ministern om miljonsatsningen: ”Ingen intressekonflikt”",
-      "link": "https://www.sverigesradio.se/artikel/9369930",
-      "description": "Som riksdagsledamot har Elisabeth Thand Ringqvist drivit på hårt för att staten ska satsa mer pengar på nystartade företag – 50 miljoner kronor extra om året enligt hennes förslag. Men Ekots och P4:s granskning har visat att sju av bolagen i hennes egna investeringsportföljer gått i konkurs. Och nu får hon som näringsminister ansvar för statliga aktörer som delar ut pengar till nystartade företag. ”Jag har inte sett någon direkt intressekonflikt”, säger hon.",
-      "pubDate": "2026-12-22T12:51:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C"
-      ]
     },
     {
       "title": "Insändare. Sverige måste få en rimligare migrationspolitik",
@@ -252,14 +253,15 @@
       ]
     },
     {
-      "title": "DN Debatt. ”Varför vägrar C-ledningen att svara på frågor från gräsrötterna?”",
-      "link": "https://www.dn.se/debatt/varfor-vagrar-c-ledningen-att-svara-pa-fragor-fran-grasrotterna/",
-      "description": "DN DEBATT. Centerpartiet gick framåt i valet och knep fem ministerposter. Vi borde vara ett parti som mår bra och dricker glögg tillsammans i jul. Så blir det inte. Centern har aldrig mått sämre i partiets långa historia. Och vi gräsrötter har en rad frågor som partiledningen inte vill besvara, skriver kyrko- och lokalpolitikern Olle Eriksson (C).",
-      "pubDate": "2026-12-20T19:00:00Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "title": "”SD och V banade väg för Centerpartiets återkomst till borgerligheten”",
+      "link": "https://www.svt.se/nyheter/inrikes/sd-och-v-banade-vag-for-centerpartiets-aterkomst-till-borgerligheten",
+      "description": "Centerpartiet gick till val på att hålla de så kallade ytterkanterna borta från Rosenbad. Men ironiskt nog var det beskeden från SD och V som banade väg för partiets återkomst till borgerligheten. Två partier med motsatta agendor men med en sak gemensamt: Ett gott självförtroende och en ambition att växa på Socialdemokraternas bekostnad.",
+      "pubDate": "2026-12-20T05:06:32Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
       "sourceType": "news",
       "topics": [
+        "S",
         "C"
       ]
     }
@@ -316,6 +318,31 @@
     }
   ],
   "podcasts": [
+    {
+      "title": "Borg varnar S för en vänstersväng | Fredagsintervjun",
+      "link": "https://pod.space/kvartal/borg-varnar-s-for-en-vanstersvang-fredagsintervjun",
+      "description": "En fråga från en statsminister om en politisk comeback skulle Anders Borg ta på stort allvar. Han betonar samtidigt att ingen har ställt frågan. Att ta ansvar för Sverige är viktigt, men han anser sig också ha fullgjort en betydande del av sin plikt i offentlig tjänst. Dörren till ett nytt politiskt uppdrag är ändå inte stängd. Borg ser behov av en omfattande reformagenda och pekar på arbetet i en expertgrupp. Han har också en bild av vilka åtgärder som behöver utredas för att få fram ett program. Det är ett annat läge än när han lämnar politiken utan en bred reformagenda. För Borg måste politik handla om allvarliga samhällsproblem och reformer som fungerar, men något besked om att återvända ger han inte.",
+      "pubDate": "2026-12-23T11:00:00Z",
+      "source": "Kvartal",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "Regeringsbildning"
+      ]
+    },
+    {
+      "title": "Borg utmanar C om invandringens kostnader | Fredagsintervjun",
+      "link": "https://pod.space/kvartal/borg-utmanar-c-om-invandringens-kostnader-fredagsintervjun",
+      "description": "Centerpartiets syn på invandring ställs mot kostnaderna för skattebetalarna. Anders Borg hänvisar till beräkningar på mellan 40 och upp mot 100 miljarder, beroende på underlag. Han vill strama åt arbetskraftsinvandring, studentinvandring och anhöriginvandring. Företag kan gynnas av lågavlönad arbetskraft samtidigt som skattebetalarna får stå för stora kostnader, menar han. Magnus Thorén lyfter ett möjligt motargument från Centern: att motståndet mot Sverigedemokraterna också handlar om moral och människosyn. Borg betonar att Sverige ska ta ett humanitärt ansvar och att han inte vill ha noll invandring. Invandringen måste enligt honom vara förenlig med den svenska modellen och välfärdssystemet. En stramare migrationspolitik ska göra det lättare för människor som redan är i Sverige att få jobb, menar Borg.",
+      "pubDate": "2026-12-23T10:15:00Z",
+      "source": "Kvartal",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "SD",
+        "C"
+      ]
+    },
     {
       "title": "Bohlin vill ta strid med EU | Veckopanelen",
       "link": "https://pod.space/kvartal/bohlin-vill-ta-strid-med-eu-veckopanelen",
@@ -485,31 +512,6 @@
       "sourceType": "podcast",
       "topics": [
         "S"
-      ]
-    },
-    {
-      "title": "Slår det gnistor mellan Bohlin och Dadgostar?",
-      "link": "https://pod.space/alskadepolitik/slar-det-gnistor-mellan-bohlin-och-dadgostar",
-      "description": "Elprischocken i Skåne blir regeringens första kris. Varför har Carl-Oskar Bohlin blivit ansiktet utåt för elilskan?",
-      "pubDate": "2026-12-15T17:07:59Z",
-      "source": "Älskade politik",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "V"
-      ]
-    },
-    {
-      "title": "”Vad ska SD hota med?” – Moula | Veckopanelen",
-      "link": "https://pod.space/kvartal/vad-ska-sd-hota-med-moula-veckopanelen",
-      "description": "Socialdemokraterna och Sverigedemokraterna kan hitta gemensamma förslag om tandvård och karensavdrag. Enligt Payam Moula beror ett närmande framför allt på hur SD agerar. Om SD vill driva igenom sina vallöften om välfärden tror han att S ställer upp: ”Då kommer sossarna säga ja.” Men Moula invänder att SD inte kan förhandla fram regeringens budget och sedan lägga femton miljarder på tandvård vid sidan av den. Dana Pourkmeylian ser utrymme för partiet att spela åt både höger och vänster. Hon ifrågasätter också varför S kan samarbeta med SD i opposition men inte i regering. Moula menar att beroendet av SD riskerar att göra ett regeringsparti till gisslan.",
-      "pubDate": "2026-12-15T17:00:00Z",
-      "source": "Kvartal",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "S",
-        "SD"
       ]
     }
   ]
