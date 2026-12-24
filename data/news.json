@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T02:57:37.038352Z",
+  "updated_at": "2026-12-24T09:43:22.513833Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,30 +79,6 @@
   ],
   "news": [
     {
-      "title": "Bohlins svar om elskatten:  Visar glasspriserna 1990",
-      "link": "https://www.expressen.se/nyheter/sverige/bohlins-svar-om-elskatten--visar-glasspriserna-1990/",
-      "description": "Socialdemokraterna KU-anmälde Carl-Oskar Bohlin för att han sagt att elskatten sänkts, fast den är på lika många öre nu som 2022. Nu kontrar Bohlin med att S missat inflationen – och illustrerar sin poäng med en GB-affisch från 1990, då en Magnum gick att köpa för nio kronor.",
-      "pubDate": "2026-12-23T19:37:03Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S"
-      ]
-    },
-    {
-      "title": "S till attack mot pausat bistånd: ”Får direkta effekter”",
-      "link": "https://www.sverigesradio.se/artikel/9371179",
-      "description": "Socialdemokraterna kritiserar regeringens beslut att pausa 4,4 miljarder i stöd till en rad biståndsorganisationer. ”Det innebär färre vaccindoser till barn. Det får direkta effekter”, säger ordföranden i utrikesutskottet Morgan Johansson (S). ”Ingen av organisationerna är beroende av just det svenska biståndet”, kontrar centerns biståndspolitiska talesperson Anna Lasses.",
-      "pubDate": "2026-12-23T15:48:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S"
-      ]
-    },
-    {
       "title": "S anmäler Carl-Oskar Bohlin till KU",
       "link": "https://www.svt.se/nyheter/inrikes/s-anmaler-carl-oskar-bohlin-till-ku",
       "description": "Socialdemokraterna KU-anmäler energiminister Carl-Oskar Bohlin (M) efter hans uttalanden om elskatten. ”Det blir ett bedrägligt besked”, skriver partiets energipolitiske talesperson Fredrik Olovsson i anmälan.",
@@ -112,19 +88,6 @@
       "sourceType": "news",
       "topics": [
         "S"
-      ]
-    },
-    {
-      "title": "Anna Hedenmo: Magdalena Andersson beter sig som en dominant man i ett toxiskt förhållande",
-      "link": "https://www.dn.se/ledare/anna-hedenmo-magdalena-andersson-beter-sig-som-en-dominant-man-i-ett-toxiskt-forhallande/",
-      "description": "Just nu är känslan att ingenting är bestående i svensk politik. Det utlöser förstås panik i Socialdemokraterna – och ett nytt samtal om Sverigedemokraterna. KOLUMNEN. Anna Hedenmo är journalist och fristående kolumnist på DN:s ledarsida.",
-      "pubDate": "2026-12-23T04:50:13Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S",
-        "SD"
       ]
     },
     {
@@ -264,9 +227,58 @@
       "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
       "sourceType": "news",
       "topics": []
+    },
+    {
+      "title": "Svantesson: Sverige lämnar lågkonjunkturen bakom sig",
+      "link": "https://www.svt.se/nyheter/inrikes/svantesson-sverige-lamnar-lagkonjunkturen-bakom-sig",
+      "description": "Sverige har lämnat den långvariga lågkonjunkturen bakom sig, enligt finansminister Elisabeth Svantesson (M).",
+      "pubDate": "2026-12-17T13:47:43Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M"
+      ]
+    },
+    {
+      "title": "Majoritet i riksdagen vill sänka elskatten – SD vill ”gå hela vägen”",
+      "link": "https://www.svt.se/nyheter/inrikes/majoritet-i-riksdagen-vill-sanka-elskatten-sd-vill-ga-hela-vagen",
+      "description": "Sex av åtta riksdagspartier vill sänka elskatten, uppger de i SVT:s enkät. Men Socialdemokraterna och Centerpartiet tvekar. – Vi vill ta bort elskatten. Vi tycker inte att man ska behöva betala skatt för att värma upp sitt hus, säger Henrik Vinge (SD).",
+      "pubDate": "2026-12-16T18:42:53Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S",
+        "C"
+      ]
+    },
+    {
+      "title": "”Svagt opinionsstöd kan vara räddningen för partiledningen i C”",
+      "link": "https://www.svt.se/nyheter/inrikes/svagt-opinionsstod-kan-vara-raddningen-for-partiledningen-i-c",
+      "description": "När vi nu summerar den politiska hösten är Centerpartiet den stora förloraren i opinionen. Med ett opinionsstöd under riksdagsspärren är ett extraval inget attraktivt alternativ för C. Därför kan nya svaga mätningar paradoxalt nog vara räddningen för partiledningen och Elisabeth Thand Ringqvist.",
+      "pubDate": "2026-12-15T16:18:29Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C"
+      ]
     }
   ],
   "blogs": [
+    {
+      "title": "Moderaterna går “full retard”",
+      "link": "https://ledarsidorna.se/moderaterna-gar-full-retard/",
+      "description": "Två moderata riksdagsledamöter vill utreda möjligheten att i lag skydda yrkestiteln journalist. Syftet är att stärka journalistikens trovärdighet och hjälpa allmänheten att skilja journalistik från desinformation. Intentionen är begriplig men förslaget väcker större principiella frågor än det löser. Ett titelskydd riskerar att ge staten eller organisationer som erhåller en hybridmyndighetsliknande ställning makt att kunna sätta [&#8230;]",
+      "pubDate": "2026-12-24T05:08:17Z",
+      "source": "Ledarsidorna",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=ledarsidorna.se&sz=64",
+      "sourceType": "blog",
+      "topics": [
+        "M"
+      ]
+    },
     {
       "title": "Katalys blandar ihop moral med strategi",
       "link": "https://ledarsidorna.se/katalys-blandar-ihop-moral-med-strategi/",
@@ -278,18 +290,6 @@
       "topics": [
         "S",
         "SD"
-      ]
-    },
-    {
-      "title": "Riksrevisionen pulvriserar S historierevisionism",
-      "link": "https://ledarsidorna.se/riksrevisionen-pulvriserar-s-historierevisionism/",
-      "description": "Socialdemokraternas partiledare Magdalena Andersson har på tio år gått från att vilja avveckla kärnkraften till att kalla den nödvändig. Omsvängningen har skett under galgen. Men de bärande delarna av hennes försvar, att nedläggningarna under hennes tid som finansminister var marknadens beslut och inte politikens, håller inte. Det visade Riksrevisionen i sin granskning av svensk energipolitik. [&#8230;]",
-      "pubDate": "2026-12-13T04:18:24Z",
-      "source": "Ledarsidorna",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=ledarsidorna.se&sz=64",
-      "sourceType": "blog",
-      "topics": [
-        "S"
       ]
     },
     {
