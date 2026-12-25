@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T08:25:39.824416Z",
+  "updated_at": "2026-12-25T15:52:02.525806Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,6 +79,32 @@
   ],
   "news": [
     {
+      "title": "Ebba Busch (KD) kallar upp Rysslands ambassadör",
+      "link": "https://www.sverigesradio.se/artikel/9371520",
+      "description": "Efter uppgiften om att den farkost som sköts ner i finska Österbotten antagligen var en rysk robot som bar på sprängämnen, reagerar nu svenska regeringen. Statsminister Ulf Kristersson skriver på X att han, tillsammans med ledare för de nordiska och baltiska länderna, ”står i solidaritet med Finland”. Utrikesminister Ebba Busch beskriver kränkningen av Finlands luftrum som farlig och oacceptabel, och uppger att man i närtid kommer kalla upp den ryska ambassadören.",
+      "pubDate": "2026-12-25T11:27:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M",
+        "KD",
+        "Regeringsbildning"
+      ]
+    },
+    {
+      "title": "Kristersson: Full solidaritet med Finland",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=9a130701-4066-4cda-8bc3-0f94024083c0",
+      "description": "Går ut i gemensamt uttalande",
+      "pubDate": "2026-12-25T11:19:56Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M"
+      ]
+    },
+    {
       "title": "Polisen beslagtog skyltdocka – utreder hets mot folkgrupp",
       "link": "https://www.svt.se/nyheter/inrikes/polisen-beslagtog-skyltdocka-utreder-hets-mot-folkgrupp",
       "description": "Aktivistgruppen Rojavakommittéerna har placerat en skyltdocka utanför Centerpartiets lokaler. Dockan föreställde Centerpartiets partiledare Elisabeth Thand Ringqvist och avbildades med en Hitlerhälsning. Händelsen utreds nu som misstänkt hets mot folkgrupp.",
@@ -124,18 +150,6 @@
       "sourceType": "news",
       "topics": [
         "S"
-      ]
-    },
-    {
-      "title": "Nya ministern: ”Kulturen ska kunna göra vad fan den vill”",
-      "link": "https://www.dn.se/kultur/nya-ministern-kulturen-ska-kunna-gora-vad-fan-den-vill/",
-      "description": "Svensk kulturpolitik har hittills antingen lagt sig i för mycket eller signalerat en viss typ av kulturellt uttryck. Och det Sverigedemokraterna gjorde med kvittningsreglerna i riksdagen var ett antidemokratiskt beteende. Det menar den nya kultur- och demokratiministern Niels Paarup-Petersen. – Det är en framgång att Sverige inte styrs av Tidö längre. Varsågod, säger han.",
-      "pubDate": "2026-12-22T17:45:24Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "SD"
       ]
     },
     {
@@ -249,19 +263,6 @@
       "sourceType": "news",
       "topics": [
         "M"
-      ]
-    },
-    {
-      "title": "Majoritet i riksdagen vill sänka elskatten – SD vill ”gå hela vägen”",
-      "link": "https://www.svt.se/nyheter/inrikes/majoritet-i-riksdagen-vill-sanka-elskatten-sd-vill-ga-hela-vagen",
-      "description": "Sex av åtta riksdagspartier vill sänka elskatten, uppger de i SVT:s enkät. Men Socialdemokraterna och Centerpartiet tvekar. – Vi vill ta bort elskatten. Vi tycker inte att man ska behöva betala skatt för att värma upp sitt hus, säger Henrik Vinge (SD).",
-      "pubDate": "2026-12-16T18:42:53Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S",
-        "C"
       ]
     }
   ],
