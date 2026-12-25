@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T01:57:24.374045Z",
+  "updated_at": "2026-12-25T08:25:39.824416Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -331,6 +331,18 @@
   ],
   "podcasts": [
     {
+      "title": "Inläst: Hvad vilja Sverigedemokraterna då?",
+      "link": "https://pod.space/kvartal/inlast-hvad-vilja-sverigedemokraterna-da",
+      "description": "En artikel av Payam Moula Kanske föredrar de välfärdssatsningar, avskaffat karensavdrag och annat sosseri framför skattesänkningar. Payam Moula har läst SD:s budgetmotion. Om de menar allvar väntar vänstersväng för Sverige, skriver han. Inläsare: Staffan Dopping",
+      "pubDate": "2026-12-25T05:30:00Z",
+      "source": "Kvartal",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "SD"
+      ]
+    },
+    {
       "title": "Borg varnar S för en vänstersväng | Fredagsintervjun",
       "link": "https://pod.space/kvartal/borg-varnar-s-for-en-vanstersvang-fredagsintervjun",
       "description": "En fråga från en statsminister om en politisk comeback skulle Anders Borg ta på stort allvar. Han betonar samtidigt att ingen har ställt frågan. Att ta ansvar för Sverige är viktigt, men han anser sig också ha fullgjort en betydande del av sin plikt i offentlig tjänst. Dörren till ett nytt politiskt uppdrag är ändå inte stängd. Borg ser behov av en omfattande reformagenda och pekar på arbetet i en expertgrupp. Han har också en bild av vilka åtgärder som behöver utredas för att få fram ett program. Det är ett annat läge än när han lämnar politiken utan en bred reformagenda. För Borg måste politik handla om allvarliga samhällsproblem och reformer som fungerar, men något besked om att återvända ger han inte.",
@@ -512,18 +524,6 @@
       "sourceType": "podcast",
       "topics": [
         "M"
-      ]
-    },
-    {
-      "title": "346. S öppnar för SD",
-      "link": "https://pod.space/politikrummet/346-s-oppnar-for-sd",
-      "description": "Socialdemokraterna har en ny linje mot SD. Vart är partiet på väg? I studion: Filippa Rogvall, Max V Karlsson, Anette Holmqvist och Viktor Barth-Kron. Producent: Anna Westman Swantesson. Ansvarig utgivare: Klas Granström, Expressen AB.",
-      "pubDate": "2026-12-17T12:43:53Z",
-      "source": "Politikrummet",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "S"
       ]
     }
   ]
