@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T06:50:23.785231Z",
+  "updated_at": "2026-12-26T13:51:41.999817Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,16 +79,15 @@
   ],
   "news": [
     {
-      "title": "Ebba Busch (KD) kallar upp Rysslands ambassadör",
-      "link": "https://www.sverigesradio.se/artikel/9371520",
-      "description": "Efter uppgiften om att den farkost som sköts ner i finska Österbotten antagligen var en rysk robot som bar på sprängämnen, reagerar nu svenska regeringen. Statsminister Ulf Kristersson skriver på X att han, tillsammans med ledare för de nordiska och baltiska länderna, ”står i solidaritet med Finland”. Utrikesminister Ebba Busch beskriver kränkningen av Finlands luftrum som farlig och oacceptabel, och uppger att man i närtid kommer kalla upp den ryska ambassadören.",
-      "pubDate": "2026-12-25T11:27:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "title": "Ryska varningen – efter Stubbs samtal med Putin",
+      "link": "https://www.expressen.se/nyheter/varlden/ryska-varningen-efter-stubbs-samtal-med-putin/",
+      "description": "Stubbs telefonsamtal med Putin under hösten kritiserades av statsminister Ulf Kristersson (M).&nbsp; Nu pekas det ut som en orsak till att Ryssland varnade Finland för sin kryssningsrobot – när den befann sig 20 mil från gränsen, av WSJ. &nbsp; Enligt tidningen kan samtalet ha förhindrat en potentiell katastrof.",
+      "pubDate": "2026-12-26T08:03:27Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
       "sourceType": "news",
       "topics": [
         "M",
-        "KD",
         "Regeringsbildning"
       ]
     },
