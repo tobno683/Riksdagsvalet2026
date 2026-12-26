@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T00:50:01.088382Z",
+  "updated_at": "2026-12-26T06:50:23.785231Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -333,6 +333,18 @@
   ],
   "podcasts": [
     {
+      "title": "Veckopanelen: Årskrönikan 2026",
+      "link": "https://pod.space/kvartal/veckopanelen-arskronikan-2026",
+      "description": "Veckopanelens årskrönika 2026 med Pelle Zackrisson, Lovisa Meijer, Linnea Bali och Ola Wong under ledning av Jörgen Huitfeldt och Magnus Thorén. Året då USA inledde kriget mot Iran, när AI på allvar slog igenom och förbud mot sociala medier började införas på allt flera håll. 2026 var också året då vi tillslut fick en ny regering, när Centerpartiet tvingades välja sida och vi lärde oss ordet totalpaket. Hur ska året sammanfattas och vad kommer vi att ta med oss in i nästa?",
+      "pubDate": "2026-12-26T04:50:00Z",
+      "source": "Kvartal",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "C"
+      ]
+    },
+    {
       "title": "Inläst: Hvad vilja Sverigedemokraterna då?",
       "link": "https://pod.space/kvartal/inlast-hvad-vilja-sverigedemokraterna-da",
       "description": "En artikel av Payam Moula Kanske föredrar de välfärdssatsningar, avskaffat karensavdrag och annat sosseri framför skattesänkningar. Payam Moula har läst SD:s budgetmotion. Om de menar allvar väntar vänstersväng för Sverige, skriver han. Inläsare: Staffan Dopping",
@@ -514,18 +526,6 @@
         "SD",
         "Opinion",
         "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "Kvartal Idag: M-analytiker: Bara inbördeskrig kan stoppa S",
-      "link": "https://pod.space/kvartal/kvartal-idag-m-analytiker-bara-inbordeskrig-kan-stoppa-s",
-      "description": "Moderaterna kan ha nått toppen. Nytt elstöd –&nbsp;då betalas det ut. Minister är för månggifte –&nbsp;kritiseras. Och Ozempic efterfrågas i Gaza. Programledare: Nathalie Rothschild.",
-      "pubDate": "2026-12-17T14:49:40Z",
-      "source": "Kvartal",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "M"
       ]
     }
   ]
