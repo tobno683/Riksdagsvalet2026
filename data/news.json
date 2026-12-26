@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T18:30:51.128500Z",
+  "updated_at": "2026-12-26T22:15:59.883573Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,15 +79,37 @@
   ],
   "news": [
     {
-      "title": "Rose-Marie Carlsson (S) är död",
-      "link": "https://www.expressen.se/nyheter/sverige/rose-marie-carlsson-s-ar-dod/",
-      "description": "Riksdagsledamoten Rose-Marie Carlsson (S) har avlidit, rapporterar Sydsvenskan. – Det är en stor förlust för oss socialdemokrater i Malmö, säger riksdagskollegan Joakim Sandell (S) till tidningen. ”Rossi” blev 72 år gammal.",
-      "pubDate": "2026-12-26T15:33:15Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "title": "Grått i Sverige – här finns det chans till solglimt",
+      "link": "https://www.dn.se/sverige/gratt-i-sverige-har-finns-det-chans-till-solglimt/",
+      "description": "Molntäcket ligger tungt över stora delar av Sverige. Men snart finns möjligheter att känna solens strålar mot huden igen – ett tag i alla fall. – Man kan få se solen emellanåt under kortare perioder, säger meteorologen Mattias Lindh.",
+      "pubDate": "2026-12-26T20:31:31Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
       "sourceType": "news",
       "topics": [
-        "S"
+        "MP"
+      ]
+    },
+    {
+      "title": "Nike Örbrink: Sverige ska vinna fler guld nästa mandatperiod",
+      "link": "https://www.dn.se/sverige/nike-orbrink-sverige-ska-vinna-fler-guld-nasta-mandatperiod/",
+      "description": "Nike Örbrink (KD) vill få fler unga att idrotta, se Sverige ta fler guld och ge supporterkulturen en röst i regeringen. Som barn- och idrottsminister ska hon även bevaka barns rättigheter – en post hon menar har saknats. – Det kan behövas någon som har ett särskilt ansvar, säger Örbrink.",
+      "pubDate": "2026-12-26T18:46:15Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": []
+    },
+    {
+      "title": "Polisen beslagtog skyltdocka – utreder hets mot folkgrupp",
+      "link": "https://www.svt.se/nyheter/inrikes/polisen-beslagtog-skyltdocka-utreder-hets-mot-folkgrupp",
+      "description": "Aktivistgruppen Rojavakommittéerna har placerat en skyltdocka utanför Centerpartiets lokaler. Dockan föreställde Centerpartiets partiledare Elisabeth Thand Ringqvist och avbildades med en Hitlerhälsning. Händelsen utreds nu som misstänkt hets mot folkgrupp.",
+      "pubDate": "2026-12-24T11:28:55Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C"
       ]
     },
     {
@@ -103,24 +125,137 @@
       ]
     },
     {
-      "title": "Riksdagsledamoten Rose-Marie Carlsson (S) död",
-      "link": "https://www.aftonbladet.se/nyheter/a/mM19m1/riksdagsledamoten-rose-marie-carlsson-s-dod?utm_medium=rss",
-      "description": "Socialdemokratiska riksdagsledamoten Rose-Marie Carlsson har avlidit, skriver Sydsvenskan.",
-      "pubDate": null,
-      "source": "Aftonbladet",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=aftonbladet.se&sz=64",
+      "title": "S anmäler Carl-Oskar Bohlin till KU",
+      "link": "https://www.svt.se/nyheter/inrikes/s-anmaler-carl-oskar-bohlin-till-ku",
+      "description": "Socialdemokraterna KU-anmäler energiminister Carl-Oskar Bohlin (M) efter hans uttalanden om elskatten. ”Det blir ett bedrägligt besked”, skriver partiets energipolitiske talesperson Fredrik Olovsson i anmälan.",
+      "pubDate": "2026-12-23T14:21:08Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
       "sourceType": "news",
       "topics": [
         "S"
       ]
     },
     {
-      "title": "Kristersson: En kvinna som är rädd är inte fri",
-      "link": "https://www.aftonbladet.se/nyheter/a/QrxO08/kristersson-en-kvinna-som-ar-radd-ar-inte-fri?utm_medium=rss",
-      "description": "Kristersson minns mörka julhelgen 2025",
-      "pubDate": null,
-      "source": "Aftonbladet",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=aftonbladet.se&sz=64",
+      "title": "Polisen om kryptorånen: Anstiftarna sitter utomlands",
+      "link": "https://www.svt.se/nyheter/inrikes/polisen-om-kryptoranen-anstiftarna-sitter-utomlands",
+      "description": "25 fall av fullbordade kryptorån och rånförsök har skett i Sverige – sedan augusti. Anstiftarna befinner sig i regel utomlands och det rör sig i flera fall om nätverk som kopplas till andra grova våldsbrott, enligt polisen. – De som anstiftar är väldigt hänsynslösa, säger poliskommissarien Micael Andersson i Aktuellt.",
+      "pubDate": "2026-12-22T20:09:12Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S"
+      ]
+    },
+    {
+      "title": "Kritiserade Tidös jobbpolitik – ska nu lösa arbetslösheten i nya regeringen",
+      "link": "https://www.svt.se/nyheter/inrikes/kritiserade-tidos-jobbpolitik-ska-nu-losa-arbetslosheten-i-nya-regeringen",
+      "description": "Centerpartiet gick till val på 150 000 nya jobb genom skattefri grundlön och lägre arbetsgivaravgifter. Den nya arbetsmarknadsministern säger att ”väljarna kommer märka skillnad” med den nya regeringen. – Jag är övertygad om att vi kommer komma rätt långt i den riktningen, säger Magnus Demervall (C).",
+      "pubDate": "2026-12-22T09:22:18Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C"
+      ]
+    },
+    {
+      "title": "Åkesson: Därför svängde SD om kravet på ministerposter",
+      "link": "https://www.svt.se/nyheter/inrikes/akesson-darfor-svangde-sd-om-kravet-pa-ministerposter",
+      "description": "Att Sverigedemokraterna släppte sitt krav på ministerposter var avgörande för regeringsbildningen. I SVT-dokumentären ”Jakten på makten” förklarar Jimmie Åkesson beslutet. – Jag upplevde i valet att man inte var Sverigedemokrat längre, man var Tidö eller blågul eller vad man nu valde att kalla sig, säger Åkesson.",
+      "pubDate": "2026-12-21T05:06:26Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "SD",
+        "Regeringsbildning"
+      ]
+    },
+    {
+      "title": "Chatta med reportern bakom ”Jakten på makten”",
+      "link": "https://www.svt.se/nyheter/inrikes/chatta-med-reportern-bakom-jakten-pa-makten",
+      "description": "SVT:s politikreporter Mari Forssblad och fotograf Mikael Eriksson följde partiledarna på nära håll under arbetet med dokumentären ”Jakten på makten”. Där skildras allt från Centerpartiets ödesmöte till Jimmie Åkessons hemliga planer.",
+      "pubDate": "2026-12-21T04:53:05Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "SD",
+        "C"
+      ]
+    },
+    {
+      "title": "MP-toppen Janine Alm Ericsons stora besvikelse: ”C sålde sig så billigt”",
+      "link": "https://www.svt.se/nyheter/inrikes/mp-toppen-janine-alm-ericsons-stora-besvikelse-c-salde-sig-sa-billigt",
+      "description": "Miljöpartiet stod länge på tröskeln till regeringsmakten – men efter att Centerpartiet svängt blev det inget. – Jag känner mig lite grundlurad, säger MP-toppen Janine Alm Ericson i dokumentären ”Jakten på makten”.",
+      "pubDate": "2026-12-21T04:47:57Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C",
+        "MP"
+      ]
+    },
+    {
+      "title": "”SD och V banade väg för Centerpartiets återkomst till borgerligheten”",
+      "link": "https://www.svt.se/nyheter/inrikes/sd-och-v-banade-vag-for-centerpartiets-aterkomst-till-borgerligheten",
+      "description": "Centerpartiet gick till val på att hålla de så kallade ytterkanterna borta från Rosenbad. Men ironiskt nog var det beskeden från SD och V som banade väg för partiets återkomst till borgerligheten. Två partier med motsatta agendor men med en sak gemensamt: Ett gott självförtroende och en ambition att växa på Socialdemokraternas bekostnad.",
+      "pubDate": "2026-12-20T05:06:32Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S",
+        "C"
+      ]
+    },
+    {
+      "title": "Elisabeth Thand Ringqvist (C) om SD efter mötet: ”Då måste vi kunna lämna”",
+      "link": "https://www.svt.se/nyheter/inrikes/elisabeth-thand-ringqvist-c-om-sd-efter-motet-da-maste-vi-kunna-lamna",
+      "description": "Kort efter ödesmötet, där Centerpartiet meddelade att de skulle rösta ja till Ulf Kristersson, sa Elisabeth Thand Ringqvist att partiet skulle kunna lämna regeringen. Det om beroendet av SD skulle bli för stort. – Då måste man alltid vara beredd att utvärdera, och kunna lämna om det är så, säger C-ledaren i dokumentären ”Jakten på makten”.",
+      "pubDate": "2026-12-20T05:06:14Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M",
+        "C"
+      ]
+    },
+    {
+      "title": "Åkesson inför valet av Kristersson: ”Det var lite tanken”",
+      "link": "https://www.svt.se/nyheter/inrikes/akesson-infor-valet-av-kristersson-det-var-lite-tanken",
+      "description": "Sverigedemokraterna var avgörande i spelet om att Ulf Kristersson (M) kunde väljas till statsminister på nytt. När SVT följde Jimmie Åkesson inför voteringen var han på mycket gott humör. – Glöm nu inte, vi sa att vi skulle trycka rött. Vi har bara lurat alla, skämtar han i dokumentären ”Jakten på makten”.",
+      "pubDate": "2026-12-20T05:05:34Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M",
+        "SD",
+        "Regeringsbildning"
+      ]
+    },
+    {
+      "title": "Elskatten sänktes med 20 procent – därför ligger den på samma summa",
+      "link": "https://www.svt.se/nyheter/inrikes/elskatten-sanktes-med-20-procent-darfor-ligger-den-pa-samma-summa",
+      "description": "Tidöregeringen sänkte elskatten med 20 procent under förra mandatperioden. Det har energiminister Carl-Oskar Bohlin (M) framhållit i flera intervjuer den senaste tiden. Trots det gick skatten från 36 öre till 36 öre under mandatperioden. Hur har det blivit så?",
+      "pubDate": "2026-12-18T17:02:13Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": []
+    },
+    {
+      "title": "Svantesson: Sverige lämnar lågkonjunkturen bakom sig",
+      "link": "https://www.svt.se/nyheter/inrikes/svantesson-sverige-lamnar-lagkonjunkturen-bakom-sig",
+      "description": "Sverige har lämnat den långvariga lågkonjunkturen bakom sig, enligt finansminister Elisabeth Svantesson (M).",
+      "pubDate": "2026-12-17T13:47:43Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
       "sourceType": "news",
       "topics": [
         "M"
