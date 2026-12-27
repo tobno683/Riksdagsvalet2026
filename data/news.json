@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T19:16:20.227943Z",
+  "updated_at": "2026-12-27T23:01:52.303185Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,6 +79,18 @@
   ],
   "news": [
     {
+      "title": "Ulf Kristersson kommenterar mordet i Tallkrogen",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=d279a5bd-dece-4b4b-804d-ab6bdc547a79",
+      "description": "”Har ingen plats i vårt land”",
+      "pubDate": "2026-12-27T19:15:21Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M"
+      ]
+    },
+    {
       "title": "DN Debatt. ”Våra patienter väntar i mörka rum på att Sverige ska agera”",
       "link": "https://www.dn.se/debatt/vara-patienter-vantar-i-morka-rum-pa-att-sverige-ska-agera/",
       "description": "DN DEBATT. Runt om landet finns patienter med kroniskt trötthetssyndrom och postcovid som fallit igenom samhällets skyddsnät. Ingen vet hur många de är, för ingen har räknat. Var annars i sjukvården finns motsvarande brist på kunskap om en svårt sjuk patientgrupp? skriver smärtläkaren Björn Bragée och Mats Lindström i Föreningen för svårdiagnostiserade infektionssjukdomar.",
@@ -88,18 +100,6 @@
       "sourceType": "news",
       "topics": [
         "MP"
-      ]
-    },
-    {
-      "title": "Ulf Kristersson kommenterar mordet i Tallkrogen",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=d279a5bd-dece-4b4b-804d-ab6bdc547a79",
-      "description": "Efter morden: ”Har ingen plats i vårt land”",
-      "pubDate": "2026-12-27T18:14:13Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M"
       ]
     },
     {
@@ -190,18 +190,6 @@
       ]
     },
     {
-      "title": "Strömmer om dubbelmordet: \"En påminnelse\"",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=58ad716f-969e-4e68-a3fe-39fb5650134e",
-      "description": "Justitieministern om skjutningen",
-      "pubDate": "2026-12-27T09:41:32Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M"
-      ]
-    },
-    {
       "title": "Grått i Sverige – här finns det chans till solglimt",
       "link": "https://www.dn.se/sverige/gratt-i-sverige-har-finns-det-chans-till-solglimt/",
       "description": "Molntäcket ligger tungt över stora delar av Sverige. Men snart finns möjligheter att känna solens strålar mot huden igen – ett tag i alla fall. – Man kan få se solen emellanåt under kortare perioder, säger meteorologen Mattias Lindh.",
@@ -257,6 +245,18 @@
       "sourceType": "news",
       "topics": [
         "S"
+      ]
+    },
+    {
+      "title": "Kritiserade Tidös jobbpolitik – ska nu lösa arbetslösheten i nya regeringen",
+      "link": "https://www.svt.se/nyheter/inrikes/kritiserade-tidos-jobbpolitik-ska-nu-losa-arbetslosheten-i-nya-regeringen",
+      "description": "Centerpartiet gick till val på 150 000 nya jobb genom skattefri grundlön och lägre arbetsgivaravgifter. Den nya arbetsmarknadsministern säger att ”väljarna kommer märka skillnad” med den nya regeringen. – Jag är övertygad om att vi kommer komma rätt långt i den riktningen, säger Magnus Demervall (C).",
+      "pubDate": "2026-12-22T09:22:18Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C"
       ]
     }
   ],
