@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T14:55:46.597656Z",
+  "updated_at": "2026-12-27T19:16:20.227943Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -78,6 +78,56 @@
     }
   ],
   "news": [
+    {
+      "title": "DN Debatt. ”Våra patienter väntar i mörka rum på att Sverige ska agera”",
+      "link": "https://www.dn.se/debatt/vara-patienter-vantar-i-morka-rum-pa-att-sverige-ska-agera/",
+      "description": "DN DEBATT. Runt om landet finns patienter med kroniskt trötthetssyndrom och postcovid som fallit igenom samhällets skyddsnät. Ingen vet hur många de är, för ingen har räknat. Var annars i sjukvården finns motsvarande brist på kunskap om en svårt sjuk patientgrupp? skriver smärtläkaren Björn Bragée och Mats Lindström i Föreningen för svårdiagnostiserade infektionssjukdomar.",
+      "pubDate": "2026-12-27T19:00:00Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "MP"
+      ]
+    },
+    {
+      "title": "Ulf Kristersson kommenterar mordet i Tallkrogen",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=d279a5bd-dece-4b4b-804d-ab6bdc547a79",
+      "description": "Efter morden: ”Har ingen plats i vårt land”",
+      "pubDate": "2026-12-27T18:14:13Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M"
+      ]
+    },
+    {
+      "title": "Strömmer: ”Våld som inte har någon plats i vårt samhälle”",
+      "link": "https://www.svt.se/nyheter/inrikes/strommer-vald-som-inte-har-nagon-plats-i-vart-samhalle",
+      "description": "Två personer sköts ihjäl vid en villa i Tallkrogen Stockholm natten till söndag – en av dem var civilanställd vid polisen. ”Jag tänker särskilt på de anhöriga till offren, och på alla inom polisen som har förlorat en kollega”, säger statsminister Ulf Kristersson (M) i en skriftlig kommentar.",
+      "pubDate": "2026-12-27T16:06:28Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M",
+        "Regeringsbildning"
+      ]
+    },
+    {
+      "title": "Kristersson: ”Hänsynslöst våld har ingen plats i vårt land”",
+      "link": "https://www.dn.se/sverige/rikspolischefen-vara-tankar-gar-till-de-anhoriga/",
+      "description": "En av dem som dödades i nattens skjutning i södra Stockholm var anställd hos polisen. ”Jag tänker särskilt på de anhöriga till offren, och på alla inom polisen som har förlorat en kollega”, säger statsminister Ulf Kristersson i en kommentar.",
+      "pubDate": "2026-12-27T14:41:26Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M",
+        "Regeringsbildning"
+      ]
+    },
     {
       "title": "Strömmer: Har djupt beklagat det inträffade",
       "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=a91104e3-9005-4851-b7e2-815f2e906089",
@@ -207,57 +257,6 @@
       "sourceType": "news",
       "topics": [
         "S"
-      ]
-    },
-    {
-      "title": "Kritiserade Tidös jobbpolitik – ska nu lösa arbetslösheten i nya regeringen",
-      "link": "https://www.svt.se/nyheter/inrikes/kritiserade-tidos-jobbpolitik-ska-nu-losa-arbetslosheten-i-nya-regeringen",
-      "description": "Centerpartiet gick till val på 150 000 nya jobb genom skattefri grundlön och lägre arbetsgivaravgifter. Den nya arbetsmarknadsministern säger att ”väljarna kommer märka skillnad” med den nya regeringen. – Jag är övertygad om att vi kommer komma rätt långt i den riktningen, säger Magnus Demervall (C).",
-      "pubDate": "2026-12-22T09:22:18Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C"
-      ]
-    },
-    {
-      "title": "Åkesson: Därför svängde SD om kravet på ministerposter",
-      "link": "https://www.svt.se/nyheter/inrikes/akesson-darfor-svangde-sd-om-kravet-pa-ministerposter",
-      "description": "Att Sverigedemokraterna släppte sitt krav på ministerposter var avgörande för regeringsbildningen. I SVT-dokumentären ”Jakten på makten” förklarar Jimmie Åkesson beslutet. – Jag upplevde i valet att man inte var Sverigedemokrat längre, man var Tidö eller blågul eller vad man nu valde att kalla sig, säger Åkesson.",
-      "pubDate": "2026-12-21T05:06:26Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "SD",
-        "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "Chatta med reportern bakom ”Jakten på makten”",
-      "link": "https://www.svt.se/nyheter/inrikes/chatta-med-reportern-bakom-jakten-pa-makten",
-      "description": "SVT:s politikreporter Mari Forssblad och fotograf Mikael Eriksson följde partiledarna på nära håll under arbetet med dokumentären ”Jakten på makten”. Där skildras allt från Centerpartiets ödesmöte till Jimmie Åkessons hemliga planer.",
-      "pubDate": "2026-12-21T04:53:05Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "SD",
-        "C"
-      ]
-    },
-    {
-      "title": "MP-toppen Janine Alm Ericsons stora besvikelse: ”C sålde sig så billigt”",
-      "link": "https://www.svt.se/nyheter/inrikes/mp-toppen-janine-alm-ericsons-stora-besvikelse-c-salde-sig-sa-billigt",
-      "description": "Miljöpartiet stod länge på tröskeln till regeringsmakten – men efter att Centerpartiet svängt blev det inget. – Jag känner mig lite grundlurad, säger MP-toppen Janine Alm Ericson i dokumentären ”Jakten på makten”.",
-      "pubDate": "2026-12-21T04:47:57Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C",
-        "MP"
       ]
     }
   ],
