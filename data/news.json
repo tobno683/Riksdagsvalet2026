@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T07:55:32.738225Z",
+  "updated_at": "2026-12-27T14:55:46.597656Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,6 +79,79 @@
   ],
   "news": [
     {
+      "title": "Strömmer: Har djupt beklagat det inträffade",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=a91104e3-9005-4851-b7e2-815f2e906089",
+      "description": "Ger ny kommentar efter skjutningen",
+      "pubDate": "2026-12-27T14:33:34Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M"
+      ]
+    },
+    {
+      "title": "Anders Svensson: God helg är helt klart rotad i den kristna tron",
+      "link": "https://www.dn.se/kultur/anders-svensson-god-helg-ar-helt-klart-rotad-i-den-kristna-tron/",
+      "description": "Vissa kristdemokrater riktar vreden mot uttrycket god helg. Det får mig att undra hur det står till med kunskaperna i den religion som utgör partiets ideologiska grund. För god helg är sedan århundraden rotad i den kristna tron.",
+      "pubDate": "2026-12-27T13:08:24Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "KD"
+      ]
+    },
+    {
+      "title": "Carl Bildt: ”Vi måste riktigt lyfta oss i håret för att klara utmaningen”",
+      "link": "https://www.dn.se/sverige/carl-bildt-vi-maste-riktigt-lyfta-oss-i-haret-for-att-klara-utmaningen/",
+      "description": "Vad blir de största utrikespolitiska utmaningarna för Sverige och den nya utrikesministern Ebba Busch under 2027? DN har frågat de tidigare utrikesministrarna Carl Bildt (M) och Ann Linde (S). – Det har blivit allt tydligare att Trump är mer på den ryska planhalvan, säger Carl Bildt.",
+      "pubDate": "2026-12-27T12:28:33Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "KD",
+        "MP"
+      ]
+    },
+    {
+      "title": "Mats Knutson om politikåret 2026: ”Kommer diskuteras i åratal”",
+      "link": "https://www.svt.se/nyheter/inrikes/mats-knutson-om-politikaret-2026-kommer-diskuteras-i-aratal",
+      "description": "2026 var ett tumultartat år i svensk politik. Valet var lika jämnt som efterspelet blev långt – och utgången blev en helt annan än många hade väntat sig. – Det här en regeringsbildning som kommer diskuteras under många år framöver, säger SVT:s inrikespolitiska kommentator Mats Knutson.",
+      "pubDate": "2026-12-27T11:48:46Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "Regeringsbildning"
+      ]
+    },
+    {
+      "title": "Vecka 52 i bilder – se världen genom DN-fotografernas ögon",
+      "link": "https://www.dn.se/kultur/vecka-52-i-bilder-se-varlden-genom-dn-fotografernas-ogon-4/",
+      "description": "Hur ser tiden ut? Den här veckan väljer DN:s bildredaktör Petra Lindell ut fem fotografier som speglar Sverige och världen just nu. Här är bilder från vecka 52, 2026.",
+      "pubDate": "2026-12-27T11:29:29Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "MP"
+      ]
+    },
+    {
+      "title": "Strömmer om dubbelmordet: \"En påminnelse\"",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=58ad716f-969e-4e68-a3fe-39fb5650134e",
+      "description": "Justitieministern om skjutningen",
+      "pubDate": "2026-12-27T09:41:32Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M"
+      ]
+    },
+    {
       "title": "Grått i Sverige – här finns det chans till solglimt",
       "link": "https://www.dn.se/sverige/gratt-i-sverige-har-finns-det-chans-till-solglimt/",
       "description": "Molntäcket ligger tungt över stora delar av Sverige. Men snart finns möjligheter att känna solens strålar mot huden igen – ett tag i alla fall. – Man kan få se solen emellanåt under kortare perioder, säger meteorologen Mattias Lindh.",
@@ -91,7 +164,7 @@
       ]
     },
     {
-      "title": "Nike Örbrink: Sverige ska vinna fler guld nästa mandatperiod",
+      "title": "Nike Örbrink: Målet är fler guld nästa mandatperiod",
       "link": "https://www.dn.se/sverige/nike-orbrink-sverige-ska-vinna-fler-guld-nasta-mandatperiod/",
       "description": "Nike Örbrink (KD) vill få fler unga att idrotta, se Sverige ta fler guld och ge supporterkulturen en röst i regeringen. Som barn- och idrottsminister ska hon även bevaka barns rättigheter – en post hon menar har saknats. – Det kan behövas någon som har ett särskilt ansvar, säger Örbrink.",
       "pubDate": "2026-12-26T18:46:15Z",
@@ -107,18 +180,6 @@
       "pubDate": "2026-12-24T11:28:55Z",
       "source": "SVT Nyheter",
       "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C"
-      ]
-    },
-    {
-      "title": "Heilande docka utreds som hets mot folkgrupp",
-      "link": "https://www.dn.se/sverige/heilande-docka-utreds-som-hets-mot-folkgrupp/",
-      "description": "En skyltdocka föreställande Elisabeth Thand Ringqvist (C) som gör Hitlerhälsning har placerats vid Centerns lokaler mitt i Stockholm. Polisen utreder hets mot folkgrupp.",
-      "pubDate": "2026-12-24T11:10:02Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
       "sourceType": "news",
       "topics": [
         "C"
@@ -197,68 +258,6 @@
       "topics": [
         "C",
         "MP"
-      ]
-    },
-    {
-      "title": "”SD och V banade väg för Centerpartiets återkomst till borgerligheten”",
-      "link": "https://www.svt.se/nyheter/inrikes/sd-och-v-banade-vag-for-centerpartiets-aterkomst-till-borgerligheten",
-      "description": "Centerpartiet gick till val på att hålla de så kallade ytterkanterna borta från Rosenbad. Men ironiskt nog var det beskeden från SD och V som banade väg för partiets återkomst till borgerligheten. Två partier med motsatta agendor men med en sak gemensamt: Ett gott självförtroende och en ambition att växa på Socialdemokraternas bekostnad.",
-      "pubDate": "2026-12-20T05:06:32Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S",
-        "C"
-      ]
-    },
-    {
-      "title": "Elisabeth Thand Ringqvist (C) om SD efter mötet: ”Då måste vi kunna lämna”",
-      "link": "https://www.svt.se/nyheter/inrikes/elisabeth-thand-ringqvist-c-om-sd-efter-motet-da-maste-vi-kunna-lamna",
-      "description": "Kort efter ödesmötet, där Centerpartiet meddelade att de skulle rösta ja till Ulf Kristersson, sa Elisabeth Thand Ringqvist att partiet skulle kunna lämna regeringen. Det om beroendet av SD skulle bli för stort. – Då måste man alltid vara beredd att utvärdera, och kunna lämna om det är så, säger C-ledaren i dokumentären ”Jakten på makten”.",
-      "pubDate": "2026-12-20T05:06:14Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "C"
-      ]
-    },
-    {
-      "title": "Åkesson inför valet av Kristersson: ”Det var lite tanken”",
-      "link": "https://www.svt.se/nyheter/inrikes/akesson-infor-valet-av-kristersson-det-var-lite-tanken",
-      "description": "Sverigedemokraterna var avgörande i spelet om att Ulf Kristersson (M) kunde väljas till statsminister på nytt. När SVT följde Jimmie Åkesson inför voteringen var han på mycket gott humör. – Glöm nu inte, vi sa att vi skulle trycka rött. Vi har bara lurat alla, skämtar han i dokumentären ”Jakten på makten”.",
-      "pubDate": "2026-12-20T05:05:34Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "SD",
-        "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "Elskatten sänktes med 20 procent – därför ligger den på samma summa",
-      "link": "https://www.svt.se/nyheter/inrikes/elskatten-sanktes-med-20-procent-darfor-ligger-den-pa-samma-summa",
-      "description": "Tidöregeringen sänkte elskatten med 20 procent under förra mandatperioden. Det har energiminister Carl-Oskar Bohlin (M) framhållit i flera intervjuer den senaste tiden. Trots det gick skatten från 36 öre till 36 öre under mandatperioden. Hur har det blivit så?",
-      "pubDate": "2026-12-18T17:02:13Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": []
-    },
-    {
-      "title": "Svantesson: Sverige lämnar lågkonjunkturen bakom sig",
-      "link": "https://www.svt.se/nyheter/inrikes/svantesson-sverige-lamnar-lagkonjunkturen-bakom-sig",
-      "description": "Sverige har lämnat den långvariga lågkonjunkturen bakom sig, enligt finansminister Elisabeth Svantesson (M).",
-      "pubDate": "2026-12-17T13:47:43Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M"
       ]
     }
   ],
