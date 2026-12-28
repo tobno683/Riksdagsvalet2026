@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T10:55:01.636293Z",
+  "updated_at": "2026-12-28T21:14:41.029668Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,52 +79,31 @@
   ],
   "news": [
     {
-      "title": "Carl Bildt om attacken mot Kuba: Rätt dåraktigt",
-      "link": "https://www.sverigesradio.se/artikel/9372141",
-      "description": "Sveriges tidigare statsminister Carl Bildt tror det blir mycket svårt för Donald Trump att få med sig det amerikanska folket i attacken mot Kuba. ”Det är en eländig och misslyckad regim på Kuba, men det har det varit i decennier och inget nytt. Men att framställa det som att de skulle vara ett militärt hot mot USA, jag tror han kommer få mycket svårt att få en amerikansk opinion att köpa det”, säger han till SVT. Bildt ställer sig också frågande till Trumps plan med det hela. ”Vad händer senare idag? Vad händer om en vecka? Är det här en del av något större eller bara någonting han gjort? Det framstår som rätt dåraktigt får jag säga”.",
-      "pubDate": "2026-12-28T10:39:00Z",
+      "title": "Regeringen kritiseras för lam reaktion efter USA:s Kubaattack",
+      "link": "https://www.sverigesradio.se/artikel/9372421",
+      "description": "Den svenska regeringen uppmanar till nedtrappning efter USA:s attack på Kuba. Vänsterpartiets utrikespolitiske talesperson, Håkan Svenneling, kritiserar utrikesminister Ebba Busch (KD) för att vara för mild i kritiken mot USA. Morgan Johansson, socialdemokrat och ordförande i riksdagens utrikesutskott säger att USA:s attack ger Ryssland nya argument för att fortsätta sitt krig i Ukraina.",
+      "pubDate": "2026-12-28T16:50:00Z",
       "source": "Sveriges Radio",
       "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
       "sourceType": "news",
       "topics": [
-        "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "Busch uppmanas att fördöma USA:s attack mot Kuba",
-      "link": "https://www.expressen.se/nyheter/varlden/busch-uppmanas-att-fordoma-usas-attack-mot-kuba/",
-      "description": "Trumps bombangrepp mot Kuba fördöms över riksdagens blockgränser – men från regeringen har det varit tyst.&nbsp; V och MP uppmanar Ebba Busch att omgående fördöma attacken.&nbsp;",
-      "pubDate": "2026-12-28T10:36:05Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
+        "S",
+        "V",
         "KD"
       ]
     },
     {
-      "title": "Ginna Lindberg: Sticker i ögonen på demokrater och republikaner",
-      "link": "https://www.sverigesradio.se/artikel/9372105",
-      "description": "Enligt USA:s president Donald Trump var syftet med attacken mot Kuba att slå ut kubanska drönar- och robotprogram som hotar USA. ”Enligt Donald Trump så finns det ett direkt hot mot USA från Kuba och från de här vapnen som han nu hävdar att USA har slagit ut”, säger Sveriges Radios USA-korrespondent Ginna Lindberg. Hon säger även att det faktum att Trump väljer att genomföra attacken utan förankring i kongressen och med bara dagar kvar av den republikanska majoriteten sticker i ögonen på demokraterna – men även en del republikaner.",
-      "pubDate": "2026-12-28T10:04:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "title": "Kristersson om attacken mot Kuba: ”Alla stater har ett ansvar”",
+      "link": "https://www.dn.se/sverige/busch-uppmanar-till-nedtrappning-foljer-utvecklingen/",
+      "description": "Utrikesminister Ebba Busch (KD) uppmanar till nedtrappning efter USA:s attack mot Kuba. Statsminister Ulf Kristersson (M) vill se att samtliga parter undviker ytterligare eskalering. – Alla stater har ett ansvar att respektera och agera i enlighet med internationell rätt, skriver statsministern i ett meddelande till DN.",
+      "pubDate": "2026-12-28T12:40:16Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
       "sourceType": "news",
       "topics": [
-        "MP"
-      ]
-    },
-    {
-      "title": "Dadgostars känga till S: Behöver lära sig",
-      "link": "https://www.expressen.se/nyheter/politik/dadgostars-kanga-till-s-behover-lara-sig/",
-      "description": "Nooshi Dadgostar fick se V-ministrar och det rödgröna maktskiftet gå upp i rök. Men någon självkritik ägnar hon sig inte åt.&nbsp; Skulden lägger hon på C –&nbsp;och S-ledaren Magdalena Andersson. –&nbsp;Socialdemokraterna behöver lära sig att samarbeta med andra partier och inte bara instruera dem.",
-      "pubDate": "2026-12-28T06:05:32Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S",
-        "V"
+        "M",
+        "KD",
+        "Regeringsbildning"
       ]
     },
     {
@@ -258,6 +237,30 @@
       "sourceType": "news",
       "topics": [
         "S"
+      ]
+    },
+    {
+      "title": "Polisen om kryptorånen: Anstiftarna sitter utomlands",
+      "link": "https://www.svt.se/nyheter/inrikes/polisen-om-kryptoranen-anstiftarna-sitter-utomlands",
+      "description": "25 fall av fullbordade kryptorån och rånförsök har skett i Sverige – sedan augusti. Anstiftarna befinner sig i regel utomlands och det rör sig i flera fall om nätverk som kopplas till andra grova våldsbrott, enligt polisen. – De som anstiftar är väldigt hänsynslösa, säger poliskommissarien Micael Andersson i Aktuellt.",
+      "pubDate": "2026-12-22T20:09:12Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S"
+      ]
+    },
+    {
+      "title": "Kritiserade Tidös jobbpolitik – ska nu lösa arbetslösheten i nya regeringen",
+      "link": "https://www.svt.se/nyheter/inrikes/kritiserade-tidos-jobbpolitik-ska-nu-losa-arbetslosheten-i-nya-regeringen",
+      "description": "Centerpartiet gick till val på 150 000 nya jobb genom skattefri grundlön och lägre arbetsgivaravgifter. Den nya arbetsmarknadsministern säger att ”väljarna kommer märka skillnad” med den nya regeringen. – Jag är övertygad om att vi kommer komma rätt långt i den riktningen, säger Magnus Demervall (C).",
+      "pubDate": "2026-12-22T09:22:18Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C"
       ]
     }
   ],
