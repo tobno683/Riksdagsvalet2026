@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T03:00:33.160432Z",
+  "updated_at": "2026-12-28T10:55:01.636293Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,15 +79,52 @@
   ],
   "news": [
     {
-      "title": "Ulf Kristersson kommenterar mordet i Tallkrogen",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=d279a5bd-dece-4b4b-804d-ab6bdc547a79",
-      "description": "”Har ingen plats i vårt land”",
-      "pubDate": "2026-12-27T19:15:21Z",
+      "title": "Carl Bildt om attacken mot Kuba: Rätt dåraktigt",
+      "link": "https://www.sverigesradio.se/artikel/9372141",
+      "description": "Sveriges tidigare statsminister Carl Bildt tror det blir mycket svårt för Donald Trump att få med sig det amerikanska folket i attacken mot Kuba. ”Det är en eländig och misslyckad regim på Kuba, men det har det varit i decennier och inget nytt. Men att framställa det som att de skulle vara ett militärt hot mot USA, jag tror han kommer få mycket svårt att få en amerikansk opinion att köpa det”, säger han till SVT. Bildt ställer sig också frågande till Trumps plan med det hela. ”Vad händer senare idag? Vad händer om en vecka? Är det här en del av något större eller bara någonting han gjort? Det framstår som rätt dåraktigt får jag säga”.",
+      "pubDate": "2026-12-28T10:39:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "Regeringsbildning"
+      ]
+    },
+    {
+      "title": "Busch uppmanas att fördöma USA:s attack mot Kuba",
+      "link": "https://www.expressen.se/nyheter/varlden/busch-uppmanas-att-fordoma-usas-attack-mot-kuba/",
+      "description": "Trumps bombangrepp mot Kuba fördöms över riksdagens blockgränser – men från regeringen har det varit tyst.&nbsp; V och MP uppmanar Ebba Busch att omgående fördöma attacken.&nbsp;",
+      "pubDate": "2026-12-28T10:36:05Z",
       "source": "Expressen",
       "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
       "sourceType": "news",
       "topics": [
-        "M"
+        "KD"
+      ]
+    },
+    {
+      "title": "Ginna Lindberg: Sticker i ögonen på demokrater och republikaner",
+      "link": "https://www.sverigesradio.se/artikel/9372105",
+      "description": "Enligt USA:s president Donald Trump var syftet med attacken mot Kuba att slå ut kubanska drönar- och robotprogram som hotar USA. ”Enligt Donald Trump så finns det ett direkt hot mot USA från Kuba och från de här vapnen som han nu hävdar att USA har slagit ut”, säger Sveriges Radios USA-korrespondent Ginna Lindberg. Hon säger även att det faktum att Trump väljer att genomföra attacken utan förankring i kongressen och med bara dagar kvar av den republikanska majoriteten sticker i ögonen på demokraterna – men även en del republikaner.",
+      "pubDate": "2026-12-28T10:04:00Z",
+      "source": "Sveriges Radio",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "MP"
+      ]
+    },
+    {
+      "title": "Dadgostars känga till S: Behöver lära sig",
+      "link": "https://www.expressen.se/nyheter/politik/dadgostars-kanga-till-s-behover-lara-sig/",
+      "description": "Nooshi Dadgostar fick se V-ministrar och det rödgröna maktskiftet gå upp i rök. Men någon självkritik ägnar hon sig inte åt.&nbsp; Skulden lägger hon på C –&nbsp;och S-ledaren Magdalena Andersson. –&nbsp;Socialdemokraterna behöver lära sig att samarbeta med andra partier och inte bara instruera dem.",
+      "pubDate": "2026-12-28T06:05:32Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S",
+        "V"
       ]
     },
     {
@@ -126,18 +163,6 @@
       "topics": [
         "M",
         "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "Strömmer: Har djupt beklagat det inträffade",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=a91104e3-9005-4851-b7e2-815f2e906089",
-      "description": "Ger ny kommentar efter skjutningen",
-      "pubDate": "2026-12-27T14:33:34Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M"
       ]
     },
     {
@@ -234,30 +259,6 @@
       "topics": [
         "S"
       ]
-    },
-    {
-      "title": "Polisen om kryptorånen: Anstiftarna sitter utomlands",
-      "link": "https://www.svt.se/nyheter/inrikes/polisen-om-kryptoranen-anstiftarna-sitter-utomlands",
-      "description": "25 fall av fullbordade kryptorån och rånförsök har skett i Sverige – sedan augusti. Anstiftarna befinner sig i regel utomlands och det rör sig i flera fall om nätverk som kopplas till andra grova våldsbrott, enligt polisen. – De som anstiftar är väldigt hänsynslösa, säger poliskommissarien Micael Andersson i Aktuellt.",
-      "pubDate": "2026-12-22T20:09:12Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S"
-      ]
-    },
-    {
-      "title": "Kritiserade Tidös jobbpolitik – ska nu lösa arbetslösheten i nya regeringen",
-      "link": "https://www.svt.se/nyheter/inrikes/kritiserade-tidos-jobbpolitik-ska-nu-losa-arbetslosheten-i-nya-regeringen",
-      "description": "Centerpartiet gick till val på 150 000 nya jobb genom skattefri grundlön och lägre arbetsgivaravgifter. Den nya arbetsmarknadsministern säger att ”väljarna kommer märka skillnad” med den nya regeringen. – Jag är övertygad om att vi kommer komma rätt långt i den riktningen, säger Magnus Demervall (C).",
-      "pubDate": "2026-12-22T09:22:18Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C"
-      ]
     }
   ],
   "blogs": [
@@ -312,6 +313,19 @@
     }
   ],
   "podcasts": [
+    {
+      "title": "349. Då avgår Kristersson",
+      "link": "https://pod.space/politikrummet/349-da-avgar-kristersson",
+      "description": "Frågespecial: Vilka kreativa sätt använder politiker för att ducka frågor? Och vad gör Ulf Kristersson om Centerpartiet lämnar regeringen? I studion: Filippa Rogvall, Viktor Barth-Kron, Max V Karlsson och Anette Holmqvist. Ansvarig utgivare: Klas Granström, Expressen AB",
+      "pubDate": "2026-12-28T06:00:00Z",
+      "source": "Politikrummet",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "M",
+        "C"
+      ]
+    },
     {
       "title": "Veckopanelen: Årskrönikan 2026",
       "link": "https://pod.space/kvartal/veckopanelen-arskronikan-2026",
@@ -489,22 +503,6 @@
       "topics": [
         "SD",
         "C",
-        "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "Moderaterna är störst i ny mätning – vad har hänt? | Ivar Arpi och Jörgen Huitfeldt",
-      "link": "https://pod.space/kvartal/moderaterna-ar-storst-i-ny-matning-vad-har-hant-ivar-arpi-och-jorgen-huitfeldt",
-      "description": "Moderaterna fortsätter att växa i opinionen efter regeringsbildningen. I Aftonbladet/Demoskops senaste opinionsmätning får partiet 27 procent, medan Socialdemokraterna backar till 25,9 procent. Även i Novus två senaste mätningar är Moderaterna större än Socialdemokraterna – något som inte hänt sedan årsskiftet 2011/2012. Vad ligger bakom Moderaternas framgångar? Vilken betydelse har missnöjet med Magdalena Andersson och Moderaternas ökade avstånd till Sverigedemokraterna? Ivar Arpi och Jörgen Huitfeldt diskuterar det nya opinionsläget och vad det kan betyda för svensk politik framöver.",
-      "pubDate": "2026-12-18T08:09:14Z",
-      "source": "Kvartal",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "S",
-        "M",
-        "SD",
-        "Opinion",
         "Regeringsbildning"
       ]
     }
