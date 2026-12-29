@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T03:48:27.827990Z",
+  "updated_at": "2026-12-29T11:48:10.567235Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,17 +79,40 @@
   ],
   "news": [
     {
-      "title": "Regeringen kritiseras för lam reaktion efter USA:s Kubaattack",
-      "link": "https://www.sverigesradio.se/artikel/9372421",
-      "description": "Den svenska regeringen uppmanar till nedtrappning efter USA:s attack på Kuba. Vänsterpartiets utrikespolitiske talesperson, Håkan Svenneling, kritiserar utrikesminister Ebba Busch (KD) för att vara för mild i kritiken mot USA. Morgan Johansson, socialdemokrat och ordförande i riksdagens utrikesutskott säger att USA:s attack ger Ryssland nya argument för att fortsätta sitt krig i Ukraina.",
-      "pubDate": "2026-12-28T16:50:00Z",
+      "title": "Alla nyord i en text: Om hela Sverige ska leva måste halva riksdagen dö",
+      "link": "https://www.dn.se/kultur/alla-nyord-i-en-text-om-hela-sverige-ska-leva-maste-halva-riksdagen-do/",
+      "description": "För femte året i rad skriver norra Europas enda unga satirhopp – Herr B – ett kåseri som innehåller samtliga nyord. Denna gång med en interiör från Centerpartiets vilda framtidsgrupp.",
+      "pubDate": "2026-12-29T06:30:00Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C"
+      ]
+    },
+    {
+      "title": "Dousa lovar låg invandring: ”Vi står nära SD”",
+      "link": "https://www.expressen.se/nyheter/politik/dousa-lovar-lag-invandring-vi-star-nara-sd/",
+      "description": "Den nya migrationsministern Benjamin Dousa (M) lovar en stram och låg asylinvandring de kommande fyra åren. Återvandringen ska också öka, till exempel genom avtal med Rwanda. – Vi moderater står väldigt nära Sverigedemokraterna, säger han.",
+      "pubDate": "2026-12-29T05:35:50Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M",
+        "SD"
+      ]
+    },
+    {
+      "title": "C vill ta emot fler kvotflyktingar: ”Blir en förhandling”",
+      "link": "https://www.sverigesradio.se/artikel/9369226",
+      "description": "Centerpartiet gick till val på att Sverige ska öka mottagandet av kvotflyktingar från dagens 900 till 5 000 personer årligen, men hur hårt partiet kommer att driva den här frågan framöver, som ju splittrar regeringen, är oklart. ”Det blir ju en förhandling hur stor den budgeten ska vara vad det gäller just mottagandet av kvotflyktingarna och det kommer ju ställas mot olika saker när vi gör den totala förhandlingen”, säger riksdagsledamoten Martina Johansson. I övergångsbudgeten för nästa år finns pengar avsatta för ett mottagande på runt 900 kvotflyktingar under 2027.",
+      "pubDate": "2026-12-29T05:21:00Z",
       "source": "Sveriges Radio",
       "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
       "sourceType": "news",
       "topics": [
-        "S",
-        "V",
-        "KD"
+        "C"
       ]
     },
     {
@@ -238,30 +261,6 @@
       "topics": [
         "S"
       ]
-    },
-    {
-      "title": "Polisen om kryptorånen: Anstiftarna sitter utomlands",
-      "link": "https://www.svt.se/nyheter/inrikes/polisen-om-kryptoranen-anstiftarna-sitter-utomlands",
-      "description": "25 fall av fullbordade kryptorån och rånförsök har skett i Sverige – sedan augusti. Anstiftarna befinner sig i regel utomlands och det rör sig i flera fall om nätverk som kopplas till andra grova våldsbrott, enligt polisen. – De som anstiftar är väldigt hänsynslösa, säger poliskommissarien Micael Andersson i Aktuellt.",
-      "pubDate": "2026-12-22T20:09:12Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S"
-      ]
-    },
-    {
-      "title": "Kritiserade Tidös jobbpolitik – ska nu lösa arbetslösheten i nya regeringen",
-      "link": "https://www.svt.se/nyheter/inrikes/kritiserade-tidos-jobbpolitik-ska-nu-losa-arbetslosheten-i-nya-regeringen",
-      "description": "Centerpartiet gick till val på 150 000 nya jobb genom skattefri grundlön och lägre arbetsgivaravgifter. Den nya arbetsmarknadsministern säger att ”väljarna kommer märka skillnad” med den nya regeringen. – Jag är övertygad om att vi kommer komma rätt långt i den riktningen, säger Magnus Demervall (C).",
-      "pubDate": "2026-12-22T09:22:18Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C"
-      ]
     }
   ],
   "blogs": [
@@ -328,6 +327,31 @@
     }
   ],
   "podcasts": [
+    {
+      "title": "Inläst: S vill ha SD:s röster – vad blir priset?",
+      "link": "https://pod.space/kvartal/inlast-s-vill-ha-sds-roster-vad-blir-priset",
+      "description": "En artikel av Thomas Gür Socialdemokraternas gruppledare Lena Hallengren öppnar för att rösta på SD:s förslag – men avvisar förhandlingar. Inom arbetarrörelsen väcker ett närmande starka protester. Åkesson kan vinna både på ett samarbete och på att S säger nej. Inläsare: Magnus Thorén",
+      "pubDate": "2026-12-29T05:30:00Z",
+      "source": "Kvartal",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "S",
+        "SD"
+      ]
+    },
+    {
+      "title": "Under all kritik: Frågespecial",
+      "link": "https://pod.space/kvartal/under-all-kritik-fragespecial",
+      "description": "Kan ett förbud mot Snapchat leda till att det egna barnet blir sittande hemma medan kompisarna spelar fotboll? Hur anmäler man ett reportage som SVT aldrig gjorde? Ivar Arpi och Anna-Karin Wyndhamn svarar på lyssnarnas frågor och diskuterar vilka väljare Jimmie Åkesson riskerar att skrämma bort i jakten på nya.",
+      "pubDate": "2026-12-29T05:00:00Z",
+      "source": "Kvartal",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "SD"
+      ]
+    },
     {
       "title": "349. Då avgår Kristersson",
       "link": "https://pod.space/politikrummet/349-da-avgar-kristersson",
@@ -493,32 +517,6 @@
       "sourceType": "podcast",
       "topics": [
         "S"
-      ]
-    },
-    {
-      "title": "C-ministern vill legalisera cannabis | Ivar Arpi och Jörgen Huitfeldt",
-      "link": "https://pod.space/kvartal/c-ministern-vill-legalisera-cannabis-ivar-arpi-och-jorgen-huitfeldt",
-      "description": "En minister från Centerpartiet vill se en legalisering av cannabis. Utspelet aktualiserar frågan om den svenska narkotikapolitikens framtid. Vad skulle en legalisering innebära för Sverige? Vilka är de politiska förutsättningarna och vilka argument finns för och emot en förändring? Ivar Arpi och Jörgen Huitfeldt diskuterar ministerns utspel och debatten om svensk narkotikapolitik.",
-      "pubDate": "2026-12-18T14:00:00Z",
-      "source": "Kvartal",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "C"
-      ]
-    },
-    {
-      "title": "Fredagsintervjun: C måste öppna för budgetsamarbete med SD",
-      "link": "https://pod.space/kvartal/fredagsintervjun-c-maste-oppna-for-budgetsamarbete-med-sd",
-      "description": "Anders Borg, tidigare finansminister och ordförande i LKAB, intervjuas av Magnus Thorén. Centerpartiet måste acceptera ett mer ordnat budgetsamarbete Sverigedemokraterna. Annars kan ett extra val vara att föredra, menar Anders Borg. Varför det? När han själv lämnade politiken 2014 var han “tom i alla delarna”. Men nu säger Borg att han skulle ta en rak fråga från statsministern om en återkomst i topp-politiken “på väldigt stort allvar”. Vilka reformer skulle han i så fall vilja driva? På vilket sätt är tillverkning av europeiska standardbilar redan “en död idé” och varför är han inte oroad för en AI-apokalyps?",
-      "pubDate": "2026-12-18T11:50:00Z",
-      "source": "Kvartal",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "SD",
-        "C",
-        "Regeringsbildning"
       ]
     }
   ]
