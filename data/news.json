@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T21:14:41.029668Z",
+  "updated_at": "2026-12-29T03:48:27.827990Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -265,6 +265,18 @@
     }
   ],
   "blogs": [
+    {
+      "title": "Väck mig när det är över",
+      "link": "https://www.dagensarena.se/opinion/vack-mig-nar-det-ar/",
+      "description": "Elisabeth Thand Ringqvist och jag lever i exakt samma förnekelse. Inlägget Väck mig när det är över dök först upp på Dagens Arena .",
+      "pubDate": "2026-12-29T00:46:39Z",
+      "source": "Dagens Arena",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dagensarena.se&sz=64",
+      "sourceType": "blog",
+      "topics": [
+        "C"
+      ]
+    },
     {
       "title": "Så blev Magdalena Andersson som Donald Trump",
       "link": "https://ledarsidorna.se/sa-blev-magdalena-andersson-som-donald-trump/",
