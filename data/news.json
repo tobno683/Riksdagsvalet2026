@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T11:48:10.567235Z",
+  "updated_at": "2026-12-29T19:18:21.522719Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,37 +79,24 @@
   ],
   "news": [
     {
+      "title": "Hulda Lind Jóhannsdóttir: ”På Island glänser jag inuti”",
+      "link": "https://www.dn.se/familj/hulda-lind-johannsdottir-pa-island-glanser-jag-inuti/",
+      "description": "Hon föddes på sagornas ö, hamnade i Sverige och blev skådespelare. Nu fyller Hulda Lind Jóhannsdóttir 60 år – och känner hur de isländska rötterna börjar dra i henne igen.",
+      "pubDate": "2026-12-29T17:21:08Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "MP"
+      ]
+    },
+    {
       "title": "Alla nyord i en text: Om hela Sverige ska leva måste halva riksdagen dö",
       "link": "https://www.dn.se/kultur/alla-nyord-i-en-text-om-hela-sverige-ska-leva-maste-halva-riksdagen-do/",
       "description": "För femte året i rad skriver norra Europas enda unga satirhopp – Herr B – ett kåseri som innehåller samtliga nyord. Denna gång med en interiör från Centerpartiets vilda framtidsgrupp.",
       "pubDate": "2026-12-29T06:30:00Z",
       "source": "Dagens Nyheter",
       "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C"
-      ]
-    },
-    {
-      "title": "Dousa lovar låg invandring: ”Vi står nära SD”",
-      "link": "https://www.expressen.se/nyheter/politik/dousa-lovar-lag-invandring-vi-star-nara-sd/",
-      "description": "Den nya migrationsministern Benjamin Dousa (M) lovar en stram och låg asylinvandring de kommande fyra åren. Återvandringen ska också öka, till exempel genom avtal med Rwanda. – Vi moderater står väldigt nära Sverigedemokraterna, säger han.",
-      "pubDate": "2026-12-29T05:35:50Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "SD"
-      ]
-    },
-    {
-      "title": "C vill ta emot fler kvotflyktingar: ”Blir en förhandling”",
-      "link": "https://www.sverigesradio.se/artikel/9369226",
-      "description": "Centerpartiet gick till val på att Sverige ska öka mottagandet av kvotflyktingar från dagens 900 till 5 000 personer årligen, men hur hårt partiet kommer att driva den här frågan framöver, som ju splittrar regeringen, är oklart. ”Det blir ju en förhandling hur stor den budgeten ska vara vad det gäller just mottagandet av kvotflyktingarna och det kommer ju ställas mot olika saker när vi gör den totala förhandlingen”, säger riksdagsledamoten Martina Johansson. I övergångsbudgeten för nästa år finns pengar avsatta för ett mottagande på runt 900 kvotflyktingar under 2027.",
-      "pubDate": "2026-12-29T05:21:00Z",
-      "source": "Sveriges Radio",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=sverigesradio.se&sz=64",
       "sourceType": "news",
       "topics": [
         "C"
@@ -217,28 +204,6 @@
       ]
     },
     {
-      "title": "Grått i Sverige – här finns det chans till solglimt",
-      "link": "https://www.dn.se/sverige/gratt-i-sverige-har-finns-det-chans-till-solglimt/",
-      "description": "Molntäcket ligger tungt över stora delar av Sverige. Men snart finns möjligheter att känna solens strålar mot huden igen – ett tag i alla fall. – Man kan få se solen emellanåt under kortare perioder, säger meteorologen Mattias Lindh.",
-      "pubDate": "2026-12-26T20:31:31Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "MP"
-      ]
-    },
-    {
-      "title": "Nike Örbrink: Målet är fler guld nästa mandatperiod",
-      "link": "https://www.dn.se/sverige/nike-orbrink-sverige-ska-vinna-fler-guld-nasta-mandatperiod/",
-      "description": "Nike Örbrink (KD) vill få fler unga att idrotta, se Sverige ta fler guld och ge supporterkulturen en röst i regeringen. Som barn- och idrottsminister ska hon även bevaka barns rättigheter – en post hon menar har saknats. – Det kan behövas någon som har ett särskilt ansvar, säger Örbrink.",
-      "pubDate": "2026-12-26T18:46:15Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": []
-    },
-    {
       "title": "Polisen beslagtog skyltdocka – utreder hets mot folkgrupp",
       "link": "https://www.svt.se/nyheter/inrikes/polisen-beslagtog-skyltdocka-utreder-hets-mot-folkgrupp",
       "description": "Aktivistgruppen Rojavakommittéerna har placerat en skyltdocka utanför Centerpartiets lokaler. Dockan föreställde Centerpartiets partiledare Elisabeth Thand Ringqvist och avbildades med en Hitlerhälsning. Händelsen utreds nu som misstänkt hets mot folkgrupp.",
@@ -260,6 +225,43 @@
       "sourceType": "news",
       "topics": [
         "S"
+      ]
+    },
+    {
+      "title": "Polisen om kryptorånen: Anstiftarna sitter utomlands",
+      "link": "https://www.svt.se/nyheter/inrikes/polisen-om-kryptoranen-anstiftarna-sitter-utomlands",
+      "description": "25 fall av fullbordade kryptorån och rånförsök har skett i Sverige – sedan augusti. Anstiftarna befinner sig i regel utomlands och det rör sig i flera fall om nätverk som kopplas till andra grova våldsbrott, enligt polisen. – De som anstiftar är väldigt hänsynslösa, säger poliskommissarien Micael Andersson i Aktuellt.",
+      "pubDate": "2026-12-22T20:09:12Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S"
+      ]
+    },
+    {
+      "title": "Kritiserade Tidös jobbpolitik – ska nu lösa arbetslösheten i nya regeringen",
+      "link": "https://www.svt.se/nyheter/inrikes/kritiserade-tidos-jobbpolitik-ska-nu-losa-arbetslosheten-i-nya-regeringen",
+      "description": "Centerpartiet gick till val på 150 000 nya jobb genom skattefri grundlön och lägre arbetsgivaravgifter. Den nya arbetsmarknadsministern säger att ”väljarna kommer märka skillnad” med den nya regeringen. – Jag är övertygad om att vi kommer komma rätt långt i den riktningen, säger Magnus Demervall (C).",
+      "pubDate": "2026-12-22T09:22:18Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C"
+      ]
+    },
+    {
+      "title": "Åkesson: Därför svängde SD om kravet på ministerposter",
+      "link": "https://www.svt.se/nyheter/inrikes/akesson-darfor-svangde-sd-om-kravet-pa-ministerposter",
+      "description": "Att Sverigedemokraterna släppte sitt krav på ministerposter var avgörande för regeringsbildningen. I SVT-dokumentären ”Jakten på makten” förklarar Jimmie Åkesson beslutet. – Jag upplevde i valet att man inte var Sverigedemokrat längre, man var Tidö eller blågul eller vad man nu valde att kalla sig, säger Åkesson.",
+      "pubDate": "2026-12-21T05:06:26Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "SD",
+        "Regeringsbildning"
       ]
     }
   ],
