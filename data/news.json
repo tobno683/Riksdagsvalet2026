@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T07:27:20.529788Z",
+  "updated_at": "2026-12-30T15:26:48.956021Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,27 +79,15 @@
   ],
   "news": [
     {
-      "title": "Gunnar Strömmer slår tillbaka mot Leif GW Persson",
-      "link": "https://www.expressen.se/nyheter/politik/gunnar-strommer-slar-tillbaka-mot-leif-gw-persson/",
-      "description": "Leif GW Persson tycker att Tidöregeringens reformer mot gängkriminaliteten varit för långtgående. Nu svarar justitieminister Gunnar Strömmer på kritiken.&nbsp; ”Nej, vi har inte uppnått detta genom att 'städa undan rättssäkerheten'”, skriver han på Instagram.",
-      "pubDate": "2026-12-30T06:41:05Z",
+      "title": "M utesluter kommunalrådet i Lomma",
+      "link": "https://www.expressen.se/nyheter/politik/m-utesluter-kommunalradet-i-lomma/",
+      "description": "Moderaterna i Lomma utesluter sin egen ordförande i kommunstyrelsen. Emma Köster (M) utesluts tillsammans med sju av sina partikollegor. – Flera av oss har varit medlemmar i över 30 år, säger hon till SVT .&nbsp;",
+      "pubDate": "2026-12-30T14:46:27Z",
       "source": "Expressen",
       "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
       "sourceType": "news",
       "topics": [
         "M"
-      ]
-    },
-    {
-      "title": "Hulda Lind Jóhannsdóttir: ”På Island glänser jag inuti”",
-      "link": "https://www.dn.se/familj/hulda-lind-johannsdottir-pa-island-glanser-jag-inuti/",
-      "description": "Hon föddes på sagornas ö, hamnade i Sverige och blev skådespelare. Nu fyller Hulda Lind Jóhannsdóttir 60 år – och känner hur de isländska rötterna börjar dra i henne igen.",
-      "pubDate": "2026-12-29T17:21:08Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "MP"
       ]
     },
     {
@@ -126,18 +114,6 @@
         "M",
         "KD",
         "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "DN Debatt. ”Våra patienter väntar i mörka rum på att Sverige ska agera”",
-      "link": "https://www.dn.se/debatt/vara-patienter-vantar-i-morka-rum-pa-att-sverige-ska-agera/",
-      "description": "DN DEBATT. Runt om landet finns patienter med kroniskt trötthetssyndrom och postcovid som fallit igenom samhällets skyddsnät. Ingen vet hur många de är, för ingen har räknat. Var annars i sjukvården finns motsvarande brist på kunskap om en svårt sjuk patientgrupp? skriver smärtläkaren Björn Bragée och Mats Lindström i Föreningen för svårdiagnostiserade infektionssjukdomar.",
-      "pubDate": "2026-12-27T19:00:00Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "MP"
       ]
     },
     {
@@ -264,6 +240,33 @@
         "S",
         "C"
       ]
+    },
+    {
+      "title": "Elisabeth Thand Ringqvist (C) om SD efter mötet: ”Då måste vi kunna lämna”",
+      "link": "https://www.svt.se/nyheter/inrikes/elisabeth-thand-ringqvist-c-om-sd-efter-motet-da-maste-vi-kunna-lamna",
+      "description": "Kort efter ödesmötet, där Centerpartiet meddelade att de skulle rösta ja till Ulf Kristersson, sa Elisabeth Thand Ringqvist att partiet skulle kunna lämna regeringen. Det om beroendet av SD skulle bli för stort. – Då måste man alltid vara beredd att utvärdera, och kunna lämna om det är så, säger C-ledaren i dokumentären ”Jakten på makten”.",
+      "pubDate": "2026-12-20T05:06:14Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M",
+        "C"
+      ]
+    },
+    {
+      "title": "Åkesson inför valet av Kristersson: ”Det var lite tanken”",
+      "link": "https://www.svt.se/nyheter/inrikes/akesson-infor-valet-av-kristersson-det-var-lite-tanken",
+      "description": "Sverigedemokraterna var avgörande i spelet om att Ulf Kristersson (M) kunde väljas till statsminister på nytt. När SVT följde Jimmie Åkesson inför voteringen var han på mycket gott humör. – Glöm nu inte, vi sa att vi skulle trycka rött. Vi har bara lurat alla, skämtar han i dokumentären ”Jakten på makten”.",
+      "pubDate": "2026-12-20T05:05:34Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M",
+        "SD",
+        "Regeringsbildning"
+      ]
     }
   ],
   "blogs": [
@@ -330,6 +333,51 @@
     }
   ],
   "podcasts": [
+    {
+      "title": "Vill Vänsterpartiet bli större än S? | Veckopanelen",
+      "link": "https://pod.space/kvartal/vill-vansterpartiet-bli-storre-an-s-veckopanelen",
+      "description": "Socialdemokraterna behöver antingen Centerpartiet eller Sverigedemokraterna för att komma tillbaka till makten, menar Pelle Zackrisson. Han kallar vägvalet ”en existentiell fråga”. Vänsterpartiet siktar enligt Zackrisson på att bli det stora partiet till vänster. Ola Wong ser långtgående konsekvenser av Vänsterpartiets krav på ministerposter. Zackrisson tror på ett närmande mellan S och SD, men utesluter ett samarbete mellan partierna. I stället räknar han med en stabil regering med ett formaliserat samarbete med SD. Centerpartiet vill inte ha extraval, resonerar han. Wong tror däremot att Socialdemokraterna räknar med en regeringskris och därför låter Magdalena Andersson sitta kvar.",
+      "pubDate": "2026-12-30T12:00:00Z",
+      "source": "Kvartal",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "S",
+        "SD",
+        "V",
+        "C"
+      ]
+    },
+    {
+      "title": "Är opinionsmätningar överrapporterat? | Veckopanelen",
+      "link": "https://pod.space/kvartal/ar-opinionsmatningar-overrapporterat-veckopanelen",
+      "description": "Opinionsmätningarna skapar en alternativ verklighet, menar Ola Wong. Han säger att de får Socialdemokraterna att dela ut jobb innan partiet tänker igenom hur det ska bilda regering. Wong kallar rapporteringen snudd på ett demokratiproblem. Kinachocken är däremot underrapporterad, anser Wong. Han pekar på hur kinesiska varor hotar Europas basindustrier. Linnea Bali efterlyser en större debatt om det låga barnafödandet, medan Lovisa Meijer lyfter Nasas rymdresa som en motvikt till regeringsförhandlingar och kulturkrig. Pelle Zackrisson tar upp hur antalet nya medborgarskap rasar när det blir svårare att bli svensk medborgare.",
+      "pubDate": "2026-12-30T10:00:00Z",
+      "source": "Kvartal",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "S",
+        "Opinion"
+      ]
+    },
+    {
+      "title": "Meijer väljer Ådahl som årets person | Veckopanelen",
+      "link": "https://pod.space/kvartal/meijer-valjer-adahl-som-arets-person-veckopanelen",
+      "description": "Ulf Kristersson går från att bli utskrattad till att få beröm av en av sina kritiker. Linnea Bali utser honom till årets person. Hon beskriver honom som ”en av de mest framgångsrika partiledarna under min livstid”. Lovisa Meijer väljer Martin Ådahl, som inte längre vill vara med när Centerpartiet får driva borgerlig ekonomisk politik i regeringen. Pelle Zackrisson ser Simona Mohamssons kram med Jimmie Åkesson som en vägvisare för borgerligheten. Enligt honom bidrar kramen till att Kristersson är statsminister och inte Magdalena Andersson. Meijer lyfter ordet totalpaket som en symbol för hur politiker kan ändra sig efter ett val. Bali ser ingen tydlig roll för Sverigedemokraterna och vill hålla koll på vilken fråga partiet ska profilera sig i.",
+      "pubDate": "2026-12-30T08:00:00Z",
+      "source": "Kvartal",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "S",
+        "M",
+        "SD",
+        "C",
+        "L",
+        "Regeringsbildning"
+      ]
+    },
     {
       "title": "Inläst: S vill ha SD:s röster – vad blir priset?",
       "link": "https://pod.space/kvartal/inlast-s-vill-ha-sds-roster-vad-blir-priset",
@@ -480,46 +528,6 @@
       "topics": [
         "S",
         "M"
-      ]
-    },
-    {
-      "title": "Veckopanelen: Socialdemokraterna kommer att börja förhandla med SD",
-      "link": "https://pod.space/kvartal/veckopanelen-socialdemokraterna-kommer-att-borja-forhandla-med-sd",
-      "description": "Veckopanelen med Kent Persson, Linda Snecker och Stefan Stern under ledning av Staffan Dopping. Energiministern höjer tonläget och hotar att kasta handskarna mot EU om flaskhalsintäkterna. Vi är bortskämda med billig el, säger SVT-profilen. Katalyschefen Daniel Suhonen rättar sin chefsekonom om hållningen mot SD, Moderaterna är i en mätning just nu största parti, och hur trovärdig är Socialdemokraternas förnyelse?. Dagens Nyheter hånas för helgonskildringen av Martin Ådahl (C) och nya landsbygdsministern pressas av sitt eget parti när hon vittnar om att hon ännu skulle föredra legalisering av cannabis och avkriminalisering av sexköp.",
-      "pubDate": "2026-12-19T04:40:00Z",
-      "source": "Kvartal",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "S",
-        "M",
-        "MP"
-      ]
-    },
-    {
-      "title": "Jerneck vill öppna för SD – Suhonen säger nej | Ivar Arpi och Jörgen Huitfeldt",
-      "link": "https://pod.space/kvartal/jerneck-vill-oppna-for-sd-suhonen-sager-nej-ivar-arpi-och-jorgen-huitfeldt",
-      "description": "En minister från Centerpartiet vill se en legalisering av cannabis. Utspelet aktualiserar frågan om den svenska narkotikapolitikens framtid. Vad skulle en legalisering innebära för Sverige? Vilka är de politiska förutsättningarna och vilka argument fSka Socialdemokraterna börja samarbeta med Sverigedemokraterna i frågor där partierna är överens? Katalys chefsekonom Max Jerneck vill att Socialdemokraterna öppnar för förhandlingar med SD i enskilda sakfrågor. Utspelet har väckt starka reaktioner inom arbetarrörelsen, inte minst från hans egen chef Daniel Suhonen, som beskriver ett sådant samarbete som en politisk självmordsstrategi. Ivar Arpi och Jörgen Huitfeldt diskuterar konflikten, Socialdemokraternas förhållande till Sverigedemokraterna och vilken politisk väg partiet ska ta framöver.",
-      "pubDate": "2026-12-18T19:30:00Z",
-      "source": "Kvartal",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "S",
-        "SD",
-        "C"
-      ]
-    },
-    {
-      "title": "Håller S på att öppna upp mot SD?",
-      "link": "https://pod.space/alskadepolitik/haller-s-pa-att-oppna-upp-mot-sd",
-      "description": "Vad innebär det om Socialdemokraterna öppnar för att prata med SD – och varför är frågan så känslig?",
-      "pubDate": "2026-12-18T14:18:34Z",
-      "source": "Älskade politik",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "S"
       ]
     }
   ]
