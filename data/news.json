@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T15:26:48.956021Z",
+  "updated_at": "2026-12-30T21:30:13.977812Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,12 +79,24 @@
   ],
   "news": [
     {
-      "title": "M utesluter kommunalrådet i Lomma",
-      "link": "https://www.expressen.se/nyheter/politik/m-utesluter-kommunalradet-i-lomma/",
-      "description": "Moderaterna i Lomma utesluter sin egen ordförande i kommunstyrelsen. Emma Köster (M) utesluts tillsammans med sju av sina partikollegor. – Flera av oss har varit medlemmar i över 30 år, säger hon till SVT .&nbsp;",
-      "pubDate": "2026-12-30T14:46:27Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "title": "Ryska attacker inför vapenvilan: ”Bevisar Putins sanna intention”",
+      "link": "https://www.dn.se/varlden/ryska-attacker-infor-vapenvilan-bevisar-putins-sanna-intention/",
+      "description": "Klockan 22.01 svensk tid onsdag kväll trädde den nya vapenvilan i kraft mellan Ryssland och Ukraina. Samtidigt pågår den sista planerade fångutväxlingen, men enligt Ukrainas president är det senaste dygnets attacker ett bevis på att Kreml inte söker diplomati i god tro. ”Putin vill inte tillåta ett ögonblicks lindring i det här kriget”, skriver Volodymyr Zelenskyj på Telegram.",
+      "pubDate": "2026-12-30T17:54:47Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "MP"
+      ]
+    },
+    {
+      "title": "Strömmer om GW Perssons kritik: ”Framstår som cyniskt”",
+      "link": "https://www.dn.se/sverige/strommer-om-gw-perssons-kritik-framstar-som-cyniskt/",
+      "description": "Justitieminister Gunnar Strömmer slår tillbaka mot Leif GW Persson efter kriminologens kritik mot Tidöregeringens kriminalpolitik. Enligt Strömmer har alla reformer varit ”ytterst nödvändiga”.",
+      "pubDate": "2026-12-30T16:21:57Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
       "sourceType": "news",
       "topics": [
         "M"
@@ -100,20 +112,6 @@
       "sourceType": "news",
       "topics": [
         "C"
-      ]
-    },
-    {
-      "title": "Kristersson om attacken mot Kuba: ”Alla stater har ett ansvar”",
-      "link": "https://www.dn.se/sverige/busch-uppmanar-till-nedtrappning-foljer-utvecklingen/",
-      "description": "Utrikesminister Ebba Busch (KD) uppmanar till nedtrappning efter USA:s attack mot Kuba. Statsminister Ulf Kristersson (M) vill se att samtliga parter undviker ytterligare eskalering. – Alla stater har ett ansvar att respektera och agera i enlighet med internationell rätt, skriver statsministern i ett meddelande till DN.",
-      "pubDate": "2026-12-28T12:40:16Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "KD",
-        "Regeringsbildning"
       ]
     },
     {
