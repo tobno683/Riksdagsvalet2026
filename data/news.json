@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T00:52:31.890552Z",
+  "updated_at": "2026-12-30T07:27:20.529788Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,6 +79,18 @@
   ],
   "news": [
     {
+      "title": "Gunnar Strömmer slår tillbaka mot Leif GW Persson",
+      "link": "https://www.expressen.se/nyheter/politik/gunnar-strommer-slar-tillbaka-mot-leif-gw-persson/",
+      "description": "Leif GW Persson tycker att Tidöregeringens reformer mot gängkriminaliteten varit för långtgående. Nu svarar justitieminister Gunnar Strömmer på kritiken.&nbsp; ”Nej, vi har inte uppnått detta genom att 'städa undan rättssäkerheten'”, skriver han på Instagram.",
+      "pubDate": "2026-12-30T06:41:05Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M"
+      ]
+    },
+    {
       "title": "Hulda Lind Jóhannsdóttir: ”På Island glänser jag inuti”",
       "link": "https://www.dn.se/familj/hulda-lind-johannsdottir-pa-island-glanser-jag-inuti/",
       "description": "Hon föddes på sagornas ö, hamnade i Sverige och blev skådespelare. Nu fyller Hulda Lind Jóhannsdóttir 60 år – och känner hur de isländska rötterna börjar dra i henne igen.",
@@ -139,44 +151,6 @@
       "topics": [
         "M",
         "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "Kristersson: ”Hänsynslöst våld har ingen plats i vårt land”",
-      "link": "https://www.dn.se/sverige/rikspolischefen-vara-tankar-gar-till-de-anhoriga/",
-      "description": "En av dem som dödades i nattens skjutning i södra Stockholm var anställd hos polisen. ”Jag tänker särskilt på de anhöriga till offren, och på alla inom polisen som har förlorat en kollega”, säger statsminister Ulf Kristersson i en kommentar.",
-      "pubDate": "2026-12-27T14:41:26Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "Regeringsbildning"
-      ]
-    },
-    {
-      "title": "Anders Svensson: God helg är helt klart rotad i den kristna tron",
-      "link": "https://www.dn.se/kultur/anders-svensson-god-helg-ar-helt-klart-rotad-i-den-kristna-tron/",
-      "description": "Vissa kristdemokrater riktar vreden mot uttrycket god helg. Det får mig att undra hur det står till med kunskaperna i den religion som utgör partiets ideologiska grund. För god helg är sedan århundraden rotad i den kristna tron.",
-      "pubDate": "2026-12-27T13:08:24Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "KD"
-      ]
-    },
-    {
-      "title": "Carl Bildt: ”Vi måste riktigt lyfta oss i håret för att klara utmaningen”",
-      "link": "https://www.dn.se/sverige/carl-bildt-vi-maste-riktigt-lyfta-oss-i-haret-for-att-klara-utmaningen/",
-      "description": "Vad blir de största utrikespolitiska utmaningarna för Sverige och den nya utrikesministern Ebba Busch under 2027? DN har frågat de tidigare utrikesministrarna Carl Bildt (M) och Ann Linde (S). – Det har blivit allt tydligare att Trump är mer på den ryska planhalvan, säger Carl Bildt.",
-      "pubDate": "2026-12-27T12:28:33Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "KD",
-        "MP"
       ]
     },
     {
@@ -262,6 +236,32 @@
       "sourceType": "news",
       "topics": [
         "SD",
+        "C"
+      ]
+    },
+    {
+      "title": "MP-toppen Janine Alm Ericsons stora besvikelse: ”C sålde sig så billigt”",
+      "link": "https://www.svt.se/nyheter/inrikes/mp-toppen-janine-alm-ericsons-stora-besvikelse-c-salde-sig-sa-billigt",
+      "description": "Miljöpartiet stod länge på tröskeln till regeringsmakten – men efter att Centerpartiet svängt blev det inget. – Jag känner mig lite grundlurad, säger MP-toppen Janine Alm Ericson i dokumentären ”Jakten på makten”.",
+      "pubDate": "2026-12-21T04:47:57Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C",
+        "MP"
+      ]
+    },
+    {
+      "title": "”SD och V banade väg för Centerpartiets återkomst till borgerligheten”",
+      "link": "https://www.svt.se/nyheter/inrikes/sd-och-v-banade-vag-for-centerpartiets-aterkomst-till-borgerligheten",
+      "description": "Centerpartiet gick till val på att hålla de så kallade ytterkanterna borta från Rosenbad. Men ironiskt nog var det beskeden från SD och V som banade väg för partiets återkomst till borgerligheten. Två partier med motsatta agendor men med en sak gemensamt: Ett gott självförtroende och en ambition att växa på Socialdemokraternas bekostnad.",
+      "pubDate": "2026-12-20T05:06:32Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S",
         "C"
       ]
     }
