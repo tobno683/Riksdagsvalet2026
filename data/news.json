@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T16:51:16.036578Z",
+  "updated_at": "2026-12-31T22:22:40.304981Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -93,19 +93,6 @@
       ]
     },
     {
-      "title": "Kristersson: Ryska roboten var på väg i riktning mot Sverige",
-      "link": "https://www.expressen.se/nyheter/sverige/kristersson-ryska-roboten-var-pa-vag-i-riktning-mot-sverige/",
-      "description": "Om det finska försvaret inte hade skjutit ner den ryska roboten hade den fortsatt i riktning mot Sverige. Det säger statsminister Ulf Kristersson (M) till TV4. – Då hade vi skjutit ner den.",
-      "pubDate": "2026-12-31T10:41:52Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "Regeringsbildning"
-      ]
-    },
-    {
       "title": "Hur kunde ett succé-OS sluta i rubrik om fiasko?",
       "link": "https://www.dn.se/sport/hur-kunde-ett-succe-os-sluta-i-rubrik-om-fiasko/",
       "description": "Sista dagen på OS i Milano Cortina. För längdskidåkarna har mästerskapet utvecklat sig till Agatha Christie-romanen ”Och så var de bara en”. Ebba Andersson tar ett storstilat guld på femmilen men rubriker om ett svenskt misslyckande tar också plats: Hur kunde stornationen Sverige bara ha två åkare på start?",
@@ -115,18 +102,6 @@
       "sourceType": "news",
       "topics": [
         "S"
-      ]
-    },
-    {
-      "title": "Kristersson: ”Hade skjutit”",
-      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=0f500f77-d56a-499e-804a-41e0836d5e5a",
-      "description": "Ryska roboten var på väg mot Sverige, rapporterar TV4",
-      "pubDate": "2026-12-31T09:30:45Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M"
       ]
     },
     {
@@ -261,6 +236,32 @@
       "sourceType": "news",
       "topics": [
         "SD",
+        "C"
+      ]
+    },
+    {
+      "title": "MP-toppen Janine Alm Ericsons stora besvikelse: ”C sålde sig så billigt”",
+      "link": "https://www.svt.se/nyheter/inrikes/mp-toppen-janine-alm-ericsons-stora-besvikelse-c-salde-sig-sa-billigt",
+      "description": "Miljöpartiet stod länge på tröskeln till regeringsmakten – men efter att Centerpartiet svängt blev det inget. – Jag känner mig lite grundlurad, säger MP-toppen Janine Alm Ericson i dokumentären ”Jakten på makten”.",
+      "pubDate": "2026-12-21T04:47:57Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C",
+        "MP"
+      ]
+    },
+    {
+      "title": "”SD och V banade väg för Centerpartiets återkomst till borgerligheten”",
+      "link": "https://www.svt.se/nyheter/inrikes/sd-och-v-banade-vag-for-centerpartiets-aterkomst-till-borgerligheten",
+      "description": "Centerpartiet gick till val på att hålla de så kallade ytterkanterna borta från Rosenbad. Men ironiskt nog var det beskeden från SD och V som banade väg för partiets återkomst till borgerligheten. Två partier med motsatta agendor men med en sak gemensamt: Ett gott självförtroende och en ambition att växa på Socialdemokraternas bekostnad.",
+      "pubDate": "2026-12-20T05:06:32Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S",
         "C"
       ]
     }
