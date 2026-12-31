@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T01:50:58.024038Z",
+  "updated_at": "2026-12-31T08:42:54.667463Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -78,6 +78,28 @@
     }
   ],
   "news": [
+    {
+      "title": "Vad minns du från nyhetsåret 2026?",
+      "link": "https://www.expressen.se/nyheter/sverige/vad-minns-du-fran-nyhetsaret-2026-/",
+      "description": "Det har varit ett händelserikt år – både i Sverige och världen.&nbsp; Vad minns du från riksdagsvalet, mästerskapen och världhändelserna? Gör Expressen nyhetsquiz för 2026.&nbsp; &nbsp; (Tips! Ser du inte quizet? Stäng av adBlock i webbläsaren så ordnar det sig.)",
+      "pubDate": "2026-12-31T06:51:32Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": []
+    },
+    {
+      "title": "Krig, klimat och AI – klarar den nya regeringen tidens utmaningar?",
+      "link": "https://www.dn.se/sverige/krig-klimat-och-ai-klarar-den-nya-regeringen-tidens-utmaningar/",
+      "description": "Ulf Kristerssons nya regering vilar på ett bräckligt underlag men ställs samtidigt inför stora utmaningar. Här är sex områden där Sveriges framtid står på spel.",
+      "pubDate": "2026-12-31T05:34:21Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M"
+      ]
+    },
     {
       "title": "Ryska attacker inför vapenvilan: ”Bevisar Putins sanna intention”",
       "link": "https://www.dn.se/varlden/ryska-attacker-infor-vapenvilan-bevisar-putins-sanna-intention/",
@@ -238,33 +260,6 @@
         "S",
         "C"
       ]
-    },
-    {
-      "title": "Elisabeth Thand Ringqvist (C) om SD efter mötet: ”Då måste vi kunna lämna”",
-      "link": "https://www.svt.se/nyheter/inrikes/elisabeth-thand-ringqvist-c-om-sd-efter-motet-da-maste-vi-kunna-lamna",
-      "description": "Kort efter ödesmötet, där Centerpartiet meddelade att de skulle rösta ja till Ulf Kristersson, sa Elisabeth Thand Ringqvist att partiet skulle kunna lämna regeringen. Det om beroendet av SD skulle bli för stort. – Då måste man alltid vara beredd att utvärdera, och kunna lämna om det är så, säger C-ledaren i dokumentären ”Jakten på makten”.",
-      "pubDate": "2026-12-20T05:06:14Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "C"
-      ]
-    },
-    {
-      "title": "Åkesson inför valet av Kristersson: ”Det var lite tanken”",
-      "link": "https://www.svt.se/nyheter/inrikes/akesson-infor-valet-av-kristersson-det-var-lite-tanken",
-      "description": "Sverigedemokraterna var avgörande i spelet om att Ulf Kristersson (M) kunde väljas till statsminister på nytt. När SVT följde Jimmie Åkesson inför voteringen var han på mycket gott humör. – Glöm nu inte, vi sa att vi skulle trycka rött. Vi har bara lurat alla, skämtar han i dokumentären ”Jakten på makten”.",
-      "pubDate": "2026-12-20T05:05:34Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "SD",
-        "Regeringsbildning"
-      ]
     }
   ],
   "blogs": [
@@ -331,6 +326,19 @@
     }
   ],
   "podcasts": [
+    {
+      "title": "350. S ökenvandring",
+      "link": "https://pod.space/politikrummet/350-s-okenvandring",
+      "description": "Frågespecial: Kommer Socialdemokraterna någonsin tillsätta statsministerposten igen? Och vad ger Göran Persson för råd till sin adept Magdalena Andersson? I studion: Filippa Rogvall, Viktor Barth-Kron, Max V Karlsson och Anette Holmqvist. Ansvarig utgivare: Klas Granström, Expressen AB",
+      "pubDate": "2026-12-31T06:00:00Z",
+      "source": "Politikrummet",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "podcast",
+      "topics": [
+        "S",
+        "Regeringsbildning"
+      ]
+    },
     {
       "title": "Vill Vänsterpartiet bli större än S? | Veckopanelen",
       "link": "https://pod.space/kvartal/vill-vansterpartiet-bli-storre-an-s-veckopanelen",
@@ -513,19 +521,6 @@
       "sourceType": "podcast",
       "topics": [
         "C"
-      ]
-    },
-    {
-      "title": "Inläst: Jag underskattade Ulf Kristersson",
-      "link": "https://pod.space/kvartal/inlast-jag-underskattade-ulf-kristersson",
-      "description": "En artikel av Max Jerneck Jag trodde att Ulf Kristersson gick mot en brakförlust men nu är högern starkare än någonsin. Socialdemokraterna har mycket att lära, skriver Max Jerneck. Inläsare: Staffan Dopping",
-      "pubDate": "2026-12-20T05:30:00Z",
-      "source": "Kvartal",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=kvartal.se&sz=64",
-      "sourceType": "podcast",
-      "topics": [
-        "S",
-        "M"
       ]
     }
   ]
