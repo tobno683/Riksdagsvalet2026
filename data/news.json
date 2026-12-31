@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T08:42:54.667463Z",
+  "updated_at": "2026-12-31T16:51:16.036578Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,14 +79,55 @@
   ],
   "news": [
     {
-      "title": "Vad minns du från nyhetsåret 2026?",
-      "link": "https://www.expressen.se/nyheter/sverige/vad-minns-du-fran-nyhetsaret-2026-/",
-      "description": "Det har varit ett händelserikt år – både i Sverige och världen.&nbsp; Vad minns du från riksdagsvalet, mästerskapen och världhändelserna? Gör Expressen nyhetsquiz för 2026.&nbsp; &nbsp; (Tips! Ser du inte quizet? Stäng av adBlock i webbläsaren så ordnar det sig.)",
-      "pubDate": "2026-12-31T06:51:32Z",
+      "title": "Kristersson avslöjar hemliga mötet med C",
+      "link": "https://www.expressen.se/nyheter/politik/kristersson-avslojar-hemliga-motet-med-c/",
+      "description": "Efter många om och men blev det till slut Ulf Kristersson som tillträdde som statsminister. Nu avslöjar han själv delar av det hemliga spelet bakom kulisserna. ”Inga av våra samtal med Centerpartiet läckte ut”, skriver han.",
+      "pubDate": "2026-12-31T15:07:01Z",
       "source": "Expressen",
       "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
       "sourceType": "news",
-      "topics": []
+      "topics": [
+        "M",
+        "C",
+        "Regeringsbildning"
+      ]
+    },
+    {
+      "title": "Kristersson: Ryska roboten var på väg i riktning mot Sverige",
+      "link": "https://www.expressen.se/nyheter/sverige/kristersson-ryska-roboten-var-pa-vag-i-riktning-mot-sverige/",
+      "description": "Om det finska försvaret inte hade skjutit ner den ryska roboten hade den fortsatt i riktning mot Sverige. Det säger statsminister Ulf Kristersson (M) till TV4. – Då hade vi skjutit ner den.",
+      "pubDate": "2026-12-31T10:41:52Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M",
+        "Regeringsbildning"
+      ]
+    },
+    {
+      "title": "Hur kunde ett succé-OS sluta i rubrik om fiasko?",
+      "link": "https://www.dn.se/sport/hur-kunde-ett-succe-os-sluta-i-rubrik-om-fiasko/",
+      "description": "Sista dagen på OS i Milano Cortina. För längdskidåkarna har mästerskapet utvecklat sig till Agatha Christie-romanen ”Och så var de bara en”. Ebba Andersson tar ett storstilat guld på femmilen men rubriker om ett svenskt misslyckande tar också plats: Hur kunde stornationen Sverige bara ha två åkare på start?",
+      "pubDate": "2026-12-31T09:53:04Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S"
+      ]
+    },
+    {
+      "title": "Kristersson: ”Hade skjutit”",
+      "link": "https://www.expressen.se/nyheter/expressen-direkt/?post=0f500f77-d56a-499e-804a-41e0836d5e5a",
+      "description": "Ryska roboten var på väg mot Sverige, rapporterar TV4",
+      "pubDate": "2026-12-31T09:30:45Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M"
+      ]
     },
     {
       "title": "Krig, klimat och AI – klarar den nya regeringen tidens utmaningar?",
@@ -122,18 +163,6 @@
       "sourceType": "news",
       "topics": [
         "M"
-      ]
-    },
-    {
-      "title": "Alla nyord i en text: Om hela Sverige ska leva måste halva riksdagen dö",
-      "link": "https://www.dn.se/kultur/alla-nyord-i-en-text-om-hela-sverige-ska-leva-maste-halva-riksdagen-do/",
-      "description": "För femte året i rad skriver norra Europas enda unga satirhopp – Herr B – ett kåseri som innehåller samtliga nyord. Denna gång med en interiör från Centerpartiets vilda framtidsgrupp.",
-      "pubDate": "2026-12-29T06:30:00Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C"
       ]
     },
     {
@@ -234,35 +263,19 @@
         "SD",
         "C"
       ]
-    },
-    {
-      "title": "MP-toppen Janine Alm Ericsons stora besvikelse: ”C sålde sig så billigt”",
-      "link": "https://www.svt.se/nyheter/inrikes/mp-toppen-janine-alm-ericsons-stora-besvikelse-c-salde-sig-sa-billigt",
-      "description": "Miljöpartiet stod länge på tröskeln till regeringsmakten – men efter att Centerpartiet svängt blev det inget. – Jag känner mig lite grundlurad, säger MP-toppen Janine Alm Ericson i dokumentären ”Jakten på makten”.",
-      "pubDate": "2026-12-21T04:47:57Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C",
-        "MP"
-      ]
-    },
-    {
-      "title": "”SD och V banade väg för Centerpartiets återkomst till borgerligheten”",
-      "link": "https://www.svt.se/nyheter/inrikes/sd-och-v-banade-vag-for-centerpartiets-aterkomst-till-borgerligheten",
-      "description": "Centerpartiet gick till val på att hålla de så kallade ytterkanterna borta från Rosenbad. Men ironiskt nog var det beskeden från SD och V som banade väg för partiets återkomst till borgerligheten. Två partier med motsatta agendor men med en sak gemensamt: Ett gott självförtroende och en ambition att växa på Socialdemokraternas bekostnad.",
-      "pubDate": "2026-12-20T05:06:32Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S",
-        "C"
-      ]
     }
   ],
   "blogs": [
+    {
+      "title": "År 2026 – När verkligheten krossade berättelserna",
+      "link": "https://ledarsidorna.se/ar-2026-nar-verkligheten-krossade-berattelserna/",
+      "description": "Året 2026 blev året då flera av de stora svenska politiska och industriella projekten mötte verkligheten. På Ledarsidorna.se har året bland annat präglats riksdagsvalet med sina löften, granskningar av Stegra och efterdyningarna efter Northvolts konkurs. Allt präglat av prestige samt ideologiska skygglappar och överbyggnader som skoningslöst malts sönder när de kolliderat med verkligheten och effekterna [&#8230;]",
+      "pubDate": "2026-12-31T16:12:26Z",
+      "source": "Ledarsidorna",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=ledarsidorna.se&sz=64",
+      "sourceType": "blog",
+      "topics": []
+    },
     {
       "title": "Väck mig när det är över",
       "link": "https://www.dagensarena.se/opinion/vack-mig-nar-det-ar/",
