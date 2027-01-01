@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T02:57:35.308283Z",
+  "updated_at": "2027-01-01T10:31:34.441373Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -78,6 +78,31 @@
     }
   ],
   "news": [
+    {
+      "title": "DN Debatt. ”Bidragstaket hänvisar ensamstående mammor till soppköken”",
+      "link": "https://www.dn.se/debatt/bidragstaket-hanvisar-ensamstaende-mammor-till-soppkoken/",
+      "description": "DN DEBATT. Det har funnits en tid i Sverige då människor hölls kvar i bidrag utan förväntningar på individens egen förmåga. Men regeringens bidragsreform som införs den 1 januari går för långt. För en ensamstående tvåbarnsmamma innebär bidragstaket ett tapp på omkring 25 000 kronor om året, skriver Jan Jönsson, tidigare socialborgarråd för Liberalerna i Stockholms stad.",
+      "pubDate": "2027-01-01T10:00:00Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "L"
+      ]
+    },
+    {
+      "title": "Johannes Klenell: I Ulf Kristerssons Sverige tiger inte svensken – han strutsar",
+      "link": "https://www.dn.se/kultur/johannes-klenell-i-ulf-kristerssons-sverige-tiger-inte-svensken-han-strutsar/",
+      "description": "Donald Trump och hans gäng har slutat låtsas vara någonting annat än mobbare. Men Ulf Kristersson reagerar som på avslöjanden om Sverigedemokraterna – ”alla” har ett ansvar. En svensk mumlar, konstaterar Johannes Klenell.",
+      "pubDate": "2027-01-01T04:58:05Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M",
+        "SD"
+      ]
+    },
     {
       "title": "Hur kunde ett succé-OS sluta i rubrik om fiasko?",
       "link": "https://www.dn.se/sport/hur-kunde-ett-succe-os-sluta-i-rubrik-om-fiasko/",
@@ -236,32 +261,6 @@
       "topics": [
         "C",
         "MP"
-      ]
-    },
-    {
-      "title": "”SD och V banade väg för Centerpartiets återkomst till borgerligheten”",
-      "link": "https://www.svt.se/nyheter/inrikes/sd-och-v-banade-vag-for-centerpartiets-aterkomst-till-borgerligheten",
-      "description": "Centerpartiet gick till val på att hålla de så kallade ytterkanterna borta från Rosenbad. Men ironiskt nog var det beskeden från SD och V som banade väg för partiets återkomst till borgerligheten. Två partier med motsatta agendor men med en sak gemensamt: Ett gott självförtroende och en ambition att växa på Socialdemokraternas bekostnad.",
-      "pubDate": "2026-12-20T05:06:32Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "S",
-        "C"
-      ]
-    },
-    {
-      "title": "Elisabeth Thand Ringqvist (C) om SD efter mötet: ”Då måste vi kunna lämna”",
-      "link": "https://www.svt.se/nyheter/inrikes/elisabeth-thand-ringqvist-c-om-sd-efter-motet-da-maste-vi-kunna-lamna",
-      "description": "Kort efter ödesmötet, där Centerpartiet meddelade att de skulle rösta ja till Ulf Kristersson, sa Elisabeth Thand Ringqvist att partiet skulle kunna lämna regeringen. Det om beroendet av SD skulle bli för stort. – Då måste man alltid vara beredd att utvärdera, och kunna lämna om det är så, säger C-ledaren i dokumentären ”Jakten på makten”.",
-      "pubDate": "2026-12-20T05:06:14Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "C"
       ]
     }
   ],
