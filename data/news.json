@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T10:31:34.441373Z",
+  "updated_at": "2027-01-01T18:37:43.435035Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -310,30 +310,6 @@
       "sourceType": "blog",
       "topics": [
         "M"
-      ]
-    },
-    {
-      "title": "Tidö 2.0 är Vänsterpartiets fel",
-      "link": "https://www.parabol.press/tido-2-0-ar-vansterpartiets-fel/",
-      "description": "Hur kunde man sjabbla bort detta?",
-      "pubDate": "2026-12-01T15:42:26Z",
-      "source": "Parabol",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=parabol.press&sz=64",
-      "sourceType": "blog",
-      "topics": [
-        "V"
-      ]
-    },
-    {
-      "title": "Varför står den socialdemokratiska rörelsen stilla?",
-      "link": "https://www.parabol.press/varfor-star-den-socialdemokratiska-rorelsen-stilla/",
-      "description": "Professionalismen är bara en del av problemet.",
-      "pubDate": "2026-12-01T15:42:01Z",
-      "source": "Parabol",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=parabol.press&sz=64",
-      "sourceType": "blog",
-      "topics": [
-        "S"
       ]
     }
   ],
