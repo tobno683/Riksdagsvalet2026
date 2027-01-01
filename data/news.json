@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T22:22:40.304981Z",
+  "updated_at": "2027-01-01T02:57:35.308283Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -78,20 +78,6 @@
     }
   ],
   "news": [
-    {
-      "title": "Kristersson avslöjar hemliga mötet med C",
-      "link": "https://www.expressen.se/nyheter/politik/kristersson-avslojar-hemliga-motet-med-c/",
-      "description": "Efter många om och men blev det till slut Ulf Kristersson som tillträdde som statsminister. Nu avslöjar han själv delar av det hemliga spelet bakom kulisserna. ”Inga av våra samtal med Centerpartiet läckte ut”, skriver han.",
-      "pubDate": "2026-12-31T15:07:01Z",
-      "source": "Expressen",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M",
-        "C",
-        "Regeringsbildning"
-      ]
-    },
     {
       "title": "Hur kunde ett succé-OS sluta i rubrik om fiasko?",
       "link": "https://www.dn.se/sport/hur-kunde-ett-succe-os-sluta-i-rubrik-om-fiasko/",
@@ -262,6 +248,19 @@
       "sourceType": "news",
       "topics": [
         "S",
+        "C"
+      ]
+    },
+    {
+      "title": "Elisabeth Thand Ringqvist (C) om SD efter mötet: ”Då måste vi kunna lämna”",
+      "link": "https://www.svt.se/nyheter/inrikes/elisabeth-thand-ringqvist-c-om-sd-efter-motet-da-maste-vi-kunna-lamna",
+      "description": "Kort efter ödesmötet, där Centerpartiet meddelade att de skulle rösta ja till Ulf Kristersson, sa Elisabeth Thand Ringqvist att partiet skulle kunna lämna regeringen. Det om beroendet av SD skulle bli för stort. – Då måste man alltid vara beredd att utvärdera, och kunna lämna om det är så, säger C-ledaren i dokumentären ”Jakten på makten”.",
+      "pubDate": "2026-12-20T05:06:14Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M",
         "C"
       ]
     }
