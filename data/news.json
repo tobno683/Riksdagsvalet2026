@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T14:09:01.016041Z",
+  "updated_at": "2027-01-02T19:32:48.235446Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -79,6 +79,54 @@
   ],
   "news": [
     {
+      "title": "Upp till bevis för Källenius – ska rädda biljätten",
+      "link": "https://www.dn.se/motor/upp-till-bevis-for-kallenius-ska-radda-biljatten/",
+      "description": "Mercedes-Benz svenska vd Ola Källenius står mitt i stormen för tysk bilindustri. Kina har slutat fungera som vinstmotor och det är för dyrt att tillverka bilar i Tyskland. Han möter protester på vägen mot en ny global strategi. – Det krävs förändringar och det är självklart inte populärt hos alla.",
+      "pubDate": "2027-01-02T15:09:36Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "MP"
+      ]
+    },
+    {
+      "title": "EU-toppar vädjar om fred – Busch riktar udden mot Iran",
+      "link": "https://www.dn.se/varlden/eu-toppar-vadjar-om-fred-busch-riktar-udden-mot-iran/",
+      "description": "Europeiska ledare och politiker är djupt bekymrade över den dramatiska eskaleringen av konflikten i Mellanöstern som USA:s och Israels återupptagna bombkrig lett till. Sveriges utrikesminister Ebba Busch (KD), pekar främst på Irans roll.",
+      "pubDate": "2027-01-02T14:47:56Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "KD"
+      ]
+    },
+    {
+      "title": "Ulf Kristersson om attacken: ”Innebär stora risker”",
+      "link": "https://www.expressen.se/nyheter/varlden/ulf-kristersson-om-attacken-innebar-stora-risker/",
+      "description": "Spänningarna i Mellanöstern är återigen skyhöga. Nu tror svenska politiker att situationen kan förvärras. ”Eskaleringen innebär stora risker, i första hand för befolkningen i regionens länder. Men också för Europa, skriver Ulf Kristersson i en kommentar.",
+      "pubDate": "2027-01-02T14:41:24Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M"
+      ]
+    },
+    {
+      "title": "Kristersson om Iran",
+      "link": "https://www.expressen.se/nyheter/varlden/direktrapport-trumps-attack-mot-iran/?post=e4a3cd5b-9afb-4742-8081-ed2a5a0b5271",
+      "description": "”Eskaleringen innebär stora risker”",
+      "pubDate": "2027-01-02T14:17:46Z",
+      "source": "Expressen",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=expressen.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "M"
+      ]
+    },
+    {
       "title": "Vem kissade på det svenska kulturarvet?",
       "link": "https://www.dn.se/kultur/vem-kissade-pa-det-svenska-kulturarvet/",
       "description": "I våras urinerade någon på 108 hyllmeter i universitetsbiblioteket i Uppsala. Polisen har lagt ner utredningen och bibliotekarierna tiger. Med hjälp av en pensionerad mordutredare tar DN:s Viktor Andersson upp jakten på den gäckande kissmannen – en kriminalgåta som växer till en berättelse om de svenska bibliotekens dilemma.",
@@ -125,30 +173,6 @@
       "sourceType": "news",
       "topics": [
         "S"
-      ]
-    },
-    {
-      "title": "Krig, klimat och AI – klarar den nya regeringen tidens utmaningar?",
-      "link": "https://www.dn.se/sverige/krig-klimat-och-ai-klarar-den-nya-regeringen-tidens-utmaningar/",
-      "description": "Ulf Kristerssons nya regering vilar på ett bräckligt underlag men ställs samtidigt inför stora utmaningar. Här är sex områden där Sveriges framtid står på spel.",
-      "pubDate": "2026-12-31T05:34:21Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M"
-      ]
-    },
-    {
-      "title": "Ryska attacker inför vapenvilan: ”Bevisar Putins sanna intention”",
-      "link": "https://www.dn.se/varlden/ryska-attacker-infor-vapenvilan-bevisar-putins-sanna-intention/",
-      "description": "Klockan 22.01 svensk tid onsdag kväll trädde den nya vapenvilan i kraft mellan Ryssland och Ukraina. Samtidigt pågår den sista planerade fångutväxlingen, men enligt Ukrainas president är det senaste dygnets attacker ett bevis på att Kreml inte söker diplomati i god tro. ”Putin vill inte tillåta ett ögonblicks lindring i det här kriget”, skriver Volodymyr Zelenskyj på Telegram.",
-      "pubDate": "2026-12-30T17:54:47Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "MP"
       ]
     },
     {
@@ -236,45 +260,9 @@
         "SD",
         "Regeringsbildning"
       ]
-    },
-    {
-      "title": "Chatta med reportern bakom ”Jakten på makten”",
-      "link": "https://www.svt.se/nyheter/inrikes/chatta-med-reportern-bakom-jakten-pa-makten",
-      "description": "SVT:s politikreporter Mari Forssblad och fotograf Mikael Eriksson följde partiledarna på nära håll under arbetet med dokumentären ”Jakten på makten”. Där skildras allt från Centerpartiets ödesmöte till Jimmie Åkessons hemliga planer.",
-      "pubDate": "2026-12-21T04:53:05Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "SD",
-        "C"
-      ]
-    },
-    {
-      "title": "MP-toppen Janine Alm Ericsons stora besvikelse: ”C sålde sig så billigt”",
-      "link": "https://www.svt.se/nyheter/inrikes/mp-toppen-janine-alm-ericsons-stora-besvikelse-c-salde-sig-sa-billigt",
-      "description": "Miljöpartiet stod länge på tröskeln till regeringsmakten – men efter att Centerpartiet svängt blev det inget. – Jag känner mig lite grundlurad, säger MP-toppen Janine Alm Ericson i dokumentären ”Jakten på makten”.",
-      "pubDate": "2026-12-21T04:47:57Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C",
-        "MP"
-      ]
     }
   ],
   "blogs": [
-    {
-      "title": "År 2026 – När verkligheten krossade berättelserna",
-      "link": "https://ledarsidorna.se/ar-2026-nar-verkligheten-krossade-berattelserna/",
-      "description": "Året 2026 blev året då flera av de stora svenska politiska och industriella projekten mötte verkligheten. På Ledarsidorna.se har året bland annat präglats riksdagsvalet med sina löften, granskningar av Stegra och efterdyningarna efter Northvolts konkurs. Allt präglat av prestige samt ideologiska skygglappar och överbyggnader som skoningslöst malts sönder när de kolliderat med verkligheten och effekterna [&#8230;]",
-      "pubDate": "2026-12-31T16:12:26Z",
-      "source": "Ledarsidorna",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=ledarsidorna.se&sz=64",
-      "sourceType": "blog",
-      "topics": []
-    },
     {
       "title": "Väck mig när det är över",
       "link": "https://www.dagensarena.se/opinion/vack-mig-nar-det-ar/",
@@ -285,31 +273,6 @@
       "sourceType": "blog",
       "topics": [
         "C"
-      ]
-    },
-    {
-      "title": "Så blev Magdalena Andersson som Donald Trump",
-      "link": "https://ledarsidorna.se/sa-blev-magdalena-andersson-som-donald-trump/",
-      "description": "SVT:s Jakten på makten visar mer än hur Ulf Kristersson till slut kunde bilda regering. Dokumentären fångade också ett oppositionsparti och en partiledare som har betydande svårigheter att acceptera sin egen politiska position. Från att vara ett parti som under lång tid definierat sig själva som demokratins och det fria ordets främsta försvarare till att bära en [&#8230;]",
-      "pubDate": "2026-12-24T16:41:33Z",
-      "source": "Ledarsidorna",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=ledarsidorna.se&sz=64",
-      "sourceType": "blog",
-      "topics": [
-        "S",
-        "M"
-      ]
-    },
-    {
-      "title": "Moderaterna går “full retard”",
-      "link": "https://ledarsidorna.se/moderaterna-gar-full-retard/",
-      "description": "Två moderata riksdagsledamöter vill utreda möjligheten att i lag skydda yrkestiteln journalist. Syftet är att stärka journalistikens trovärdighet och hjälpa allmänheten att skilja journalistik från desinformation. Intentionen är begriplig men förslaget väcker större principiella frågor än det löser. Ett titelskydd riskerar att ge staten eller organisationer som erhåller en hybridmyndighetsliknande ställning makt att kunna sätta [&#8230;]",
-      "pubDate": "2026-12-24T05:08:17Z",
-      "source": "Ledarsidorna",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=ledarsidorna.se&sz=64",
-      "sourceType": "blog",
-      "topics": [
-        "M"
       ]
     }
   ],
