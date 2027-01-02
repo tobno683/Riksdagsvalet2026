@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T00:20:29.683894Z",
+  "updated_at": "2027-01-02T06:52:13.897971Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -78,6 +78,18 @@
     }
   ],
   "news": [
+    {
+      "title": "Vem kissade på det svenska kulturarvet?",
+      "link": "https://www.dn.se/kultur/vem-kissade-pa-det-svenska-kulturarvet/",
+      "description": "I våras urinerade någon på 108 hyllmeter i universitetsbiblioteket i Uppsala. Polisen har lagt ner utredningen och bibliotekarierna tiger. Med hjälp av en pensionerad mordutredare tar DN:s Viktor Andersson upp jakten på den gäckande kissmannen – en kriminalgåta som växer till en berättelse om de svenska bibliotekens dilemma.",
+      "pubDate": "2027-01-02T05:06:58Z",
+      "source": "Dagens Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "S"
+      ]
+    },
     {
       "title": "DN Debatt. ”Bidragstaket hänvisar ensamstående mammor till soppköken”",
       "link": "https://www.dn.se/debatt/bidragstaket-hanvisar-ensamstaende-mammor-till-soppkoken/",
@@ -249,19 +261,6 @@
         "SD",
         "C"
       ]
-    },
-    {
-      "title": "MP-toppen Janine Alm Ericsons stora besvikelse: ”C sålde sig så billigt”",
-      "link": "https://www.svt.se/nyheter/inrikes/mp-toppen-janine-alm-ericsons-stora-besvikelse-c-salde-sig-sa-billigt",
-      "description": "Miljöpartiet stod länge på tröskeln till regeringsmakten – men efter att Centerpartiet svängt blev det inget. – Jag känner mig lite grundlurad, säger MP-toppen Janine Alm Ericson i dokumentären ”Jakten på makten”.",
-      "pubDate": "2026-12-21T04:47:57Z",
-      "source": "SVT Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "C",
-        "MP"
-      ]
     }
   ],
   "blogs": [
@@ -310,54 +309,6 @@
       "sourceType": "blog",
       "topics": [
         "M"
-      ]
-    },
-    {
-      "title": "BREV 536 – SVT:s nya dokumentär avslöjar något obarmhärtigt.",
-      "link": "https://jensganman.substack.com/p/brev-536-svts-nya-dokumentar-avslojar",
-      "description": "Hon har inte sagt en enda intressant sak i hela sitt liv / Vidriga &#246;knamn p&#229; Thand Ringqvist / Res en staty &#246;ver denne man / F&#246;rnumstiga tanter med handskrivna wellpappskyltar / M.m., m.fl.",
-      "pubDate": null,
-      "source": "Jens Ganman",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=jensganman.substack.com&sz=64",
-      "sourceType": "blog",
-      "topics": [
-        "C"
-      ]
-    },
-    {
-      "title": "BREV 532 – Camilla Kvartoft, glad amatör.",
-      "link": "https://jensganman.substack.com/p/brev-532-camilla-kvartoft-glad-amator",
-      "description": "SVT & SR gaslightar svenska folket om elkrisen / Varf&#246;r vet inte alla svenskar vem hon &#228;r? / G&#246;r misstag alltid, hela tiden &#8211; f&#229; m&#229;nadsl&#246;n p&#229; 1,4 miljoner / Specialpartiledardebatten vi vill se / M.m.",
-      "pubDate": null,
-      "source": "Jens Ganman",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=jensganman.substack.com&sz=64",
-      "sourceType": "blog",
-      "topics": [
-        "Debatt"
-      ]
-    },
-    {
-      "title": "BREV 530 – Sänd ut Hitlers tal över Växjö.",
-      "link": "https://jensganman.substack.com/p/brev-530-sand-ut-hitlers-tal-over",
-      "description": "Socialdemokraterna &#228;r j&#228;mst&#228;lldhetens d&#246;dgr&#228;vare / De h&#246;ga elpriserna &#8211; en naturlag? / Vi m&#229;ste hj&#228;lpas &#229;t att h&#229;lla ett &#246;ga p&#229; Fredrick Federley / Det strukturella missn&#246;jet / Negermagasinet / M.m.",
-      "pubDate": null,
-      "source": "Jens Ganman",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=jensganman.substack.com&sz=64",
-      "sourceType": "blog",
-      "topics": [
-        "S"
-      ]
-    },
-    {
-      "title": "BREV 529 – Därför vågar Damberg inte prata med Riks.",
-      "link": "https://jensganman.substack.com/p/brev-529-darfor-vagar-damberg-inte",
-      "description": "Palestinske hedersknyffeln i Torsby / De borde ha suttit vid honn&#246;rsbordet i Bl&#229; Hallen / C-kriget i &#214;stersund forts&#228;tter / Kulturministerns fru sinnebilden f&#246;r detta meme / Morgan J:s n&#228;rmste man /",
-      "pubDate": null,
-      "source": "Jens Ganman",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=jensganman.substack.com&sz=64",
-      "sourceType": "blog",
-      "topics": [
-        "S"
       ]
     }
   ],
