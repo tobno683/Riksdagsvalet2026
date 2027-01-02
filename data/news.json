@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T06:52:13.897971Z",
+  "updated_at": "2027-01-02T14:09:01.016041Z",
   "sources": [
     {
       "name": "SVT Nyheter",
@@ -152,18 +152,6 @@
       ]
     },
     {
-      "title": "Strömmer om GW Perssons kritik: ”Framstår som cyniskt”",
-      "link": "https://www.dn.se/sverige/strommer-om-gw-perssons-kritik-framstar-som-cyniskt/",
-      "description": "Justitieminister Gunnar Strömmer slår tillbaka mot Leif GW Persson efter kriminologens kritik mot Tidöregeringens kriminalpolitik. Enligt Strömmer har alla reformer varit ”ytterst nödvändiga”.",
-      "pubDate": "2026-12-30T16:21:57Z",
-      "source": "Dagens Nyheter",
-      "sourceIcon": "https://www.google.com/s2/favicons?domain=dn.se&sz=64",
-      "sourceType": "news",
-      "topics": [
-        "M"
-      ]
-    },
-    {
       "title": "Strömmer: ”Våld som inte har någon plats i vårt samhälle”",
       "link": "https://www.svt.se/nyheter/inrikes/strommer-vald-som-inte-har-nagon-plats-i-vart-samhalle",
       "description": "Två personer sköts ihjäl vid en villa i Tallkrogen Stockholm natten till söndag – en av dem var civilanställd vid polisen. ”Jag tänker särskilt på de anhöriga till offren, och på alla inom polisen som har förlorat en kollega”, säger statsminister Ulf Kristersson (M) i en skriftlig kommentar.",
@@ -260,6 +248,19 @@
       "topics": [
         "SD",
         "C"
+      ]
+    },
+    {
+      "title": "MP-toppen Janine Alm Ericsons stora besvikelse: ”C sålde sig så billigt”",
+      "link": "https://www.svt.se/nyheter/inrikes/mp-toppen-janine-alm-ericsons-stora-besvikelse-c-salde-sig-sa-billigt",
+      "description": "Miljöpartiet stod länge på tröskeln till regeringsmakten – men efter att Centerpartiet svängt blev det inget. – Jag känner mig lite grundlurad, säger MP-toppen Janine Alm Ericson i dokumentären ”Jakten på makten”.",
+      "pubDate": "2026-12-21T04:47:57Z",
+      "source": "SVT Nyheter",
+      "sourceIcon": "https://www.google.com/s2/favicons?domain=svt.se&sz=64",
+      "sourceType": "news",
+      "topics": [
+        "C",
+        "MP"
       ]
     }
   ],
